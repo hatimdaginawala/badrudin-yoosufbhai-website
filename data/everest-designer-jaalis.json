@@ -1,0 +1,748 @@
+{
+  "collection": "Everest Designer Jaalis",
+  "source": "Everest Designer Jaalis brochure supplied by Badrudin Yoosufbhai & Company",
+  "products": [
+    {
+      "id": "fall",
+      "name": "Fall",
+      "family": "Botanic",
+      "series": "Everest Designer Jaalis",
+      "tagline": "Repeated leaf-shaped openings arranged in a flowing, overlapping botanical rhythm.",
+      "description": "Fall is part of the Botanic family in the Everest Designer Jaalis collection. Repeated leaf-shaped openings arranged in a flowing, overlapping botanical rhythm.",
+      "designNote": "Repeated leaf-shaped openings arranged in a flowing, overlapping botanical rhythm.",
+      "image": "assets/products/everest-jaalis/fall.webp",
+      "detailPage": "products/everest-jaalis/fall.html",
+      "brochurePage": 4,
+      "applications": [
+        "Partitions",
+        "Feature walls",
+        "Designer wall linings",
+        "Shaft coverings",
+        "Ceilings",
+        "Fences"
+      ],
+      "features": [
+        "Weather resistant",
+        "Moisture resistant",
+        "Termite resistant"
+      ],
+      "thicknessOptions": [
+        {
+          "substrate": "Everest Board",
+          "thickness": "18 mm"
+        },
+        {
+          "substrate": "Everest HD Board",
+          "thickness": "15 mm"
+        }
+      ]
+    },
+    {
+      "id": "fallow",
+      "name": "Fallow",
+      "family": "Botanic",
+      "series": "Everest Designer Jaalis",
+      "tagline": "Branching foliage and scattered leaf motifs create an organic, garden-inspired screen.",
+      "description": "Fallow is part of the Botanic family in the Everest Designer Jaalis collection. Branching foliage and scattered leaf motifs create an organic, garden-inspired screen.",
+      "designNote": "Branching foliage and scattered leaf motifs create an organic, garden-inspired screen.",
+      "image": "assets/products/everest-jaalis/fallow.webp",
+      "detailPage": "products/everest-jaalis/fallow.html",
+      "brochurePage": 4,
+      "applications": [
+        "Partitions",
+        "Feature walls",
+        "Designer wall linings",
+        "Shaft coverings",
+        "Ceilings",
+        "Fences"
+      ],
+      "features": [
+        "Weather resistant",
+        "Moisture resistant",
+        "Termite resistant"
+      ],
+      "thicknessOptions": [
+        {
+          "substrate": "Everest Board",
+          "thickness": "18 mm"
+        },
+        {
+          "substrate": "Everest HD Board",
+          "thickness": "15 mm"
+        }
+      ]
+    },
+    {
+      "id": "cruz",
+      "name": "Cruz",
+      "family": "Botanic",
+      "series": "Everest Designer Jaalis",
+      "tagline": "Curved, wave-like botanical forms create a flowing pattern across the panel.",
+      "description": "Cruz is part of the Botanic family in the Everest Designer Jaalis collection. Curved, wave-like botanical forms create a flowing pattern across the panel.",
+      "designNote": "Curved, wave-like botanical forms create a flowing pattern across the panel.",
+      "image": "assets/products/everest-jaalis/cruz.webp",
+      "detailPage": "products/everest-jaalis/cruz.html",
+      "brochurePage": 4,
+      "applications": [
+        "Partitions",
+        "Feature walls",
+        "Designer wall linings",
+        "Shaft coverings",
+        "Ceilings",
+        "Fences"
+      ],
+      "features": [
+        "Weather resistant",
+        "Moisture resistant",
+        "Termite resistant"
+      ],
+      "thicknessOptions": [
+        {
+          "substrate": "Everest Board",
+          "thickness": "18 mm"
+        },
+        {
+          "substrate": "Everest HD Board",
+          "thickness": "15 mm"
+        }
+      ]
+    },
+    {
+      "id": "edge",
+      "name": "Edge",
+      "family": "Geometric",
+      "series": "Everest Designer Jaalis",
+      "tagline": "Repeated angular vertical cut-outs form a directional, architectural rhythm.",
+      "description": "Edge is part of the Geometric family in the Everest Designer Jaalis collection. Repeated angular vertical cut-outs form a directional, architectural rhythm.",
+      "designNote": "Repeated angular vertical cut-outs form a directional, architectural rhythm.",
+      "image": "assets/products/everest-jaalis/edge.webp",
+      "detailPage": "products/everest-jaalis/edge.html",
+      "brochurePage": 4,
+      "applications": [
+        "Partitions",
+        "Feature walls",
+        "Designer wall linings",
+        "Shaft coverings",
+        "Ceilings",
+        "Fences"
+      ],
+      "features": [
+        "Weather resistant",
+        "Moisture resistant",
+        "Termite resistant"
+      ],
+      "thicknessOptions": [
+        {
+          "substrate": "Everest Board",
+          "thickness": "18 mm"
+        },
+        {
+          "substrate": "Everest HD Board",
+          "thickness": "15 mm"
+        }
+      ]
+    },
+    {
+      "id": "tribeca",
+      "name": "Tribeca",
+      "family": "Geometric",
+      "series": "Everest Designer Jaalis",
+      "tagline": "Intersecting diagonal lines create an irregular geometric lattice.",
+      "description": "Tribeca is part of the Geometric family in the Everest Designer Jaalis collection. Intersecting diagonal lines create an irregular geometric lattice.",
+      "designNote": "Intersecting diagonal lines create an irregular geometric lattice.",
+      "image": "assets/products/everest-jaalis/tribeca.webp",
+      "detailPage": "products/everest-jaalis/tribeca.html",
+      "brochurePage": 4,
+      "applications": [
+        "Partitions",
+        "Feature walls",
+        "Designer wall linings",
+        "Shaft coverings",
+        "Ceilings",
+        "Fences"
+      ],
+      "features": [
+        "Weather resistant",
+        "Moisture resistant",
+        "Termite resistant"
+      ],
+      "thicknessOptions": [
+        {
+          "substrate": "Everest Board",
+          "thickness": "18 mm"
+        },
+        {
+          "substrate": "Everest HD Board",
+          "thickness": "15 mm"
+        }
+      ]
+    },
+    {
+      "id": "okinawa",
+      "name": "Okinawa",
+      "family": "Geometric",
+      "series": "Everest Designer Jaalis",
+      "tagline": "A repeating geometric motif combines cube-like forms with smaller perforations.",
+      "description": "Okinawa is part of the Geometric family in the Everest Designer Jaalis collection. A repeating geometric motif combines cube-like forms with smaller perforations.",
+      "designNote": "A repeating geometric motif combines cube-like forms with smaller perforations.",
+      "image": "assets/products/everest-jaalis/okinawa.webp",
+      "detailPage": "products/everest-jaalis/okinawa.html",
+      "brochurePage": 4,
+      "applications": [
+        "Partitions",
+        "Feature walls",
+        "Designer wall linings",
+        "Shaft coverings",
+        "Ceilings",
+        "Fences"
+      ],
+      "features": [
+        "Weather resistant",
+        "Moisture resistant",
+        "Termite resistant"
+      ],
+      "thicknessOptions": [
+        {
+          "substrate": "Everest Board",
+          "thickness": "18 mm"
+        },
+        {
+          "substrate": "Everest HD Board",
+          "thickness": "15 mm"
+        }
+      ]
+    },
+    {
+      "id": "centri",
+      "name": "Centri",
+      "family": "Royal Classic",
+      "series": "Everest Designer Jaalis",
+      "tagline": "Interlocking circular forms create a continuous ornamental pattern.",
+      "description": "Centri is part of the Royal Classic family in the Everest Designer Jaalis collection. Interlocking circular forms create a continuous ornamental pattern.",
+      "designNote": "Interlocking circular forms create a continuous ornamental pattern.",
+      "image": "assets/products/everest-jaalis/centri.webp",
+      "detailPage": "products/everest-jaalis/centri.html",
+      "brochurePage": 5,
+      "applications": [
+        "Partitions",
+        "Feature walls",
+        "Designer wall linings",
+        "Shaft coverings",
+        "Ceilings",
+        "Fences"
+      ],
+      "features": [
+        "Weather resistant",
+        "Moisture resistant",
+        "Termite resistant"
+      ],
+      "thicknessOptions": [
+        {
+          "substrate": "Everest Board",
+          "thickness": "18 mm"
+        },
+        {
+          "substrate": "Everest HD Board",
+          "thickness": "15 mm"
+        }
+      ]
+    },
+    {
+      "id": "medina",
+      "name": "Medina",
+      "family": "Royal Classic",
+      "series": "Everest Designer Jaalis",
+      "tagline": "A symmetrical ornamental pattern built from interlocking geometric and star-like motifs.",
+      "description": "Medina is part of the Royal Classic family in the Everest Designer Jaalis collection. A symmetrical ornamental pattern built from interlocking geometric and star-like motifs.",
+      "designNote": "A symmetrical ornamental pattern built from interlocking geometric and star-like motifs.",
+      "image": "assets/products/everest-jaalis/medina.webp",
+      "detailPage": "products/everest-jaalis/medina.html",
+      "brochurePage": 5,
+      "applications": [
+        "Partitions",
+        "Feature walls",
+        "Designer wall linings",
+        "Shaft coverings",
+        "Ceilings",
+        "Fences"
+      ],
+      "features": [
+        "Weather resistant",
+        "Moisture resistant",
+        "Termite resistant"
+      ],
+      "thicknessOptions": [
+        {
+          "substrate": "Everest Board",
+          "thickness": "18 mm"
+        },
+        {
+          "substrate": "Everest HD Board",
+          "thickness": "15 mm"
+        }
+      ]
+    },
+    {
+      "id": "tamrin",
+      "name": "Tamrin",
+      "family": "Royal Classic",
+      "series": "Everest Designer Jaalis",
+      "tagline": "A repeating floral or quatrefoil-style motif creates a classic decorative screen.",
+      "description": "Tamrin is part of the Royal Classic family in the Everest Designer Jaalis collection. A repeating floral or quatrefoil-style motif creates a classic decorative screen.",
+      "designNote": "A repeating floral or quatrefoil-style motif creates a classic decorative screen.",
+      "image": "assets/products/everest-jaalis/tamrin.webp",
+      "detailPage": "products/everest-jaalis/tamrin.html",
+      "brochurePage": 5,
+      "applications": [
+        "Partitions",
+        "Feature walls",
+        "Designer wall linings",
+        "Shaft coverings",
+        "Ceilings",
+        "Fences"
+      ],
+      "features": [
+        "Weather resistant",
+        "Moisture resistant",
+        "Termite resistant"
+      ],
+      "thicknessOptions": [
+        {
+          "substrate": "Everest Board",
+          "thickness": "18 mm"
+        },
+        {
+          "substrate": "Everest HD Board",
+          "thickness": "15 mm"
+        }
+      ]
+    },
+    {
+      "id": "linea",
+      "name": "Linea",
+      "family": "High Rise",
+      "series": "Everest Designer Jaalis",
+      "tagline": "Bold diagonal and intersecting linear openings create a layered architectural pattern.",
+      "description": "Linea is part of the High Rise family in the Everest Designer Jaalis collection. Bold diagonal and intersecting linear openings create a layered architectural pattern.",
+      "designNote": "Bold diagonal and intersecting linear openings create a layered architectural pattern.",
+      "image": "assets/products/everest-jaalis/linea.webp",
+      "detailPage": "products/everest-jaalis/linea.html",
+      "brochurePage": 5,
+      "applications": [
+        "Partitions",
+        "Feature walls",
+        "Designer wall linings",
+        "Shaft coverings",
+        "Ceilings",
+        "Fences"
+      ],
+      "features": [
+        "Weather resistant",
+        "Moisture resistant",
+        "Termite resistant"
+      ],
+      "thicknessOptions": [
+        {
+          "substrate": "Everest Board",
+          "thickness": "18 mm"
+        },
+        {
+          "substrate": "Everest HD Board",
+          "thickness": "15 mm"
+        }
+      ]
+    },
+    {
+      "id": "blok",
+      "name": "Blok",
+      "family": "High Rise",
+      "series": "Everest Designer Jaalis",
+      "tagline": "Repeated diagonal square and diamond motifs form a structured lattice.",
+      "description": "Blok is part of the High Rise family in the Everest Designer Jaalis collection. Repeated diagonal square and diamond motifs form a structured lattice.",
+      "designNote": "Repeated diagonal square and diamond motifs form a structured lattice.",
+      "image": "assets/products/everest-jaalis/blok.webp",
+      "detailPage": "products/everest-jaalis/blok.html",
+      "brochurePage": 5,
+      "applications": [
+        "Partitions",
+        "Feature walls",
+        "Designer wall linings",
+        "Shaft coverings",
+        "Ceilings",
+        "Fences"
+      ],
+      "features": [
+        "Weather resistant",
+        "Moisture resistant",
+        "Termite resistant"
+      ],
+      "thicknessOptions": [
+        {
+          "substrate": "Everest Board",
+          "thickness": "18 mm"
+        },
+        {
+          "substrate": "Everest HD Board",
+          "thickness": "15 mm"
+        }
+      ]
+    },
+    {
+      "id": "plus",
+      "name": "Plus",
+      "family": "High Rise",
+      "series": "Everest Designer Jaalis",
+      "tagline": "A regular field of small plus-shaped openings gives the panel a minimal geometric character.",
+      "description": "Plus is part of the High Rise family in the Everest Designer Jaalis collection. A regular field of small plus-shaped openings gives the panel a minimal geometric character.",
+      "designNote": "A regular field of small plus-shaped openings gives the panel a minimal geometric character.",
+      "image": "assets/products/everest-jaalis/plus.webp",
+      "detailPage": "products/everest-jaalis/plus.html",
+      "brochurePage": 5,
+      "applications": [
+        "Partitions",
+        "Feature walls",
+        "Designer wall linings",
+        "Shaft coverings",
+        "Ceilings",
+        "Fences"
+      ],
+      "features": [
+        "Weather resistant",
+        "Moisture resistant",
+        "Termite resistant"
+      ],
+      "thicknessOptions": [
+        {
+          "substrate": "Everest Board",
+          "thickness": "18 mm"
+        },
+        {
+          "substrate": "Everest HD Board",
+          "thickness": "15 mm"
+        }
+      ]
+    },
+    {
+      "id": "tropi",
+      "name": "Tropi",
+      "family": "Sparkle",
+      "series": "Everest Designer Jaalis",
+      "tagline": "Perforations in varied circular sizes create a scattered, organic composition.",
+      "description": "Tropi is part of the Sparkle family in the Everest Designer Jaalis collection. Perforations in varied circular sizes create a scattered, organic composition.",
+      "designNote": "Perforations in varied circular sizes create a scattered, organic composition.",
+      "image": "assets/products/everest-jaalis/tropi.webp",
+      "detailPage": "products/everest-jaalis/tropi.html",
+      "brochurePage": 6,
+      "applications": [
+        "Partitions",
+        "Feature walls",
+        "Designer wall linings",
+        "Shaft coverings",
+        "Ceilings",
+        "Fences"
+      ],
+      "features": [
+        "Weather resistant",
+        "Moisture resistant",
+        "Termite resistant"
+      ],
+      "thicknessOptions": [
+        {
+          "substrate": "Everest Board",
+          "thickness": "18 mm"
+        },
+        {
+          "substrate": "Everest HD Board",
+          "thickness": "15 mm"
+        }
+      ]
+    },
+    {
+      "id": "orb",
+      "name": "Orb",
+      "family": "Sparkle",
+      "series": "Everest Designer Jaalis",
+      "tagline": "Branching curved lines connect circular openings in a nature-inspired pattern.",
+      "description": "Orb is part of the Sparkle family in the Everest Designer Jaalis collection. Branching curved lines connect circular openings in a nature-inspired pattern.",
+      "designNote": "Branching curved lines connect circular openings in a nature-inspired pattern.",
+      "image": "assets/products/everest-jaalis/orb.webp",
+      "detailPage": "products/everest-jaalis/orb.html",
+      "brochurePage": 6,
+      "applications": [
+        "Partitions",
+        "Feature walls",
+        "Designer wall linings",
+        "Shaft coverings",
+        "Ceilings",
+        "Fences"
+      ],
+      "features": [
+        "Weather resistant",
+        "Moisture resistant",
+        "Termite resistant"
+      ],
+      "thicknessOptions": [
+        {
+          "substrate": "Everest Board",
+          "thickness": "18 mm"
+        },
+        {
+          "substrate": "Everest HD Board",
+          "thickness": "15 mm"
+        }
+      ]
+    },
+    {
+      "id": "salla",
+      "name": "Salla",
+      "family": "Sparkle",
+      "series": "Everest Designer Jaalis",
+      "tagline": "Small repeated triangular openings create a light, rhythmic geometric surface.",
+      "description": "Salla is part of the Sparkle family in the Everest Designer Jaalis collection. Small repeated triangular openings create a light, rhythmic geometric surface.",
+      "designNote": "Small repeated triangular openings create a light, rhythmic geometric surface.",
+      "image": "assets/products/everest-jaalis/salla.webp",
+      "detailPage": "products/everest-jaalis/salla.html",
+      "brochurePage": 6,
+      "applications": [
+        "Partitions",
+        "Feature walls",
+        "Designer wall linings",
+        "Shaft coverings",
+        "Ceilings",
+        "Fences"
+      ],
+      "features": [
+        "Weather resistant",
+        "Moisture resistant",
+        "Termite resistant"
+      ],
+      "thicknessOptions": [
+        {
+          "substrate": "Everest Board",
+          "thickness": "18 mm"
+        },
+        {
+          "substrate": "Everest HD Board",
+          "thickness": "15 mm"
+        }
+      ]
+    },
+    {
+      "id": "splint",
+      "name": "Splint",
+      "family": "Linear",
+      "series": "Everest Designer Jaalis",
+      "tagline": "Narrow vertical slots are arranged in an irregular linear rhythm.",
+      "description": "Splint is part of the Linear family in the Everest Designer Jaalis collection. Narrow vertical slots are arranged in an irregular linear rhythm.",
+      "designNote": "Narrow vertical slots are arranged in an irregular linear rhythm.",
+      "image": "assets/products/everest-jaalis/splint.webp",
+      "detailPage": "products/everest-jaalis/splint.html",
+      "brochurePage": 6,
+      "applications": [
+        "Partitions",
+        "Feature walls",
+        "Designer wall linings",
+        "Shaft coverings",
+        "Ceilings",
+        "Fences"
+      ],
+      "features": [
+        "Weather resistant",
+        "Moisture resistant",
+        "Termite resistant"
+      ],
+      "thicknessOptions": [
+        {
+          "substrate": "Everest Board",
+          "thickness": "18 mm"
+        },
+        {
+          "substrate": "Everest HD Board",
+          "thickness": "15 mm"
+        }
+      ]
+    },
+    {
+      "id": "sioux",
+      "name": "Sioux",
+      "family": "Linear",
+      "series": "Everest Designer Jaalis",
+      "tagline": "Directional paired slots create a repeated chevron-like pattern.",
+      "description": "Sioux is part of the Linear family in the Everest Designer Jaalis collection. Directional paired slots create a repeated chevron-like pattern.",
+      "designNote": "Directional paired slots create a repeated chevron-like pattern.",
+      "image": "assets/products/everest-jaalis/sioux.webp",
+      "detailPage": "products/everest-jaalis/sioux.html",
+      "brochurePage": 6,
+      "applications": [
+        "Partitions",
+        "Feature walls",
+        "Designer wall linings",
+        "Shaft coverings",
+        "Ceilings",
+        "Fences"
+      ],
+      "features": [
+        "Weather resistant",
+        "Moisture resistant",
+        "Termite resistant"
+      ],
+      "thicknessOptions": [
+        {
+          "substrate": "Everest Board",
+          "thickness": "18 mm"
+        },
+        {
+          "substrate": "Everest HD Board",
+          "thickness": "15 mm"
+        }
+      ]
+    },
+    {
+      "id": "nova",
+      "name": "Nova",
+      "family": "Linear",
+      "series": "Everest Designer Jaalis",
+      "tagline": "Dotted lines connect into a network of intersecting triangles and angular forms.",
+      "description": "Nova is part of the Linear family in the Everest Designer Jaalis collection. Dotted lines connect into a network of intersecting triangles and angular forms.",
+      "designNote": "Dotted lines connect into a network of intersecting triangles and angular forms.",
+      "image": "assets/products/everest-jaalis/nova.webp",
+      "detailPage": "products/everest-jaalis/nova.html",
+      "brochurePage": 6,
+      "applications": [
+        "Partitions",
+        "Feature walls",
+        "Designer wall linings",
+        "Shaft coverings",
+        "Ceilings",
+        "Fences"
+      ],
+      "features": [
+        "Weather resistant",
+        "Moisture resistant",
+        "Termite resistant"
+      ],
+      "thicknessOptions": [
+        {
+          "substrate": "Everest Board",
+          "thickness": "18 mm"
+        },
+        {
+          "substrate": "Everest HD Board",
+          "thickness": "15 mm"
+        }
+      ]
+    },
+    {
+      "id": "blossom",
+      "name": "Blossom",
+      "family": "Celebration",
+      "series": "Everest Designer Jaalis",
+      "tagline": "Large and small floral motifs are distributed across the panel in a botanical composition.",
+      "description": "Blossom is part of the Celebration family in the Everest Designer Jaalis collection. Large and small floral motifs are distributed across the panel in a botanical composition.",
+      "designNote": "Large and small floral motifs are distributed across the panel in a botanical composition.",
+      "image": "assets/products/everest-jaalis/blossom.webp",
+      "detailPage": "products/everest-jaalis/blossom.html",
+      "brochurePage": 7,
+      "applications": [
+        "Partitions",
+        "Feature walls",
+        "Designer wall linings",
+        "Shaft coverings",
+        "Ceilings",
+        "Fences"
+      ],
+      "features": [
+        "Weather resistant",
+        "Moisture resistant",
+        "Termite resistant"
+      ],
+      "thicknessOptions": [
+        {
+          "substrate": "Everest Board",
+          "thickness": "18 mm"
+        },
+        {
+          "substrate": "Everest HD Board",
+          "thickness": "15 mm"
+        }
+      ]
+    },
+    {
+      "id": "bloom",
+      "name": "Bloom",
+      "family": "Celebration",
+      "series": "Everest Designer Jaalis",
+      "tagline": "Suspended pendant-like forms combine stars, circles and leaf-shaped perforations.",
+      "description": "Bloom is part of the Celebration family in the Everest Designer Jaalis collection. Suspended pendant-like forms combine stars, circles and leaf-shaped perforations.",
+      "designNote": "Suspended pendant-like forms combine stars, circles and leaf-shaped perforations.",
+      "image": "assets/products/everest-jaalis/bloom.webp",
+      "detailPage": "products/everest-jaalis/bloom.html",
+      "brochurePage": 7,
+      "applications": [
+        "Partitions",
+        "Feature walls",
+        "Designer wall linings",
+        "Shaft coverings",
+        "Ceilings",
+        "Fences"
+      ],
+      "features": [
+        "Weather resistant",
+        "Moisture resistant",
+        "Termite resistant"
+      ],
+      "thicknessOptions": [
+        {
+          "substrate": "Everest Board",
+          "thickness": "18 mm"
+        },
+        {
+          "substrate": "Everest HD Board",
+          "thickness": "15 mm"
+        }
+      ]
+    }
+  ],
+  "families": [
+    {
+      "name": "Botanic",
+      "description": "A nature-led family of perforated patterns inspired by leaves, foliage and flowing organic forms.",
+      "count": 3
+    },
+    {
+      "name": "Geometric",
+      "description": "Angular and repeating geometric patterns that create a structured screen with a strong architectural rhythm.",
+      "count": 3
+    },
+    {
+      "name": "Royal Classic",
+      "description": "Ornamental patterns built around interlocking circular, floral and symmetrical motifs.",
+      "count": 3
+    },
+    {
+      "name": "High Rise",
+      "description": "Contemporary architectural patterns using bold diagonals, lattice structures and repeated linear symbols.",
+      "count": 3
+    },
+    {
+      "name": "Sparkle",
+      "description": "Expressive perforation patterns that combine circles, branching forms and small geometric cut-outs.",
+      "count": 3
+    },
+    {
+      "name": "Linear",
+      "description": "Rhythmic linear patterns using vertical slots, directional motifs and dotted geometric connections.",
+      "count": 3
+    },
+    {
+      "name": "Celebration",
+      "description": "Decorative botanical and suspended motif designs that bring a more playful visual character to a screen.",
+      "count": 2
+    }
+  ],
+  "technicalNotes": [
+    "The supplied brochure lists thickness as Everest Board: 18 mm and Everest HD Board: 15 mm.",
+    "The supplied brochure does not specify a standard panel width or height for each design.",
+    "Everest's current website lists a 6 mm Designer Board, 2440 x 1220 mm, under internal wall cladding. Confirm the exact substrate, thickness and panel size for the selected jaali before specification."
+  ]
+}

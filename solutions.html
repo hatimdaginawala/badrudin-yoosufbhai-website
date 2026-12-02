@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#920020">
+    <meta name="description"
+        content="Explore roofing, ceiling, cladding, floor, wall and steel building solutions from Badrudin Yoosufbhai & Company.">
+    <title>Building Solutions | Badrudin Yoosufbhai & Company</title>
+    <link rel="icon" href="assets/favicon.png">
+    <link rel="stylesheet" href="styles.css">
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+        }
+      }
+    </script>
+</head>
+
+<body>
+    <div class="topbar">
+        <div class="wrap"><span>7/4538 Station Road, Opp. Torrent Power, Nr. Delhi Gate, Surat –
+                395003</span><span>GSTIN: <b>24AABFT6310R1ZY</b> &nbsp; | &nbsp; Since 1932</span></div>
+    </div>
+    <header class="header">
+        <div class="wrap header-main"><a class="brand" href="index.html"><img src="assets/logo.png"
+                    alt="Badrudin Yoosufbhai & Company"><span class="brandtext"><b>badrudin yoosufbhai</b><strong>&
+                        company</strong><small>BUILDING MATERIALS SUPPLIERS & TRADERS</small></span></a><button
+                class="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+            <nav class="nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About Us</a>
+                <div class="nav-group"><a href="brands.html">Brands <span>⌄</span></a>
+                    <div class="nav-dropdown"><a href="everest.html">Everest</a><a href="norisys.html">Norisys</a><a
+                            href="magicrete.html">Magicrete</a></div>
+                </div><a href="solutions.html">Solutions</a><a href="brochures.html">Brochures</a><a href="contact.html"
+                    class="quote">Get a Quote ↗</a>
+            </nav>
+        </div>
+    </header>
+
+<main class="solutions-experience">
+
+    <section class="solutions-intro">
+        <div class="wrap">
+            <span class="eyebrow">BUILDING SOLUTIONS</span>
+            <h1>Every part of a building.<br>
+                <em>One complete solution.</em>
+            </h1>
+            <p>
+                Explore our building solutions through an interactive
+                building experience. Select any part of the structure
+                to discover the materials and systems we supply.
+            </p>
+            <a href="#building-explorer" class="explore-scroll">
+                EXPLORE THE BUILDING ↓
+            </a>
+        </div>
+    </section>
+
+<section class="build-story" id="building-explorer" aria-label="Interactive building solutions">
+  <div class="build-sticky">
+
+    <!-- STAGE -->
+    <div class="bs-stage">
+      <span class="bs-ghost" aria-hidden="true">01</span>
+
+      <div class="bs-canvas-wrap" aria-label="Interactive 3D cutaway office building">
+        <canvas id="building-canvas" aria-label="3D architectural office building"></canvas>
+        <div class="bs-loading" id="building-loading">
+          <span class="bs-loader-ring"></span>
+          <span>Loading architectural model</span>
+        </div>
+        <div class="bs-model-error" id="building-error" hidden>
+          The 3D model could not be loaded. Check that assets/models/office-cutaway.glb is present.
+        </div>
+        <span class="bs-model-caption">INTERACTIVE ARCHITECTURAL MODEL</span>
+      </div>
+
+      <div class="bs-rail" role="tablist" aria-label="Building stages">
+        <button class="bs-dot" data-idx="0" type="button"><i></i><span>Steel</span></button>
+        <button class="bs-dot" data-idx="1" type="button"><i></i><span>Floor</span></button>
+        <button class="bs-dot" data-idx="2" type="button"><i></i><span>Walls</span></button>
+        <button class="bs-dot" data-idx="3" type="button"><i></i><span>Cladding</span></button>
+        <button class="bs-dot" data-idx="4" type="button"><i></i><span>Ceiling</span></button>
+        <button class="bs-dot" data-idx="5" type="button"><i></i><span>Roofing</span></button>
+        <button class="bs-dot" data-idx="6" type="button"><i></i><span>Complete</span></button>
+        <div class="bs-line"><div class="bs-line-fill"></div></div>
+      </div>
+    </div>
+
+    <!-- PANELS -->
+    <div class="bs-panels">
+      <article class="bs-panel is-active" data-idx="0">
+        <span class="bs-kicker">01 / STEEL STRUCTURES</span>
+        <h2>Steel Building Solutions.</h2>
+        <p>Every building starts with its frame. Explore building materials and systems suitable for steel building structures and associated construction applications.</p>
+        <ul class="bs-chips"><li>Steel building systems</li><li>Associated construction applications</li></ul>
+        <a class="bs-link" href="solution-steel-buildings.html">Explore steel solutions ↗</a>
+      </article>
+
+      <article class="bs-panel" data-idx="1">
+        <span class="bs-kicker">02 / FLOORING</span>
+        <h2>Floor Solutions.</h2>
+        <p>Discover suitable building boards and construction materials for flooring applications.</p>
+        <ul class="bs-chips"><li>Building boards</li><li>Construction materials</li></ul>
+        <a class="bs-link" href="solution-flooring.html">Explore floor solutions ↗</a>
+      </article>
+
+      <article class="bs-panel" data-idx="2">
+        <span class="bs-kicker">03 / WALLING</span>
+        <h2>Wall Solutions.</h2>
+        <p>Explore walling systems, fibre cement boards and lightweight AAC block solutions for modern construction.</p>
+        <ul class="bs-chips"><li>Everest fibre cement boards</li><li>Magicrete AAC blocks</li></ul>
+        <a class="bs-link" href="solution-walls.html">Explore wall solutions ↗</a>
+      </article>
+
+      <article class="bs-panel" data-idx="3">
+        <span class="bs-kicker">04 / CLADDING</span>
+        <h2>Cladding Solutions.</h2>
+        <p>Enhance building exteriors with decorative and functional cladding systems, including wood-look and stone-look finishes.</p>
+        <ul class="bs-chips"><li>Wall cladding cement boards</li><li>Wood-look finish</li><li>Stone-look finish</li></ul>
+        <a class="bs-link" href="solution-cladding.html">Explore cladding solutions ↗</a>
+      </article>
+
+      <article class="bs-panel" data-idx="4">
+        <span class="bs-kicker">05 / CEILINGS</span>
+        <h2>Ceiling Solutions.</h2>
+        <p>Explore ceiling systems and materials for functional and decorative interior spaces.</p>
+        <ul class="bs-chips"><li>Ceiling systems</li><li>Decorative interiors</li></ul>
+        <a class="bs-link" href="solution-ceiling.html">Explore ceiling solutions ↗</a>
+      </article>
+
+      <article class="bs-panel" data-idx="5">
+        <span class="bs-kicker">06 / ROOFING</span>
+        <h2>Roofing Solutions.</h2>
+        <p>Roofing systems designed for residential, commercial and industrial applications. Explore our cement roofing sheets and suitable roofing materials.</p>
+        <ul class="bs-chips"><li>Cement roofing sheets</li><li>Roofing materials</li></ul>
+        <a class="bs-link" href="solution-roofing.html">Explore roofing solutions ↗</a>
+      </article>
+
+      <article class="bs-panel" data-idx="6">
+        <span class="bs-kicker">COMPLETE BUILDING</span>
+        <h2>One supplier.<br>Every layer.</h2>
+        <p>From the structural frame to the roof, Badrudin Yoosufbhai &amp; Company supplies the materials for every part of your building, trusted since 1932.</p>
+        <div class="bs-cta">
+          <a class="btn red" href="contact.html">Get a Quote ↗</a>
+          <a class="btn bs-outline" href="brands.html">Our Brands ↗</a>
+        </div>
+      </article>
+    </div>
+
+  </div>
+</section>
+</main>
+
+    <footer class="footer">
+        <div class="wrap">
+            <div class="footer-top">
+                <div><a class="brand" href="index.html"><img src="assets/logo.png" alt=""><span class="brandtext"><b
+                                style="color:#fff">badrudin yoosufbhai</b><strong>& company</strong><small
+                                style="color:#aaa">BUILDING MATERIALS SUPPLIERS & TRADERS</small></span></a>
+                    <p>Building materials supplier and trader in Surat, Gujarat. Trusted since 1932.</p>
+                </div>
+                <div>
+                    <h4>EXPLORE</h4>
+                    <div class="footer-links"><a href="about.html">About Us</a><a href="brands.html">Our Brands</a><a
+                            href="solutions.html">Building Solutions</a><a href="brochures.html">Brochures &
+                            Downloads</a></div>
+                </div>
+                <div>
+                    <h4>CONTACT</h4>
+                    <p>7/4538 Station Road, Opp. Torrent Power, Near Delhi Gate, Surat – 395003, Gujarat</p><a
+                        href="tel:+919879524860">+91 98795 24860</a><br><a href="tel:+919879511046">+91 98795 11046</a>
+                </div>
+            </div>
+            <div class="footer-bottom"><span>© <span data-year></span> Badrudin Yoosufbhai & Company</span><span>Surat,
+                    Gujarat, India · GSTIN 24AABFT6310R1ZY</span></div>
+        </div>
+    </footer><a class="float-wa"
+        href="https://wa.me/919879524860?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20your%20products."
+        target="_blank" rel="noopener" aria-label="WhatsApp">◔</a>
+    <script src="script.js"></script>
+    <script type="module" src="building.js"></script>
+</body>
+
+</html>

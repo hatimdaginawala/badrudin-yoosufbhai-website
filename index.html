@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#920020">
+    <meta name="description"
+        content="Badrudin Yoosufbhai & Company, established in Surat in 1932. Explore Everest, Norisys and Magicrete brands, building solutions and customer testimonials.">
+    <title>Building Materials Supplier in Surat | Badrudin Yoosufbhai & Company</title>
+    <script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+  }
+}
+</script>
+    <link rel="icon" href="assets/favicon.png">
+    <link rel="stylesheet" href="styles.css">
+    
+
+<style>
+/* Homepage refresh: all styles are scoped below the preserved 3D journey. */
+:root{--home-ink:#202020;--home-muted:#68635f;--home-red:#920020;--home-line:rgba(32,32,32,.12);--home-paper:#f7f4f0}
+.home-products,.home-solutions,.home-testimonials,.home-recognition{padding:104px 0}
+.home-products{background:#fff}
+.home-section-intro{display:flex;align-items:flex-end;justify-content:space-between;gap:42px;margin-bottom:38px}
+.home-section-intro>div{max-width:650px}
+.home-section-intro>p{max-width:420px;color:var(--home-muted);line-height:1.8;margin:0 0 5px}
+.home-eyebrow{display:inline-block;color:var(--home-red);font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;margin-bottom:17px}
+.home-section-intro h2,.home-cta-content h2{font-size:clamp(34px,4.5vw,58px);line-height:1.05;letter-spacing:-.045em;margin:0;font-weight:750}
+.home-section-intro h2 em,.home-cta-content h2 em{font-family:Georgia,serif;font-weight:400}
+.product-tools{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0 24px;border-top:1px solid var(--home-line)}
+.product-search{display:flex;align-items:center;gap:10px;width:min(360px,100%);border:1px solid var(--home-line);border-radius:5px;padding:0 14px;background:#fff}
+.product-search>span{font-size:25px;color:var(--home-red)}
+.product-search input{width:100%;height:46px;border:0;outline:0;font:inherit;font-size:13px;background:transparent}
+.product-filters{display:flex;gap:7px;flex-wrap:wrap}
+.product-filter{border:1px solid var(--home-line);background:#fff;color:#57514e;border-radius:3px;padding:10px 15px;font:inherit;font-size:12px;font-weight:700;cursor:pointer;transition:.2s}
+.product-filter:hover,.product-filter.is-selected{background:var(--home-ink);color:#fff;border-color:var(--home-ink)}
+.product-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.home-product-card{min-width:0;border:1px solid var(--home-line);background:#fff;transition:transform .25s,box-shadow .25s;overflow:hidden}
+.home-product-card:hover{transform:translateY(-5px);box-shadow:0 18px 42px rgba(25,20,18,.09)}
+.home-product-image{height:220px;display:flex;align-items:flex-end;padding:20px;text-decoration:none;position:relative;overflow:hidden;background:#e7e2dc}
+.home-product-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}.home-product-card:hover .home-product-image img{transform:scale(1.045)}.home-product-image:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(20,17,15,.02),rgba(20,17,15,.62))}
+.home-product-image:after{content:"";position:absolute;z-index:2;inset:12px;border:1px solid rgba(255,255,255,.3)}
+.home-product-image span{position:relative;z-index:3;color:#fff;font-size:12px;font-weight:800;letter-spacing:.2em}
+.image-board{background:linear-gradient(135deg,#77736c,#d2c9bc 48%,#6d665d)}
+.image-roof{background:linear-gradient(145deg,#343b40,#9b8e7c 55%,#ded3c2)}
+.image-cladding{background:linear-gradient(135deg,#343c3b,#8c8d80 48%,#c6b6a3)}
+.image-aac{background:linear-gradient(135deg,#c8bba8,#eee7dc 50%,#9d8d79)}
+.image-switches{background:linear-gradient(135deg,#292c31,#6d7073 55%,#c4c4c1)}
+.image-ceiling{background:linear-gradient(135deg,#b8b3a9,#e7e1d7 55%,#8d877e)}
+.home-product-copy{padding:22px 22px 24px}
+.home-product-brand{font-size:10px;font-weight:800;letter-spacing:.13em;color:var(--home-red)}
+.home-product-copy h3{font-size:21px;margin:9px 0}
+.home-product-copy p{font-size:13px;line-height:1.7;color:var(--home-muted);min-height:44px;margin:0 0 18px}
+.home-text-link{display:inline-flex;align-items:center;gap:12px;color:var(--home-ink);font-size:12px;font-weight:800;text-decoration:none;border-bottom:1px solid rgba(146,0,32,.45);padding-bottom:6px}
+.home-text-link span{color:var(--home-red);transition:transform .2s}
+.home-text-link:hover span{transform:translate(3px,-3px)}
+.product-empty{text-align:center;padding:35px;color:var(--home-muted)}
+.home-centered-link{text-align:center;margin-top:38px}
+.home-centered-link .btn{display:inline-flex}
+.home-solutions{background:var(--home-paper)}
+.home-solution-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--home-line);border-left:1px solid var(--home-line)}
+.home-solution{position:relative;min-height:225px;padding:25px 27px 24px;border-right:1px solid var(--home-line);border-bottom:1px solid var(--home-line);text-decoration:none;color:var(--home-ink);transition:background .2s,transform .2s}
+.home-solution:hover{background:#fff;z-index:1;transform:translateY(-3px)}
+.solution-no{font-size:10px;letter-spacing:.12em;color:#9a9189}
+.solution-icon{display:block;color:var(--home-red);font-size:27px;margin:20px 0 10px}
+.home-solution h3{font-size:21px;margin:0 0 7px}
+.home-solution p{font-size:12px;color:var(--home-muted);margin:0 0 20px}
+.solution-arrow{font-size:11px;font-weight:800;color:var(--home-red)}
+.home-testimonials{background:#fff}
+.home-testimonial-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.home-testimonial{display:block;text-align:left;padding:0;border:1px solid var(--home-line);background:#fff;cursor:zoom-in;overflow:hidden;color:var(--home-ink);font:inherit;transition:transform .2s,box-shadow .2s}
+.home-testimonial:hover{transform:translateY(-4px);box-shadow:0 15px 35px rgba(25,20,18,.1)}
+.home-testimonial img{display:block;width:100%;height:310px;object-fit:cover;object-position:top;background:#eee}
+.testimonial-meta{display:flex;flex-direction:column;padding:17px 18px 18px;gap:4px}
+.testimonial-meta b{font-size:14px}
+.testimonial-meta small{font-size:11px;color:var(--home-muted)}
+.testimonial-meta i{font-style:normal;color:var(--home-red);font-size:11px;font-weight:800;margin-top:8px}
+.home-recognition{background:#f5f1ed}
+.home-certificate-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.home-certificate{display:block;text-align:left;padding:0;border:1px solid var(--home-line);background:#fff;cursor:zoom-in;color:var(--home-ink);font:inherit;overflow:hidden}
+.home-certificate img{display:block;width:100%;height:320px;object-fit:contain;padding:14px;background:#e8e2dc}
+.home-certificate>span{display:flex;flex-direction:column;gap:6px;padding:17px 20px}
+.home-certificate b{font-size:14px}
+.home-certificate small{font-size:11px;line-height:1.6;color:var(--home-muted)}
+.recognition-note{font-size:11px;line-height:1.7;color:var(--home-muted);margin:20px 0 0}
+.home-cta-banner{position:relative;overflow:hidden;background:#211c1d;color:#fff;padding:82px 0}
+.home-cta-pattern{position:absolute;width:520px;height:520px;border:1px solid rgba(255,255,255,.08);border-radius:50%;right:-110px;top:-230px;box-shadow:0 0 0 45px rgba(255,255,255,.025),0 0 0 90px rgba(255,255,255,.02)}
+.home-cta-content{position:relative;display:flex;align-items:center;justify-content:space-between;gap:45px}
+.home-cta-content>div:first-child{max-width:700px}
+.home-cta-content h2{font-size:clamp(34px,4.5vw,55px)}
+.home-cta-content p{max-width:570px;color:#c8c1bd;font-size:14px;line-height:1.8;margin:20px 0 0}
+.home-cta-content .home-eyebrow{color:#e8aab7}
+.home-cta-actions{display:flex;flex-direction:column;align-items:flex-start;gap:14px;min-width:210px}
+.home-cta-actions .btn{white-space:nowrap}
+.home-cta-phone,.home-cta-whatsapp{font-size:12px;color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.35);padding-bottom:4px}
+.home-lightbox{width:min(920px,calc(100% - 30px));max-width:none;max-height:92vh;border:0;padding:0;background:#171414;color:#fff;box-shadow:0 25px 90px rgba(0,0,0,.45)}
+.home-lightbox::backdrop{background:rgba(10,8,8,.86);backdrop-filter:blur(5px)}
+.home-lightbox img{display:block;max-width:100%;max-height:78vh;object-fit:contain;margin:auto;background:#171414}
+.home-lightbox .lightbox-bar{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:13px 17px}
+.home-lightbox .lightbox-title{display:flex;flex-direction:column;gap:3px}
+.home-lightbox .lightbox-title b{font-size:13px}
+.home-lightbox .lightbox-title small{font-size:11px;color:#c9c1bd}
+.home-lightbox button{border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;border-radius:50%;width:34px;height:34px;font-size:20px;cursor:pointer}
+@media(max-width:900px){.home-products,.home-solutions,.home-testimonials,.home-recognition{padding:76px 0}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.home-testimonial-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.home-section-intro{align-items:flex-start;flex-direction:column;gap:18px}.home-section-intro>p{max-width:620px}.home-cta-content{align-items:flex-start;flex-direction:column}.home-cta-actions{flex-direction:row;flex-wrap:wrap;align-items:center}}
+@media(max-width:600px){.home-products,.home-solutions,.home-testimonials,.home-recognition{padding:58px 0}.product-tools{align-items:stretch;flex-direction:column}.product-search{width:auto}.product-grid,.home-solution-grid,.home-testimonial-grid,.home-certificate-grid{grid-template-columns:1fr}.home-product-image{height:210px}.home-testimonial img{height:auto;max-height:520px;object-fit:contain;background:#eee}.home-certificate img{height:auto;max-height:300px}.home-solution{min-height:185px}.home-cta-banner{padding:60px 0}.home-cta-actions{align-items:flex-start;flex-direction:column}.home-cta-content h2{font-size:36px}}
+@media(prefers-reduced-motion:reduce){.home-product-card,.home-testimonial,.home-solution,.home-text-link span{transition:none!important}}
+</style>
+
+</head>
+
+<body>
+    <div class="topbar">
+        <div class="wrap"><span>7/4538 Station Road, Opp. Torrent Power, Nr. Delhi Gate, Surat –
+                395003</span><span>GSTIN: <b>24AABFT6310R1ZY</b> &nbsp; | &nbsp; Since 1932</span></div>
+    </div>
+    <header class="header">
+        <div class="wrap header-main"><a class="brand" href="index.html"><img src="assets/logo.png"
+                    alt="Badrudin Yoosufbhai & Company"><span class="brandtext"><b>badrudin yoosufbhai</b><strong>&
+                        company</strong><small>BUILDING MATERIALS SUPPLIERS & TRADERS</small></span></a><button
+                class="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+            <nav class="nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About Us</a>
+                <div class="nav-group"><a href="brands.html">Brands <span>⌄</span></a>
+                    <div class="nav-dropdown"><a href="everest.html">Everest</a><a href="norisys.html">Norisys</a><a
+                            href="magicrete.html">Magicrete</a></div>
+                </div><a href="solutions.html">Solutions</a><a href="brochures.html">Brochures</a><a href="contact.html"
+                    class="quote">Get a Quote ↗</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="wrap">
+                <div class="hero-content">
+                    <div class="eyebrow">Surat · Established 1932</div>
+                    <h1>Complete building<br><em>material solutions.</em></h1>
+                    <p>From fibre cement boards and modular switches to AAC blocks, roofing and complete building
+                        systems. A trusted building materials partner for generations.</p>
+                    <div class="actions"><a class="btn red" href="brands.html">Explore our brands ↗</a><a
+                            class="btn outline" href="solutions.html">Find a solution ↓</a></div>
+                </div>
+            </div>
+            <a class="hero-cue" href="#brand-story"><i></i>Scroll</a>
+        </section>
+        <section class="stats">
+            <div class="wrap">
+                <div class="stat"><b data-count="1932">1932</b><span>Established in Surat</span></div>
+                <div class="stat"><b data-count="90" data-suffix="+ Years">90+ Years</b><span>Trading heritage</span></div>
+                <div class="stat"><b data-count="3" data-suffix=" Brands">3 Brands</b><span>Everest · Norisys · Magicrete</span></div>
+                <div class="stat"><b>Project Support</b><span>Product guidance & supply</span></div>
+            </div>
+        </section>
+
+        <!-- ===== Brands in every building (pinned scroll story) ===== -->
+<!-- ===== The Material Journey (cinematic scroll story) ===== -->
+<section class="brand-story" id="brand-story" aria-label="The material journey across our brands">
+  <div class="bh-sticky">
+
+    <div class="bh-copy">
+      <span class="eyebrow">The material journey</span>
+
+      <div class="bh-panels">
+        <article class="bh-panel is-active" data-idx="0">
+          <span class="bh-kicker">00 / RAW MATERIAL</span>
+          <h2>It begins<br><em>with matter.</em></h2>
+          <p>Fibre cement, aerated concrete, moulded polymer. Three material families that will become one building.</p>
+          <ul class="bh-chips"><li>Fibre cement</li><li>AAC</li><li>Polymer</li></ul>
+          <a class="bh-link" href="brands.html">Explore our brands ↗</a>
+        </article>
+
+        <article class="bh-panel" data-idx="1">
+          <span class="bh-kicker">01 / SHELTER</span>
+          <h2>Everest.<br><em>The skyline.</em></h2>
+          <p>Roofing sheets, cladding and ceiling systems take shape — the envelope that keeps weather out and character in.</p>
+          <ul class="bh-chips"><li>Roofing</li><li>Cladding</li><li>Ceilings</li></ul>
+          <a class="bh-link" href="everest.html">Explore Everest range ↗</a>
+        </article>
+
+        <article class="bh-panel" data-idx="2">
+          <span class="bh-kicker">02 / STRUCTURE</span>
+          <h2>Magicrete.<br><em>The mass.</em></h2>
+          <p>Lightweight AAC blocks stack into walls — the quiet, insulating body of the building.</p>
+          <ul class="bh-chips"><li>AAC blocks</li><li>Walling</li><li>Partitions</li></ul>
+          <a class="bh-link" href="magicrete.html">Explore Magicrete range ↗</a>
+        </article>
+
+        <article class="bh-panel" data-idx="3">
+          <span class="bh-kicker">03 / CURRENT</span>
+          <h2>Norisys.<br><em>The pulse.</em></h2>
+          <p>Modular switches and accessories bring the building to life — the small touches you feel every day.</p>
+          <ul class="bh-chips"><li>CUBE series</li><li>SQUARE series</li><li>Accessories</li></ul>
+          <a class="bh-link" href="norisys.html">Explore Norisys range ↗</a>
+        </article>
+
+        <article class="bh-panel" data-idx="4">
+          <span class="bh-kicker">04 / COMPLETE</span>
+          <h2>Multiple brands.<br><em>One building.</em></h2>
+          <p>Every layer converged. Browse each manufacturer's range, or search by the part of the building you are planning.</p>
+          <div class="bh-cta">
+            <a class="btn red" href="brands.html">Explore our brands ↗</a>
+            <a class="btn bh-outline" href="solutions.html">Find a solution ↗</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="bh-rail" role="tablist" aria-label="Journey stages">
+        <button class="bh-dot active" type="button" data-idx="0" role="tab" aria-selected="true"><i></i><span>Raw</span></button>
+        <button class="bh-dot" type="button" data-idx="1" role="tab" aria-selected="false"><i></i><span>Everest</span></button>
+        <button class="bh-dot" type="button" data-idx="2" role="tab" aria-selected="false"><i></i><span>Magicrete</span></button>
+        <button class="bh-dot" type="button" data-idx="3" role="tab" aria-selected="false"><i></i><span>Norisys</span></button>
+        <button class="bh-dot" type="button" data-idx="4" role="tab" aria-selected="false"><i></i><span>All</span></button>
+      </div>
+    </div>
+
+    <div class="bh-stage">
+      <span class="bh-ghost" aria-hidden="true">RAW MATTER</span>
+
+      <div class="bh-3d-shell">
+        <canvas id="bh-building-canvas" aria-label="Interactive 3D building material journey"></canvas>
+        <div class="bh-3d-loading" id="bh-3d-loading"><span class="bh-loader"></span><b>Preparing the building model</b></div>
+        <div class="bh-3d-error" id="bh-3d-error" hidden></div>
+      </div>
+
+      <div class="bh-hint">SCROLL TO ASSEMBLE</div>
+    </div>
+
+  </div>
+</section>
+
+        <section class="home-products" id="products">
+            <div class="wrap">
+                <div class="home-section-intro">
+                    <div>
+                        <span class="home-eyebrow">Explore the range</span>
+                        <h2>Find the right materials<br><em>for your next project.</em></h2>
+                    </div>
+                    <p>Browse selected product categories from our brand partners. Open a brand page for product details, available brochures and enquiries.</p>
+                </div>
+
+                <div class="product-tools" role="search">
+                    <label class="product-search">
+                        <span aria-hidden="true">⌕</span>
+                        <input id="homeProductSearch" type="search" placeholder="Search products or applications..." aria-label="Search products or applications">
+                    </label>
+                    <div class="product-filters" aria-label="Filter products by brand">
+                        <button class="product-filter is-selected" type="button" data-filter="all" aria-pressed="true">All products</button>
+                        <button class="product-filter" type="button" data-filter="everest" aria-pressed="false">Everest</button>
+                        <button class="product-filter" type="button" data-filter="magicrete" aria-pressed="false">Magicrete</button>
+                        <button class="product-filter" type="button" data-filter="norisys" aria-pressed="false">Norisys</button>
+                    </div>
+                </div>
+
+                <div class="product-grid" id="homeProductGrid">
+                    <article class="home-product-card" data-brand="everest" data-search="everest fibre cement board partition interior exterior wall">
+                        <a class="home-product-image image-board" href="everest.html" aria-label="Explore Everest fibre cement boards"><img src="assets/superhd.jpg" alt="Everest fibre cement boards" loading="lazy"><span>EVEREST</span></a>
+                        <div class="home-product-copy"><span class="home-product-brand">EVEREST · FIBRE CEMENT</span><h3>Fibre Cement Boards</h3><p>Board solutions for a range of interior, exterior and building applications.</p><a href="everest.html" class="home-text-link">View product range <span>↗</span></a></div>
+                    </article>
+                    <article class="home-product-card" data-brand="everest" data-search="everest roofing sheets roof weather protection">
+                        <a class="home-product-image image-roof" href="everest.html" aria-label="Explore Everest roofing solutions"><img src="assets/evercool-campaign.jpg" alt="Everest roofing sheets" loading="lazy"><span>ROOFING</span></a>
+                        <div class="home-product-copy"><span class="home-product-brand">EVEREST · ROOFING</span><h3>Roofing Sheets</h3><p>Roofing products for suitable residential, commercial and industrial projects.</p><a href="everest.html" class="home-text-link">View product range <span>↗</span></a></div>
+                    </article>
+                    <article class="home-product-card" data-brand="everest" data-search="everest cladding facade exterior artewood">
+                        <a class="home-product-image image-cladding" href="everest.html" aria-label="Explore Everest cladding products"><img src="assets/artewood.jpg" alt="Everest cladding surface" loading="lazy"><span>CLADDING</span></a>
+                        <div class="home-product-copy"><span class="home-product-brand">EVEREST · CLADDING</span><h3>Cladding & Façade</h3><p>Surface and façade options to help shape the character of a building.</p><a href="everest.html" class="home-text-link">View product range <span>↗</span></a></div>
+                    </article>
+                    <article class="home-product-card" data-brand="magicrete" data-search="magicrete aac blocks lightweight walling partition">
+                        <a class="home-product-image image-aac" href="magicrete.html" aria-label="Explore Magicrete AAC blocks"><img src="assets/aac.jpg" alt="Magicrete AAC blocks" loading="lazy"><span>MAGICRETE</span></a>
+                        <div class="home-product-copy"><span class="home-product-brand">MAGICRETE · AAC</span><h3>AAC Blocks</h3><p>Lightweight autoclaved aerated concrete blocks for walling applications.</p><a href="magicrete.html" class="home-text-link">View product range <span>↗</span></a></div>
+                    </article>
+                    <article class="home-product-card" data-brand="norisys" data-search="norisys modular switches cube square electrical accessories">
+                        <a class="home-product-image image-switches" href="norisys.html" aria-label="Explore Norisys modular switches"><img src="assets/switch-silver.jpg" alt="Norisys modular switches" loading="lazy"><span>NORISYS</span></a>
+                        <div class="home-product-copy"><span class="home-product-brand">NORISYS · ELECTRICAL</span><h3>Modular Switches</h3><p>Explore selected CUBE and SQUARE series switches and accessories.</p><a href="norisys.html" class="home-text-link">View product range <span>↗</span></a></div>
+                    </article>
+                    <article class="home-product-card" data-brand="everest" data-search="everest ceiling boards ceiling systems interiors">
+                        <a class="home-product-image image-ceiling" href="everest.html" aria-label="Explore Everest ceiling systems"><img src="assets/artescape.jpg" alt="Everest ceiling system" loading="lazy"><span>CEILINGS</span></a>
+                        <div class="home-product-copy"><span class="home-product-brand">EVEREST · CEILING SYSTEMS</span><h3>Ceiling Systems</h3><p>Ceiling boards and systems for interior and specialist spaces.</p><a href="everest.html" class="home-text-link">View product range <span>↗</span></a></div>
+                    </article>
+                </div>
+                <p class="product-empty" id="homeProductEmpty" hidden>No matching products. Try another search or brand filter.</p>
+                <div class="home-centered-link"><a class="btn outline" href="brands.html">Explore all brand partners ↗</a></div>
+            </div>
+        </section>
+
+        <section class="home-solutions">
+            <div class="wrap">
+                <div class="home-section-intro">
+                    <div><span class="home-eyebrow">Plan by application</span><h2>What are you<br><em>building today?</em></h2></div>
+                    <p>Start with the application. We’ll help you explore relevant materials, product information and available brochures.</p>
+                </div>
+                <div class="home-solution-grid">
+                    <a class="home-solution" href="solution-roofing.html"><span class="solution-no">01</span><span class="solution-icon">⌂</span><h3>Roofing</h3><p>Roofing sheets and systems</p><span class="solution-arrow">Explore solution ↗</span></a>
+                    <a class="home-solution" href="solution-ceilings.html"><span class="solution-no">02</span><span class="solution-icon">▤</span><h3>Ceilings</h3><p>Ceiling boards and systems</p><span class="solution-arrow">Explore solution ↗</span></a>
+                    <a class="home-solution" href="solution-cladding.html"><span class="solution-no">03</span><span class="solution-icon">▥</span><h3>Cladding</h3><p>Façade and decorative surfaces</p><span class="solution-arrow">Explore solution ↗</span></a>
+                    <a class="home-solution" href="solution-flooring.html"><span class="solution-no">04</span><span class="solution-icon">▦</span><h3>Flooring</h3><p>Floor-related board systems</p><span class="solution-arrow">Explore solution ↗</span></a>
+                    <a class="home-solution" href="solution-walls.html"><span class="solution-no">05</span><span class="solution-icon">▧</span><h3>Walls</h3><p>AAC blocks and wall systems</p><span class="solution-arrow">Explore solution ↗</span></a>
+                    <a class="home-solution" href="solution-steel-buildings.html"><span class="solution-no">06</span><span class="solution-icon">⌗</span><h3>Steel Buildings</h3><p>Building envelope materials</p><span class="solution-arrow">Explore solution ↗</span></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="home-testimonials">
+            <div class="wrap">
+                <div class="home-section-intro">
+                    <div><span class="home-eyebrow">Customer experiences</span><h2>Trust built<br><em>one project at a time.</em></h2></div>
+                    <p>Feedback shared by customers who have worked with Kausar Tapia and Badrudin Yoosufbhai & Company. Select a testimonial to view it larger.</p>
+                </div>
+                <div class="home-testimonial-grid">
+                    <button class="home-testimonial" type="button" data-full-image="testimonials/nitesh-sevaniwala-flash-point.jpg" data-person="Nitesh Sevaniwala" data-company="Flash Point Photo Studio"><img src="testimonials/nitesh-sevaniwala-flash-point.jpg" alt="Testimonial from Nitesh Sevaniwala, Flash Point Photo Studio" loading="lazy"><span class="testimonial-meta"><b>Nitesh Sevaniwala</b><small>Flash Point Photo Studio</small><i>View testimonial ↗</i></span></button>
+                    <button class="home-testimonial" type="button" data-full-image="testimonials/ajesh-desai-desai-insurance.jpg" data-person="Ajesh Desai" data-company="Desai Insurance"><img src="testimonials/ajesh-desai-desai-insurance.jpg" alt="Testimonial from Ajesh Desai, Desai Insurance" loading="lazy"><span class="testimonial-meta"><b>Ajesh Desai</b><small>Desai Insurance</small><i>View testimonial ↗</i></span></button>
+                    <button class="home-testimonial" type="button" data-full-image="testimonials/bharat-jain-neminath-lighting.jpg" data-person="Bharat Jain" data-company="Neminath Lighting Company"><img src="testimonials/bharat-jain-neminath-lighting.jpg" alt="Testimonial from Bharat Jain, Neminath Lighting Company" loading="lazy"><span class="testimonial-meta"><b>Bharat Jain</b><small>Neminath Lighting Company</small><i>View testimonial ↗</i></span></button>
+                    <button class="home-testimonial" type="button" data-full-image="testimonials/tanvi-kadiwala.jpg" data-person="Tanvi Kadiwala" data-company="False ceiling project"><img src="testimonials/tanvi-kadiwala.jpg" alt="Testimonial from Tanvi Kadiwala" loading="lazy"><span class="testimonial-meta"><b>Tanvi Kadiwala</b><small>False ceiling project</small><i>View testimonial ↗</i></span></button>
+                    <button class="home-testimonial" type="button" data-full-image="testimonials/deblina-sarkar-defin.jpg" data-person="Deblina Sarkar" data-company="Defin Finance & Consultant"><img src="testimonials/deblina-sarkar-defin.jpg" alt="Testimonial from Deblina Sarkar, Defin Finance and Consultant" loading="lazy"><span class="testimonial-meta"><b>Deblina Sarkar</b><small>Defin Finance & Consultant</small><i>View testimonial ↗</i></span></button>
+                    <button class="home-testimonial" type="button" data-full-image="testimonials/nirav-jain-vardhman-gold.jpg" data-person="Nirav Jain" data-company="Vardhman Gold"><img src="testimonials/nirav-jain-vardhman-gold.jpg" alt="Testimonial from Nirav Jain, Vardhman Gold" loading="lazy"><span class="testimonial-meta"><b>Nirav Jain</b><small>Vardhman Gold</small><i>View testimonial ↗</i></span></button>
+                </div>
+            </div>
+        </section>
+
+        <section class="home-recognition">
+            <div class="wrap">
+                <div class="home-section-intro">
+                    <div><span class="home-eyebrow">Community recognition</span><h2>Committed to<br><em>relationships that matter.</em></h2></div>
+                    <p>Recognition received through BNI Greater Surat and its BNI Falcon chapter.</p>
+                </div>
+                <div class="home-certificate-grid">
+                    <button class="home-certificate" type="button" data-full-image="certificates/bni-leadership-team-certificate.jpg" data-person="BNI Falcon Leadership Team" data-company="Certificate of Appreciation · April–September 2026"><img src="certificates/bni-leadership-team-certificate.jpg" alt="BNI Greater Surat certificate of appreciation for Kausar Tapia as Secretary Treasurer in BNI Falcon, April to September 2026" loading="lazy"><span><b>Certificate of Appreciation</b><small>BNI Falcon Leadership Team · Secretary Treasurer · April–September 2026</small></span></button>
+                    <button class="home-certificate" type="button" data-full-image="certificates/bni-givers-circle-recognition.jpg" data-person="BNI Greater Surat" data-company="Givers Circle Recognition · 31 October 2026"><img src="certificates/bni-givers-circle-recognition.jpg" alt="BNI Greater Surat Givers Circle recognition certificate for Kausar Tapia dated 31 October 2026" loading="lazy"><span><b>Givers Circle Recognition</b><small>BNI Falcon · 31 October 2026</small></span></button>
+                </div>
+                <p class="recognition-note">These are BNI Greater Surat recognition certificates, displayed as community and leadership recognition rather than manufacturer authorisations.</p>
+            </div>
+        </section>
+
+        <section class="home-cta-banner">
+            <div class="home-cta-pattern" aria-hidden="true"></div>
+            <div class="wrap home-cta-content">
+                <div><span class="home-eyebrow">A legacy of trust · Since 1932</span><h2>Building something?<br><em>Start with the right materials.</em></h2><p>Speak with our team about product details, availability, quotations and material selection for your project.</p></div>
+                <div class="home-cta-actions"><a class="btn red" href="contact.html">Request a quotation ↗</a><a class="home-cta-phone" href="tel:+919879524860">Call +91 98795 24860</a><a class="home-cta-whatsapp" href="https://wa.me/919879524860?text=Hello%2C%20I%20would%20like%20help%20choosing%20building%20materials%20for%20my%20project." target="_blank" rel="noopener">Chat on WhatsApp ↗</a></div>
+            </div>
+        </section>
+
+    </main>
+    <footer class="footer">
+        <div class="wrap">
+            <div class="footer-top">
+                <div><a class="brand" href="index.html"><img src="assets/logo.png" alt=""><span class="brandtext"><b
+                                style="color:#fff">badrudin yoosufbhai</b><strong>& company</strong><small
+                                style="color:#aaa">BUILDING MATERIALS SUPPLIERS & TRADERS</small></span></a>
+                    <p>Building materials supplier and trader in Surat, Gujarat. Trusted since 1932.</p>
+                </div>
+                <div>
+                    <h4>EXPLORE</h4>
+                    <div class="footer-links"><a href="about.html">About Us</a><a href="brands.html">Our Brands</a><a
+                            href="solutions.html">Building Solutions</a><a href="brochures.html">Brochures &
+                            Downloads</a></div>
+                </div>
+                <div>
+                    <h4>CONTACT</h4>
+                    <p>7/4538 Station Road, Opp. Torrent Power, Near Delhi Gate, Surat – 395003, Gujarat</p><a
+                        href="tel:+919879524860">+91 98795 24860</a><br><a href="tel:+919879511046">+91 98795 11046</a>
+                </div>
+            </div>
+            <div class="footer-bottom"><span>© <span data-year></span> Badrudin Yoosufbhai & Company</span><span>Surat,
+                    Gujarat, India · GSTIN 24AABFT6310R1ZY</span></div>
+        </div>
+    </footer><a class="float-wa"
+        href="https://wa.me/919879524860?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20your%20products."
+        target="_blank" rel="noopener" aria-label="WhatsApp">◔</a>
+    <script src="script.js"></script>   <script type="module" src="home-journey-3d.js"></script>
+
+<script>
+(() => {
+  const search = document.getElementById('homeProductSearch');
+  const cards = [...document.querySelectorAll('.home-product-card')];
+  const filters = [...document.querySelectorAll('.product-filter')];
+  const empty = document.getElementById('homeProductEmpty');
+  let activeFilter = 'all';
+
+  function filterProducts() {
+    const term = (search?.value || '').trim().toLowerCase();
+    let visible = 0;
+    cards.forEach(card => {
+      const matchesBrand = activeFilter === 'all' || card.dataset.brand === activeFilter;
+      const matchesSearch = (card.dataset.search || '').includes(term) || card.textContent.toLowerCase().includes(term);
+      const show = matchesBrand && matchesSearch;
+      card.hidden = !show;
+      if (show) visible++;
+    });
+    if (empty) empty.hidden = visible !== 0;
+  }
+  filters.forEach(button => button.addEventListener('click', () => {
+    activeFilter = button.dataset.filter || 'all';
+    filters.forEach(item => {
+      const selected = item === button;
+      item.classList.toggle('is-selected', selected);
+      item.setAttribute('aria-pressed', String(selected));
+    });
+    filterProducts();
+  }));
+  search?.addEventListener('input', filterProducts);
+
+  const dialog = document.createElement('dialog');
+  dialog.className = 'home-lightbox';
+  dialog.setAttribute('aria-label', 'View testimonial or certificate');
+  dialog.innerHTML = '<div class="lightbox-bar"><div class="lightbox-title"><b></b><small></small></div><button type="button" aria-label="Close image viewer">×</button></div><img alt="">';
+  document.body.appendChild(dialog);
+  const dialogImage = dialog.querySelector('img');
+  const closeButton = dialog.querySelector('button');
+  function openImage(button) {
+    const image = button.dataset.fullImage;
+    if (!image) return;
+    dialogImage.src = image;
+    dialogImage.alt = button.querySelector('img')?.alt || button.dataset.person || 'Customer testimonial or certificate';
+    dialog.querySelector('.lightbox-title b').textContent = button.dataset.person || '';
+    dialog.querySelector('.lightbox-title small').textContent = button.dataset.company || '';
+    if (typeof dialog.showModal === 'function') dialog.showModal();
+  }
+  document.querySelectorAll('.home-testimonial,.home-certificate').forEach(button => {
+    button.addEventListener('click', () => openImage(button));
+  });
+  closeButton.addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+})();
+</script>
+
+</body>
+
+</html>

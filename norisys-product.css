@@ -1,0 +1,58 @@
+/* Norisys individual product detail pages */
+.nr-detail-page{background:#f5f3ef;color:#29231f;overflow:hidden}
+.nr-detail-hero{padding:35px 0 65px;background:#211e1c;color:#f7f1e9;position:relative}
+.nr-detail-hero:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 80% 48%,#8d263e38,transparent 38%);pointer-events:none}
+.nr-detail-crumb{position:relative;display:flex;gap:10px;margin-bottom:50px;color:#a69b91;font-size:10px}
+.nr-detail-crumb a{color:inherit;text-decoration:none}.nr-detail-crumb b{color:#fff;font-weight:500}
+.nr-detail-layout{position:relative;display:grid;grid-template-columns:1fr .95fr;gap:7vw;align-items:center}
+.nr-detail-kicker{color:#d49aa6;font-size:9px;letter-spacing:.18em;text-transform:uppercase}
+.nr-detail-copy h1{max-width:620px;margin:20px 0 20px;color:#f7f1e9;font:400 clamp(48px,6vw,76px)/.98 Georgia,serif;letter-spacing:-.055em}
+.nr-detail-copy>p{max-width:530px;color:#c0b6ad;font-size:13px;line-height:1.9}
+.nr-detail-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.nr-detail-meta span{padding:9px 12px;border:1px solid #ffffff35;color:#e0d5ca;font-size:8px;letter-spacing:.13em}
+.nr-detail-back{display:inline-block;margin-top:35px;color:#e2aab6;font-size:9px;letter-spacing:.12em;text-decoration:none;text-transform:uppercase}
+.nr-detail-image{position:relative;min-height:420px;background:#342e2a}
+.nr-detail-image img{display:block;width:100%;height:100%;min-height:420px;object-fit:cover}
+.nr-detail-image>span{position:absolute;left:15px;bottom:15px;padding:12px 15px;background:#201e1ddd;color:white;font-size:8px;letter-spacing:.16em}
+.nr-detail-overview{padding:80px 0;background:#f5f3ef}
+.nr-detail-heading{margin-bottom:30px}
+.nr-detail-heading h2{margin:14px 0 0;font:400 clamp(40px,5vw,60px)/1 Georgia,serif;letter-spacing:-.05em}
+.nr-detail-heading h2 em{color:#92233e;font-weight:400}
+.nr-detail-heading>p{max-width:560px;color:#786e66;font-size:11px;line-height:1.8}
+.nr-detail-overview-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.nr-detail-overview-grid article{padding:26px 27px;background:#fff;border:1px solid #e4ddd5}
+.nr-detail-overview-grid article>span{color:#92233e;font-size:8px;letter-spacing:.16em}
+.nr-detail-overview-grid h3{margin:15px 0 11px;font:400 26px/1.05 Georgia,serif}
+.nr-detail-overview-grid p{margin:0;color:#766d66;font-size:11px;line-height:1.85}
+.nr-detail-specs{padding:80px 0;background:#292320;color:#f5eee6}
+.nr-detail-specs .nr-detail-heading h2{color:#f5eee6}.nr-detail-specs .nr-detail-heading h2 em{color:#d49aa6}
+.nr-detail-specs .nr-detail-heading>p{color:#bcb0a6}
+.nr-detail-spec-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:22px}
+.nr-detail-spec-card{min-height:105px;padding:20px;background:#38312c;border:1px solid #ffffff16}
+.nr-detail-spec-card span{display:block;color:#d49aa6;font-size:8px;letter-spacing:.14em}
+.nr-detail-spec-card b{display:block;margin-top:18px;color:#f7f0e8;font:400 22px Georgia,serif;overflow-wrap:anywhere}
+.nr-detail-table-wrap{max-height:420px;overflow:auto;border:1px solid #ffffff24}
+.nr-detail-table{width:100%;border-collapse:collapse;background:#302a26;font-size:10px}
+.nr-detail-table th{position:sticky;top:0;background:#453b35;color:#e9d9d1;text-align:left;font-weight:500;letter-spacing:.08em;text-transform:uppercase}
+.nr-detail-table th,.nr-detail-table td{padding:15px 17px;border-bottom:1px solid #ffffff18}
+.nr-detail-table td{color:#d6cbc1}.nr-detail-table td b{color:#fff;font-weight:600}
+.nr-detail-engineering{padding:80px 0;background:#f0ece6}
+.nr-detail-engineering-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.nr-detail-engineering-grid article{padding:23px 22px;background:#fff;border:1px solid #e3dcd4}
+.nr-detail-engineering-grid article>span{color:#92233e;font-size:8px;letter-spacing:.14em}
+.nr-detail-engineering-grid h3{margin:13px 0 10px;font:400 24px Georgia,serif}
+.nr-detail-engineering-grid p{margin:0;color:#766d66;font-size:10px;line-height:1.8}
+.nr-detail-note{display:flex;gap:17px;margin-top:18px;padding:18px 20px;background:#e7e1d9}
+.nr-detail-note b{flex:0 0 auto;color:#92233e;font-size:9px;letter-spacing:.12em;text-transform:uppercase}
+.nr-detail-note p{margin:0;color:#6e655e;font-size:9px;line-height:1.8}
+.nr-detail-related{padding:80px 0;background:#fff}
+.nr-related-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+.nr-related-card{display:flex;flex-direction:column;padding-bottom:17px;background:#f6f4f0;border:1px solid #e8e1d9;color:#2c2521;text-decoration:none;transition:transform .2s}
+.nr-related-card:hover{transform:translateY(-4px)}
+.nr-related-card img{width:100%;aspect-ratio:1.5/1;object-fit:cover}
+.nr-related-card span{margin:14px 14px 0;color:#92233e;font-size:8px;letter-spacing:.12em;text-transform:uppercase}
+.nr-related-card b{margin:8px 14px 0;font:400 19px/1.1 Georgia,serif}
+.nr-related-card small{margin:13px 14px 0;color:#8b7f76;font-size:8px;letter-spacing:.1em;text-transform:uppercase}
+.nr-related-footer{margin-top:24px;text-align:right}.nr-related-footer a{color:#92233e;font-size:9px;letter-spacing:.12em;text-decoration:none;text-transform:uppercase}
+@media(max-width:900px){.nr-detail-layout{grid-template-columns:1fr 1fr;gap:4vw}.nr-detail-image,.nr-detail-image img{min-height:340px}.nr-detail-spec-grid{grid-template-columns:repeat(2,1fr)}.nr-related-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.nr-detail-hero{padding:25px 0 42px}.nr-detail-crumb{margin-bottom:35px}.nr-detail-layout{grid-template-columns:1fr;gap:25px}.nr-detail-copy h1{font-size:52px}.nr-detail-image,.nr-detail-image img{min-height:270px;height:270px}.nr-detail-overview,.nr-detail-specs,.nr-detail-engineering,.nr-detail-related{padding:58px 0}.nr-detail-overview-grid{grid-template-columns:1fr}.nr-detail-spec-grid{grid-template-columns:1fr 1fr;gap:8px}.nr-detail-spec-card{padding:15px;min-height:90px}.nr-detail-spec-card b{font-size:18px}.nr-detail-table{font-size:9px}.nr-detail-table th,.nr-detail-table td{padding:11px 8px}.nr-detail-engineering-grid{grid-template-columns:1fr}.nr-detail-note{display:block}.nr-detail-note p{margin-top:8px}.nr-related-grid{gap:8px}.nr-related-card b{font-size:16px}.nr-related-card span,.nr-related-card b,.nr-related-card small{margin-left:10px;margin-right:10px}}

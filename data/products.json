@@ -1,0 +1,2687 @@
+{
+  "schemaVersion": 1,
+  "brands": {
+    "everest": {
+      "name": "Everest",
+      "slug": "everest",
+      "eyebrow": "Everest product range",
+      "heading": "Everest product collection",
+      "intro": "Explore ArteSeries, Artestone, Artewood and Designer Jaalis across the Everest product collection.",
+      "products": [
+        {
+          "id": "cascade",
+          "name": "Cascade",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "ArteSeries Designer Ceilings & Walls",
+          "category": "Designer ceiling and wall texture",
+          "tagline": "A flowing embossed texture for architectural surfaces.",
+          "description": "Cascade is one of the nature-inspired embossed textures in Everest’s ArteSeries designer ceiling and wall range. Its flowing surface relief adds depth and visual rhythm to ceiling and wall-lining applications while retaining the functional characteristics of the ArteSeries fibre-cement panel range.",
+          "designNote": "The supplied sample shows fine, vertically flowing grooves with an organic, cascading movement.",
+          "images": [
+            "assets/products/everest/cascade-1.webp",
+            "assets/products/everest/cascade-2.webp"
+          ],
+          "applications": [
+            "Grid ceiling systems",
+            "Decorative wall lining",
+            "Residential interiors",
+            "Commercial and hospitality interiors"
+          ],
+          "features": [
+            "Sag resistant",
+            "Moisture resistant",
+            "Fire performance documented by manufacturer",
+            "Termite proof",
+            "Low maintenance",
+            "Sound insulation up to 26 dB for wall lining"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest ArteSeries Designer Ceilings & Walls"
+            ],
+            [
+              "Ceiling tile size",
+              "595 × 595 mm (current product page); brochure also lists 610 × 610 mm"
+            ],
+            [
+              "Ceiling tile thickness",
+              "4 mm (current product page); brochure lists 4 / 6 mm"
+            ],
+            [
+              "Wall-lining board size",
+              "2240 × 1220 mm (manufacturer webpage)"
+            ],
+            [
+              "Wall-lining thickness",
+              "6 mm"
+            ],
+            [
+              "Type / Category",
+              "Type B / Category 3 (IS 14862:2000)"
+            ],
+            [
+              "Apparent density",
+              "> 1200 kg/m³"
+            ],
+            [
+              "Modulus of rupture (dry)",
+              "> 10 MPa"
+            ],
+            [
+              "Thermal conductivity",
+              "0.2 W/m·K at 50°C mean temperature"
+            ],
+            [
+              "Reaction to fire",
+              "A2-s1-d0 (EN 13501-1)"
+            ],
+            [
+              "Combustibility",
+              "Non-combustible (BS 476 Part IV)"
+            ],
+            [
+              "Fire propagation index",
+              "Pass (BS 476 Part VI)"
+            ],
+            [
+              "Surface spread of flame",
+              "Class 1 (BS 476 Part VII)"
+            ],
+            [
+              "Moisture resistance",
+              "Moisture resistant"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest ArteSeries brochure",
+              "url": "https://www.everestind.com/public/boards-and-panels-assets/pdfs/Everest-ArteSeries-Designer-Ceilings-and-Walls-Brochure.pdf"
+            }
+          ],
+          "sources": [
+            "https://www.everestind.com/boards-and-panels/arteseries-designer-ceilings-and-walls",
+            "https://www.everestind.com/public/boards-and-panels-assets/pdfs/Everest-ArteSeries-Designer-Ceilings-and-Walls-Brochure.pdf"
+          ],
+          "technicalNote": "The current Everest product webpage lists wall-lining boards as 2240 × 1220 mm and ceiling tiles as 595 × 595 mm at 4 mm thickness. The manufacturer brochure lists wall lining as 2440 × 1220 mm and ceiling tiles as 610 × 610 mm or 595 × 595 mm at 4 / 6 mm. Confirm the correct current configuration with us before ordering."
+        },
+        {
+          "id": "lake-and-hill",
+          "name": "Lake & Hill",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "ArteSeries Designer Ceilings & Walls",
+          "category": "Designer ceiling and wall texture",
+          "tagline": "An organic texture inspired by natural contours.",
+          "description": "Lake & Hill is a named texture in Everest’s ArteSeries designer ceiling and wall range. It uses an embossed surface treatment to create a distinctive decorative finish for interior ceiling and wall-lining designs.",
+          "designNote": "The supplied sample shows fine, irregular vertical relief, giving the surface a soft, natural contour.",
+          "images": [
+            "assets/products/everest/lake-and-hill-1.webp",
+            "assets/products/everest/lake-and-hill-2.webp"
+          ],
+          "applications": [
+            "Grid ceiling systems",
+            "Decorative wall lining",
+            "Residential interiors",
+            "Commercial and hospitality interiors"
+          ],
+          "features": [
+            "Sag resistant",
+            "Moisture resistant",
+            "Fire performance documented by manufacturer",
+            "Termite proof",
+            "Low maintenance",
+            "Sound insulation up to 26 dB for wall lining"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest ArteSeries Designer Ceilings & Walls"
+            ],
+            [
+              "Ceiling tile size",
+              "595 × 595 mm (current product page); brochure also lists 610 × 610 mm"
+            ],
+            [
+              "Ceiling tile thickness",
+              "4 mm (current product page); brochure lists 4 / 6 mm"
+            ],
+            [
+              "Wall-lining board size",
+              "2240 × 1220 mm (manufacturer webpage)"
+            ],
+            [
+              "Wall-lining thickness",
+              "6 mm"
+            ],
+            [
+              "Type / Category",
+              "Type B / Category 3 (IS 14862:2000)"
+            ],
+            [
+              "Apparent density",
+              "> 1200 kg/m³"
+            ],
+            [
+              "Modulus of rupture (dry)",
+              "> 10 MPa"
+            ],
+            [
+              "Thermal conductivity",
+              "0.2 W/m·K at 50°C mean temperature"
+            ],
+            [
+              "Reaction to fire",
+              "A2-s1-d0 (EN 13501-1)"
+            ],
+            [
+              "Combustibility",
+              "Non-combustible (BS 476 Part IV)"
+            ],
+            [
+              "Fire propagation index",
+              "Pass (BS 476 Part VI)"
+            ],
+            [
+              "Surface spread of flame",
+              "Class 1 (BS 476 Part VII)"
+            ],
+            [
+              "Moisture resistance",
+              "Moisture resistant"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest ArteSeries brochure",
+              "url": "https://www.everestind.com/public/boards-and-panels-assets/pdfs/Everest-ArteSeries-Designer-Ceilings-and-Walls-Brochure.pdf"
+            }
+          ],
+          "sources": [
+            "https://www.everestind.com/boards-and-panels/arteseries-designer-ceilings-and-walls",
+            "https://www.everestind.com/public/boards-and-panels-assets/pdfs/Everest-ArteSeries-Designer-Ceilings-and-Walls-Brochure.pdf"
+          ],
+          "technicalNote": "The current Everest product webpage lists wall-lining boards as 2240 × 1220 mm and ceiling tiles as 595 × 595 mm at 4 mm thickness. The manufacturer brochure lists wall lining as 2440 × 1220 mm and ceiling tiles as 610 × 610 mm or 595 × 595 mm at 4 / 6 mm. Confirm the correct current configuration with us before ordering."
+        },
+        {
+          "id": "ripple",
+          "name": "Ripple",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "ArteSeries Designer Ceilings & Walls",
+          "category": "Designer ceiling and wall texture",
+          "tagline": "A calm, raindrop-inspired surface pattern.",
+          "description": "Everest describes Ripple as a raindrop-inspired texture designed to bring a calm, nature-led character to interior spaces. The embossed pattern is part of the ArteSeries designer ceiling and wall range.",
+          "designNote": "The manufacturer’s brochure describes the pattern as repeating circular and curved ripple motifs inspired by raindrops on water.",
+          "images": [
+            "assets/products/everest/ripple-1.webp",
+            "assets/products/everest/ripple-2.webp"
+          ],
+          "applications": [
+            "Grid ceiling systems",
+            "Decorative wall lining",
+            "Residential interiors",
+            "Commercial and hospitality interiors"
+          ],
+          "features": [
+            "Sag resistant",
+            "Moisture resistant",
+            "Fire performance documented by manufacturer",
+            "Termite proof",
+            "Low maintenance",
+            "Sound insulation up to 26 dB for wall lining"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest ArteSeries Designer Ceilings & Walls"
+            ],
+            [
+              "Ceiling tile size",
+              "595 × 595 mm (current product page); brochure also lists 610 × 610 mm"
+            ],
+            [
+              "Ceiling tile thickness",
+              "4 mm (current product page); brochure lists 4 / 6 mm"
+            ],
+            [
+              "Wall-lining board size",
+              "2240 × 1220 mm (manufacturer webpage)"
+            ],
+            [
+              "Wall-lining thickness",
+              "6 mm"
+            ],
+            [
+              "Type / Category",
+              "Type B / Category 3 (IS 14862:2000)"
+            ],
+            [
+              "Apparent density",
+              "> 1200 kg/m³"
+            ],
+            [
+              "Modulus of rupture (dry)",
+              "> 10 MPa"
+            ],
+            [
+              "Thermal conductivity",
+              "0.2 W/m·K at 50°C mean temperature"
+            ],
+            [
+              "Reaction to fire",
+              "A2-s1-d0 (EN 13501-1)"
+            ],
+            [
+              "Combustibility",
+              "Non-combustible (BS 476 Part IV)"
+            ],
+            [
+              "Fire propagation index",
+              "Pass (BS 476 Part VI)"
+            ],
+            [
+              "Surface spread of flame",
+              "Class 1 (BS 476 Part VII)"
+            ],
+            [
+              "Moisture resistance",
+              "Moisture resistant"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest ArteSeries brochure",
+              "url": "https://www.everestind.com/public/boards-and-panels-assets/pdfs/Everest-ArteSeries-Designer-Ceilings-and-Walls-Brochure.pdf"
+            }
+          ],
+          "sources": [
+            "https://www.everestind.com/boards-and-panels/arteseries-designer-ceilings-and-walls",
+            "https://www.everestind.com/public/boards-and-panels-assets/pdfs/Everest-ArteSeries-Designer-Ceilings-and-Walls-Brochure.pdf"
+          ],
+          "technicalNote": "The current Everest product webpage lists wall-lining boards as 2240 × 1220 mm and ceiling tiles as 595 × 595 mm at 4 mm thickness. The manufacturer brochure lists wall lining as 2440 × 1220 mm and ceiling tiles as 610 × 610 mm or 595 × 595 mm at 4 / 6 mm. Confirm the correct current configuration with us before ordering."
+        },
+        {
+          "id": "alpine",
+          "name": "Alpine",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "ArteSeries Designer Ceilings & Walls",
+          "category": "Designer ceiling and wall texture",
+          "tagline": "An angular texture inspired by Himalayan alpine forms.",
+          "description": "Everest’s ArteSeries brochure describes Alpine as a texture inspired by the conical-shaped alpine trees of the Himalayas. Its angular, understated pattern is intended to add visual character to ceiling and wall surfaces.",
+          "designNote": "The manufacturer describes a faceted pattern of irregular triangular shapes and intersecting diagonal lines.",
+          "images": [
+            "assets/products/everest/alpine-1.webp",
+            "assets/products/everest/alpine-2.webp"
+          ],
+          "applications": [
+            "Grid ceiling systems",
+            "Decorative wall lining",
+            "Residential interiors",
+            "Commercial and hospitality interiors"
+          ],
+          "features": [
+            "Sag resistant",
+            "Moisture resistant",
+            "Fire performance documented by manufacturer",
+            "Termite proof",
+            "Low maintenance",
+            "Sound insulation up to 26 dB for wall lining"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest ArteSeries Designer Ceilings & Walls"
+            ],
+            [
+              "Ceiling tile size",
+              "595 × 595 mm (current product page); brochure also lists 610 × 610 mm"
+            ],
+            [
+              "Ceiling tile thickness",
+              "4 mm (current product page); brochure lists 4 / 6 mm"
+            ],
+            [
+              "Wall-lining board size",
+              "2240 × 1220 mm (manufacturer webpage)"
+            ],
+            [
+              "Wall-lining thickness",
+              "6 mm"
+            ],
+            [
+              "Type / Category",
+              "Type B / Category 3 (IS 14862:2000)"
+            ],
+            [
+              "Apparent density",
+              "> 1200 kg/m³"
+            ],
+            [
+              "Modulus of rupture (dry)",
+              "> 10 MPa"
+            ],
+            [
+              "Thermal conductivity",
+              "0.2 W/m·K at 50°C mean temperature"
+            ],
+            [
+              "Reaction to fire",
+              "A2-s1-d0 (EN 13501-1)"
+            ],
+            [
+              "Combustibility",
+              "Non-combustible (BS 476 Part IV)"
+            ],
+            [
+              "Fire propagation index",
+              "Pass (BS 476 Part VI)"
+            ],
+            [
+              "Surface spread of flame",
+              "Class 1 (BS 476 Part VII)"
+            ],
+            [
+              "Moisture resistance",
+              "Moisture resistant"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest ArteSeries brochure",
+              "url": "https://www.everestind.com/public/boards-and-panels-assets/pdfs/Everest-ArteSeries-Designer-Ceilings-and-Walls-Brochure.pdf"
+            }
+          ],
+          "sources": [
+            "https://www.everestind.com/boards-and-panels/arteseries-designer-ceilings-and-walls",
+            "https://www.everestind.com/public/boards-and-panels-assets/pdfs/Everest-ArteSeries-Designer-Ceilings-and-Walls-Brochure.pdf"
+          ],
+          "technicalNote": "The current Everest product webpage lists wall-lining boards as 2240 × 1220 mm and ceiling tiles as 595 × 595 mm at 4 mm thickness. The manufacturer brochure lists wall lining as 2440 × 1220 mm and ceiling tiles as 610 × 610 mm or 595 × 595 mm at 4 / 6 mm. Confirm the correct current configuration with us before ordering."
+        },
+        {
+          "id": "diamond",
+          "name": "Diamond",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "ArteSeries Designer Ceilings & Walls",
+          "category": "Designer ceiling and wall texture",
+          "tagline": "A crystal-inspired geometric texture.",
+          "description": "Everest describes Diamond as a crystal-inspired texture with a subtle pattern intended to create a modern, lasting visual finish. It is one of the decorative textures in the ArteSeries designer ceiling and wall range.",
+          "designNote": "The manufacturer describes closely spaced diagonal lines and repeating diamond-shaped facets that create a crystalline, three-dimensional appearance.",
+          "images": [
+            "assets/products/everest/diamond-1.webp",
+            "assets/products/everest/diamond-2.webp"
+          ],
+          "applications": [
+            "Grid ceiling systems",
+            "Decorative wall lining",
+            "Residential interiors",
+            "Commercial and hospitality interiors"
+          ],
+          "features": [
+            "Sag resistant",
+            "Moisture resistant",
+            "Fire performance documented by manufacturer",
+            "Termite proof",
+            "Low maintenance",
+            "Sound insulation up to 26 dB for wall lining"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest ArteSeries Designer Ceilings & Walls"
+            ],
+            [
+              "Ceiling tile size",
+              "595 × 595 mm (current product page); brochure also lists 610 × 610 mm"
+            ],
+            [
+              "Ceiling tile thickness",
+              "4 mm (current product page); brochure lists 4 / 6 mm"
+            ],
+            [
+              "Wall-lining board size",
+              "2240 × 1220 mm (manufacturer webpage)"
+            ],
+            [
+              "Wall-lining thickness",
+              "6 mm"
+            ],
+            [
+              "Type / Category",
+              "Type B / Category 3 (IS 14862:2000)"
+            ],
+            [
+              "Apparent density",
+              "> 1200 kg/m³"
+            ],
+            [
+              "Modulus of rupture (dry)",
+              "> 10 MPa"
+            ],
+            [
+              "Thermal conductivity",
+              "0.2 W/m·K at 50°C mean temperature"
+            ],
+            [
+              "Reaction to fire",
+              "A2-s1-d0 (EN 13501-1)"
+            ],
+            [
+              "Combustibility",
+              "Non-combustible (BS 476 Part IV)"
+            ],
+            [
+              "Fire propagation index",
+              "Pass (BS 476 Part VI)"
+            ],
+            [
+              "Surface spread of flame",
+              "Class 1 (BS 476 Part VII)"
+            ],
+            [
+              "Moisture resistance",
+              "Moisture resistant"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest ArteSeries brochure",
+              "url": "https://www.everestind.com/public/boards-and-panels-assets/pdfs/Everest-ArteSeries-Designer-Ceilings-and-Walls-Brochure.pdf"
+            }
+          ],
+          "sources": [
+            "https://www.everestind.com/boards-and-panels/arteseries-designer-ceilings-and-walls",
+            "https://www.everestind.com/public/boards-and-panels-assets/pdfs/Everest-ArteSeries-Designer-Ceilings-and-Walls-Brochure.pdf"
+          ],
+          "technicalNote": "The current Everest product webpage lists wall-lining boards as 2240 × 1220 mm and ceiling tiles as 595 × 595 mm at 4 mm thickness. The manufacturer brochure lists wall lining as 2440 × 1220 mm and ceiling tiles as 610 × 610 mm or 595 × 595 mm at 4 / 6 mm. Confirm the correct current configuration with us before ordering."
+        },
+        {
+          "id": "electra",
+          "name": "Electra",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "ArteSeries Designer Ceilings & Walls",
+          "category": "Designer ceiling and wall texture",
+          "tagline": "An abstract embossed texture with a distinctive rhythm.",
+          "description": "Electra is one of the named surface textures in Everest’s ArteSeries designer ceiling and wall range. The embossed finish provides a decorative surface option for interior ceiling and wall-lining designs.",
+          "designNote": "The supplied sample has a fine, irregular embossed relief with a tactile, organic appearance.",
+          "images": [
+            "assets/products/everest/electra-1.webp",
+            "assets/products/everest/electra-2.webp"
+          ],
+          "applications": [
+            "Grid ceiling systems",
+            "Decorative wall lining",
+            "Residential interiors",
+            "Commercial and hospitality interiors"
+          ],
+          "features": [
+            "Sag resistant",
+            "Moisture resistant",
+            "Fire performance documented by manufacturer",
+            "Termite proof",
+            "Low maintenance",
+            "Sound insulation up to 26 dB for wall lining"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest ArteSeries Designer Ceilings & Walls"
+            ],
+            [
+              "Ceiling tile size",
+              "595 × 595 mm (current product page); brochure also lists 610 × 610 mm"
+            ],
+            [
+              "Ceiling tile thickness",
+              "4 mm (current product page); brochure lists 4 / 6 mm"
+            ],
+            [
+              "Wall-lining board size",
+              "2240 × 1220 mm (manufacturer webpage)"
+            ],
+            [
+              "Wall-lining thickness",
+              "6 mm"
+            ],
+            [
+              "Type / Category",
+              "Type B / Category 3 (IS 14862:2000)"
+            ],
+            [
+              "Apparent density",
+              "> 1200 kg/m³"
+            ],
+            [
+              "Modulus of rupture (dry)",
+              "> 10 MPa"
+            ],
+            [
+              "Thermal conductivity",
+              "0.2 W/m·K at 50°C mean temperature"
+            ],
+            [
+              "Reaction to fire",
+              "A2-s1-d0 (EN 13501-1)"
+            ],
+            [
+              "Combustibility",
+              "Non-combustible (BS 476 Part IV)"
+            ],
+            [
+              "Fire propagation index",
+              "Pass (BS 476 Part VI)"
+            ],
+            [
+              "Surface spread of flame",
+              "Class 1 (BS 476 Part VII)"
+            ],
+            [
+              "Moisture resistance",
+              "Moisture resistant"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest ArteSeries brochure",
+              "url": "https://www.everestind.com/public/boards-and-panels-assets/pdfs/Everest-ArteSeries-Designer-Ceilings-and-Walls-Brochure.pdf"
+            }
+          ],
+          "sources": [
+            "https://www.everestind.com/boards-and-panels/arteseries-designer-ceilings-and-walls",
+            "https://www.everestind.com/public/boards-and-panels-assets/pdfs/Everest-ArteSeries-Designer-Ceilings-and-Walls-Brochure.pdf"
+          ],
+          "technicalNote": "The current Everest product webpage lists wall-lining boards as 2240 × 1220 mm and ceiling tiles as 595 × 595 mm at 4 mm thickness. The manufacturer brochure lists wall lining as 2440 × 1220 mm and ceiling tiles as 610 × 610 mm or 595 × 595 mm at 4 / 6 mm. Confirm the correct current configuration with us before ordering."
+        },
+        {
+          "id": "oceanic",
+          "name": "Oceanic",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "ArteSeries Designer Ceilings & Walls",
+          "category": "Designer ceiling and wall texture",
+          "tagline": "A flowing texture with a water-inspired character.",
+          "description": "Oceanic is a named texture in Everest’s ArteSeries designer ceiling and wall range. It provides an embossed decorative finish for ceiling and wall-lining applications, with the same published range-level technical characteristics as the other ArteSeries textures.",
+          "designNote": "The supplied sample shows a flowing, irregular embossed pattern with a soft, natural movement.",
+          "images": [
+            "assets/products/everest/oceanic-1.webp",
+            "assets/products/everest/oceanic-2.webp"
+          ],
+          "applications": [
+            "Grid ceiling systems",
+            "Decorative wall lining",
+            "Residential interiors",
+            "Commercial and hospitality interiors"
+          ],
+          "features": [
+            "Sag resistant",
+            "Moisture resistant",
+            "Fire performance documented by manufacturer",
+            "Termite proof",
+            "Low maintenance",
+            "Sound insulation up to 26 dB for wall lining"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest ArteSeries Designer Ceilings & Walls"
+            ],
+            [
+              "Ceiling tile size",
+              "595 × 595 mm (current product page); brochure also lists 610 × 610 mm"
+            ],
+            [
+              "Ceiling tile thickness",
+              "4 mm (current product page); brochure lists 4 / 6 mm"
+            ],
+            [
+              "Wall-lining board size",
+              "2240 × 1220 mm (manufacturer webpage)"
+            ],
+            [
+              "Wall-lining thickness",
+              "6 mm"
+            ],
+            [
+              "Type / Category",
+              "Type B / Category 3 (IS 14862:2000)"
+            ],
+            [
+              "Apparent density",
+              "> 1200 kg/m³"
+            ],
+            [
+              "Modulus of rupture (dry)",
+              "> 10 MPa"
+            ],
+            [
+              "Thermal conductivity",
+              "0.2 W/m·K at 50°C mean temperature"
+            ],
+            [
+              "Reaction to fire",
+              "A2-s1-d0 (EN 13501-1)"
+            ],
+            [
+              "Combustibility",
+              "Non-combustible (BS 476 Part IV)"
+            ],
+            [
+              "Fire propagation index",
+              "Pass (BS 476 Part VI)"
+            ],
+            [
+              "Surface spread of flame",
+              "Class 1 (BS 476 Part VII)"
+            ],
+            [
+              "Moisture resistance",
+              "Moisture resistant"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest ArteSeries brochure",
+              "url": "https://www.everestind.com/public/boards-and-panels-assets/pdfs/Everest-ArteSeries-Designer-Ceilings-and-Walls-Brochure.pdf"
+            }
+          ],
+          "sources": [
+            "https://www.everestind.com/boards-and-panels/arteseries-designer-ceilings-and-walls",
+            "https://www.everestind.com/public/boards-and-panels-assets/pdfs/Everest-ArteSeries-Designer-Ceilings-and-Walls-Brochure.pdf"
+          ],
+          "technicalNote": "The current Everest product webpage lists wall-lining boards as 2240 × 1220 mm and ceiling tiles as 595 × 595 mm at 4 mm thickness. The manufacturer brochure lists wall lining as 2440 × 1220 mm and ceiling tiles as 610 × 610 mm or 595 × 595 mm at 4 / 6 mm. Confirm the correct current configuration with us before ordering."
+        },
+        {
+          "id": "swirl",
+          "name": "Swirl",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "ArteSeries Designer Ceilings & Walls",
+          "category": "Designer ceiling and wall texture",
+          "tagline": "A flowing pattern inspired by ripples in sand.",
+          "description": "Everest describes Swirl as a texture inspired by natural ripples in sand. Its sweeping, curved embossed lines are designed to add warmth and visual movement to interior ceiling and wall surfaces.",
+          "designNote": "The manufacturer describes flowing curved lines arranged in sweeping, intersecting arcs to create a wave-like geometric pattern.",
+          "images": [
+            "assets/products/everest/swirl-1.webp",
+            "assets/products/everest/swirl-2.webp"
+          ],
+          "applications": [
+            "Grid ceiling systems",
+            "Decorative wall lining",
+            "Residential interiors",
+            "Commercial and hospitality interiors"
+          ],
+          "features": [
+            "Sag resistant",
+            "Moisture resistant",
+            "Fire performance documented by manufacturer",
+            "Termite proof",
+            "Low maintenance",
+            "Sound insulation up to 26 dB for wall lining"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest ArteSeries Designer Ceilings & Walls"
+            ],
+            [
+              "Ceiling tile size",
+              "595 × 595 mm (current product page); brochure also lists 610 × 610 mm"
+            ],
+            [
+              "Ceiling tile thickness",
+              "4 mm (current product page); brochure lists 4 / 6 mm"
+            ],
+            [
+              "Wall-lining board size",
+              "2240 × 1220 mm (manufacturer webpage)"
+            ],
+            [
+              "Wall-lining thickness",
+              "6 mm"
+            ],
+            [
+              "Type / Category",
+              "Type B / Category 3 (IS 14862:2000)"
+            ],
+            [
+              "Apparent density",
+              "> 1200 kg/m³"
+            ],
+            [
+              "Modulus of rupture (dry)",
+              "> 10 MPa"
+            ],
+            [
+              "Thermal conductivity",
+              "0.2 W/m·K at 50°C mean temperature"
+            ],
+            [
+              "Reaction to fire",
+              "A2-s1-d0 (EN 13501-1)"
+            ],
+            [
+              "Combustibility",
+              "Non-combustible (BS 476 Part IV)"
+            ],
+            [
+              "Fire propagation index",
+              "Pass (BS 476 Part VI)"
+            ],
+            [
+              "Surface spread of flame",
+              "Class 1 (BS 476 Part VII)"
+            ],
+            [
+              "Moisture resistance",
+              "Moisture resistant"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest ArteSeries brochure",
+              "url": "https://www.everestind.com/public/boards-and-panels-assets/pdfs/Everest-ArteSeries-Designer-Ceilings-and-Walls-Brochure.pdf"
+            }
+          ],
+          "sources": [
+            "https://www.everestind.com/boards-and-panels/arteseries-designer-ceilings-and-walls",
+            "https://www.everestind.com/public/boards-and-panels-assets/pdfs/Everest-ArteSeries-Designer-Ceilings-and-Walls-Brochure.pdf"
+          ],
+          "technicalNote": "The current Everest product webpage lists wall-lining boards as 2240 × 1220 mm and ceiling tiles as 595 × 595 mm at 4 mm thickness. The manufacturer brochure lists wall lining as 2440 × 1220 mm and ceiling tiles as 610 × 610 mm or 595 × 595 mm at 4 / 6 mm. Confirm the correct current configuration with us before ordering."
+        },
+        {
+          "id": "artestone-brick",
+          "name": "Brick",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "ArteSeries Textured Wall Panels · Artestone",
+          "category": "Artestone · Textured wall panel",
+          "tagline": "A layered, masonry-inspired surface with pronounced block-like relief.",
+          "description": "Brick is one of the four named textures in Everest’s Artestone textured wall panel range. The supplied sample has irregular, broad block-like formations that evoke the character of laid stone or masonry. Artestone panels are intended for decorative internal and external wall cladding.",
+          "designNote": "Your supplied pair shows a strongly articulated, block-like relief. The texture name Brick is matched to the manufacturer’s published Artestone texture range.",
+          "images": [
+            "assets/products/everest/artestone-brick-1.jpg",
+            "assets/products/everest/artestone-brick-2.jpg"
+          ],
+          "applications": [
+            "Internal wall cladding",
+            "External wall cladding",
+            "Feature walls in residential spaces",
+            "Commercial, hospitality and retail interiors"
+          ],
+          "features": [
+            "Stone-inspired surface appearance",
+            "Fire-resistant performance stated in manufacturer literature",
+            "Moisture-resistant panel properties",
+            "Impact-resistant performance stated by manufacturer",
+            "Pest and weather resistance stated in manufacturer literature",
+            "Ready-to-install panel format"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest ArteSeries Textured Wall Panels (Artestone)"
+            ],
+            [
+              "Standard sizes",
+              "2440 × 1220 mm / 1220 × 610 mm (manufacturer brochure)"
+            ],
+            [
+              "Thickness",
+              "8 mm (manufacturer brochure; confirm current variant)"
+            ],
+            [
+              "Edge profile",
+              "Square"
+            ],
+            [
+              "Standard weight",
+              "9.6 kg/m²"
+            ],
+            [
+              "Fire resistance",
+              "Non-combustible; BS 476 Part IV"
+            ],
+            [
+              "Moisture resistance",
+              "Moisture resistant; tested as per IS 14862:2000"
+            ],
+            [
+              "Thermal conductivity",
+              "0.0872 W/m·K at mean temperature of 25°C"
+            ],
+            [
+              "Apparent density",
+              "> 1200 kg/m³"
+            ],
+            [
+              "Acoustic insulation",
+              "34 dB for 8 mm (manufacturer brochure)"
+            ],
+            [
+              "Impact strength",
+              "Severe duty category (BS 5234 Part 2)"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest Artestone manufacturer brochure",
+              "url": "https://www.everestind.com/public/boards-and-panels-assets/pdfs/Everest-ArteSeries-Textured-Wall-Panels-Brochure.pdf"
+            }
+          ],
+          "sources": [
+            "https://www.everestind.com/boards-and-panels/arteseries-textured-wall-panels"
+          ],
+          "technicalNote": "The cited Everest brochure lists 8 mm panels and the dimensions shown above. Everest’s current product webpage may present different variant details. Confirm the latest thickness, size, fire classification, fixing system and availability for the exact product before procurement."
+        },
+        {
+          "id": "artestone-crumpled",
+          "name": "Crumpled",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "ArteSeries Textured Wall Panels · Artestone",
+          "category": "Artestone · Textured wall panel",
+          "tagline": "An expressive, folded relief with a naturally irregular surface.",
+          "description": "Crumpled is one of the four named textures in Everest’s Artestone textured wall panel range. Its intersecting creases and uneven raised areas create a sculptural, crumpled-stone appearance for decorative wall cladding.",
+          "designNote": "Your supplied pair shows a dense, irregular network of intersecting creases, closely matching the manufacturer’s Crumpled texture description.",
+          "images": [
+            "assets/products/everest/artestone-crumpled-1.jpg",
+            "assets/products/everest/artestone-crumpled-2.jpg"
+          ],
+          "applications": [
+            "Internal wall cladding",
+            "External wall cladding",
+            "Feature walls",
+            "Residential, commercial and hospitality spaces"
+          ],
+          "features": [
+            "Distinctive crumpled stone-like relief",
+            "Fire-resistant performance stated in manufacturer literature",
+            "Moisture-resistant panel properties",
+            "Impact-resistant performance stated by manufacturer",
+            "Pest and weather resistance stated in manufacturer literature",
+            "Can be painted or polished as required, subject to manufacturer guidance"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest ArteSeries Textured Wall Panels (Artestone)"
+            ],
+            [
+              "Standard sizes",
+              "2440 × 1220 mm / 1220 × 610 mm (manufacturer brochure)"
+            ],
+            [
+              "Thickness",
+              "8 mm (manufacturer brochure; confirm current variant)"
+            ],
+            [
+              "Edge profile",
+              "Square"
+            ],
+            [
+              "Standard weight",
+              "9.6 kg/m²"
+            ],
+            [
+              "Fire resistance",
+              "Non-combustible; BS 476 Part IV"
+            ],
+            [
+              "Moisture resistance",
+              "Moisture resistant; tested as per IS 14862:2000"
+            ],
+            [
+              "Thermal conductivity",
+              "0.0872 W/m·K at mean temperature of 25°C"
+            ],
+            [
+              "Apparent density",
+              "> 1200 kg/m³"
+            ],
+            [
+              "Acoustic insulation",
+              "34 dB for 8 mm (manufacturer brochure)"
+            ],
+            [
+              "Impact strength",
+              "Severe duty category (BS 5234 Part 2)"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest Artestone manufacturer brochure",
+              "url": "https://www.everestind.com/public/boards-and-panels-assets/pdfs/Everest-ArteSeries-Textured-Wall-Panels-Brochure.pdf"
+            }
+          ],
+          "sources": [
+            "https://www.everestind.com/boards-and-panels/arteseries-textured-wall-panels"
+          ],
+          "technicalNote": "The cited Everest brochure lists 8 mm panels and the dimensions shown above. Everest’s current product webpage may present different variant details. Confirm the latest thickness, size, fire classification, fixing system and availability for the exact product before procurement."
+        },
+        {
+          "id": "artestone-miral",
+          "name": "Miral",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "ArteSeries Textured Wall Panels · Artestone",
+          "category": "Artestone · Textured wall panel",
+          "tagline": "A fine, softly rippled stone texture with understated depth.",
+          "description": "Miral is one of the four named textures in Everest’s Artestone textured wall panel range. The supplied sample has a dense, fine-grained and softly rippled relief, offering a more subtle stone-inspired surface for internal or external cladding.",
+          "designNote": "Your supplied pair shows a fine, tightly distributed irregular texture. The Miral name is matched to the manufacturer’s published Artestone texture range.",
+          "images": [
+            "assets/products/everest/artestone-miral-1.jpg",
+            "assets/products/everest/artestone-miral-2.jpg"
+          ],
+          "applications": [
+            "Internal wall cladding",
+            "External wall cladding",
+            "Feature walls",
+            "Residential and commercial projects"
+          ],
+          "features": [
+            "Fine stone-inspired surface texture",
+            "Fire-resistant performance stated in manufacturer literature",
+            "Moisture-resistant panel properties",
+            "Impact-resistant performance stated by manufacturer",
+            "Pest and weather resistance stated in manufacturer literature",
+            "Ready-to-install panel format"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest ArteSeries Textured Wall Panels (Artestone)"
+            ],
+            [
+              "Standard sizes",
+              "2440 × 1220 mm / 1220 × 610 mm (manufacturer brochure)"
+            ],
+            [
+              "Thickness",
+              "8 mm (manufacturer brochure; confirm current variant)"
+            ],
+            [
+              "Edge profile",
+              "Square"
+            ],
+            [
+              "Standard weight",
+              "9.6 kg/m²"
+            ],
+            [
+              "Fire resistance",
+              "Non-combustible; BS 476 Part IV"
+            ],
+            [
+              "Moisture resistance",
+              "Moisture resistant; tested as per IS 14862:2000"
+            ],
+            [
+              "Thermal conductivity",
+              "0.0872 W/m·K at mean temperature of 25°C"
+            ],
+            [
+              "Apparent density",
+              "> 1200 kg/m³"
+            ],
+            [
+              "Acoustic insulation",
+              "34 dB for 8 mm (manufacturer brochure)"
+            ],
+            [
+              "Impact strength",
+              "Severe duty category (BS 5234 Part 2)"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest Artestone manufacturer brochure",
+              "url": "https://www.everestind.com/public/boards-and-panels-assets/pdfs/Everest-ArteSeries-Textured-Wall-Panels-Brochure.pdf"
+            }
+          ],
+          "sources": [
+            "https://www.everestind.com/boards-and-panels/arteseries-textured-wall-panels"
+          ],
+          "technicalNote": "The cited Everest brochure lists 8 mm panels and the dimensions shown above. Everest’s current product webpage may present different variant details. Confirm the latest thickness, size, fire classification, fixing system and availability for the exact product before procurement."
+        },
+        {
+          "id": "artestone-sand-slate",
+          "name": "Sand Slate",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "ArteSeries Textured Wall Panels · Artestone",
+          "category": "Artestone · Textured wall panel",
+          "tagline": "Horizontal, stratified lines inspired by natural slate formations.",
+          "description": "Sand Slate is one of the four named textures in Everest’s Artestone textured wall panel range. Its horizontal, layered relief suggests natural slate formations and creates a linear stone character across a wall surface.",
+          "designNote": "Your supplied pair shows long, horizontal stratified bands and layered relief, matching the Sand Slate texture in the manufacturer’s brochure.",
+          "images": [
+            "assets/products/everest/artestone-sand-slate-1.jpg",
+            "assets/products/everest/artestone-sand-slate-2.jpg"
+          ],
+          "applications": [
+            "Internal wall cladding",
+            "External wall cladding",
+            "Feature walls",
+            "Residential, commercial and hospitality projects"
+          ],
+          "features": [
+            "Layered slate-inspired appearance",
+            "Fire-resistant performance stated in manufacturer literature",
+            "Moisture-resistant panel properties",
+            "Impact-resistant performance stated by manufacturer",
+            "Pest and weather resistance stated in manufacturer literature",
+            "Can be painted or polished subject to project requirements"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest ArteSeries Textured Wall Panels (Artestone)"
+            ],
+            [
+              "Standard sizes",
+              "2440 × 1220 mm / 1220 × 610 mm (manufacturer brochure)"
+            ],
+            [
+              "Thickness",
+              "8 mm (manufacturer brochure; confirm current variant)"
+            ],
+            [
+              "Edge profile",
+              "Square"
+            ],
+            [
+              "Standard weight",
+              "9.6 kg/m²"
+            ],
+            [
+              "Fire resistance",
+              "Non-combustible; BS 476 Part IV"
+            ],
+            [
+              "Moisture resistance",
+              "Moisture resistant; tested as per IS 14862:2000"
+            ],
+            [
+              "Thermal conductivity",
+              "0.0872 W/m·K at mean temperature of 25°C"
+            ],
+            [
+              "Apparent density",
+              "> 1200 kg/m³"
+            ],
+            [
+              "Acoustic insulation",
+              "34 dB for 8 mm (manufacturer brochure)"
+            ],
+            [
+              "Impact strength",
+              "Severe duty category (BS 5234 Part 2)"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest Artestone manufacturer brochure",
+              "url": "https://www.everestind.com/public/boards-and-panels-assets/pdfs/Everest-ArteSeries-Textured-Wall-Panels-Brochure.pdf"
+            }
+          ],
+          "sources": [
+            "https://www.everestind.com/boards-and-panels/arteseries-textured-wall-panels"
+          ],
+          "technicalNote": "The cited Everest brochure lists 8 mm panels and the dimensions shown above. Everest’s current product webpage may present different variant details. Confirm the latest thickness, size, fire classification, fixing system and availability for the exact product before procurement."
+        },
+        {
+          "id": "artewood-teak",
+          "name": "Teak",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "ArteSeries Cement Wood Planks · Artewood",
+          "category": "Artewood · Cement wood plank",
+          "tagline": "A pronounced wood-grain pattern with flowing natural-looking knots.",
+          "description": "Teak is one of the two wood-grain textures identified in Everest’s ArteSeries cement wood plank brochure. The supplied primered sample has prominent flowing grain and a pronounced knot-like feature. Artewood planks are fibre-cement-based boards designed to emulate the look of timber for interior and exterior applications.",
+          "designNote": "The supplied sample appears to be a light or primered finish. The Teak name is assigned by visual comparison with the brochure’s more pronounced, irregular grain sample; the final colour is not represented by this image.",
+          "images": [
+            "assets/products/everest/artewood-teak-1.jpg",
+            "assets/products/everest/artewood-teak-2.jpg"
+          ],
+          "applications": [
+            "External wall cladding",
+            "Internal wall lining",
+            "Concealed ceiling",
+            "Soffit lining",
+            "Gates and fences",
+            "Duct encasement"
+          ],
+          "features": [
+            "Wood-inspired grain without using natural timber",
+            "Moisture resistant",
+            "Weather resistant",
+            "Fire resistant",
+            "Impact resistant",
+            "Termite resistant",
+            "Available in factory-finished shades and primered options, subject to current range"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest ArteSeries Cement Wood Planks (Artewood)"
+            ],
+            [
+              "Specification standard",
+              "IS 14862:2000"
+            ],
+            [
+              "Type / Category",
+              "Type A / Category 3"
+            ],
+            [
+              "Available plank sizes",
+              "3000 × 150 mm / 3000 × 225 mm"
+            ],
+            [
+              "Thickness",
+              "8 mm"
+            ],
+            [
+              "Apparent density",
+              "> 1200 kg/m³"
+            ],
+            [
+              "Modulus of rupture (wet)",
+              "> 8 MPa"
+            ],
+            [
+              "Thermal conductivity",
+              "0.2 W/m·K at 50°C mean temperature"
+            ],
+            [
+              "Moisture resistance",
+              "Moisture resistant"
+            ],
+            [
+              "Reaction to fire",
+              "A2-s1-d0 (EN 13501 Part 1)"
+            ],
+            [
+              "Combustibility",
+              "Non-combustible (BS 476 Part IV)"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest Artewood manufacturer brochure",
+              "url": "https://www.everestind.com/public/boards-and-panels-assets/pdfs/Everest-ArteSeries-Cement-Wood-Planks-Brochure.pdf"
+            }
+          ],
+          "sources": [
+            "https://www.everestind.com/boards-and-panels/arteseries-cement-wood-planks"
+          ],
+          "technicalNote": "The supplied image appears primered/light and should not be treated as the final Teak colour. The brochure lists the plank sizes and technical values shown here. Confirm the current finish, colour, plank profile, installation system and availability with Everest before ordering."
+        },
+        {
+          "id": "artewood-cedar",
+          "name": "Cedar",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "ArteSeries Cement Wood Planks · Artewood",
+          "category": "Artewood · Cement wood plank",
+          "tagline": "A finer, closely spaced grain for a quieter timber-inspired finish.",
+          "description": "Cedar is one of the two wood-grain textures identified in Everest’s ArteSeries cement wood plank brochure. The supplied primered sample has a finer, closely spaced linear grain. Artewood planks are fibre-cement-based boards designed to emulate the look of timber for interior and exterior applications.",
+          "designNote": "The supplied sample appears to be a light or primered finish. The Cedar name is assigned by visual comparison with the brochure’s finer grain sample; the final colour is not represented by this image.",
+          "images": [
+            "assets/products/everest/artewood-cedar-1.jpg",
+            "assets/products/everest/artewood-cedar-2.jpg"
+          ],
+          "applications": [
+            "External wall cladding",
+            "Internal wall lining",
+            "Concealed ceiling",
+            "Soffit lining",
+            "Gates and fences",
+            "Duct encasement"
+          ],
+          "features": [
+            "Wood-inspired grain without using natural timber",
+            "Moisture resistant",
+            "Weather resistant",
+            "Fire resistant",
+            "Impact resistant",
+            "Termite resistant",
+            "Available in factory-finished shades and primered options, subject to current range"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest ArteSeries Cement Wood Planks (Artewood)"
+            ],
+            [
+              "Specification standard",
+              "IS 14862:2000"
+            ],
+            [
+              "Type / Category",
+              "Type A / Category 3"
+            ],
+            [
+              "Available plank sizes",
+              "3000 × 150 mm / 3000 × 225 mm"
+            ],
+            [
+              "Thickness",
+              "8 mm"
+            ],
+            [
+              "Apparent density",
+              "> 1200 kg/m³"
+            ],
+            [
+              "Modulus of rupture (wet)",
+              "> 8 MPa"
+            ],
+            [
+              "Thermal conductivity",
+              "0.2 W/m·K at 50°C mean temperature"
+            ],
+            [
+              "Moisture resistance",
+              "Moisture resistant"
+            ],
+            [
+              "Reaction to fire",
+              "A2-s1-d0 (EN 13501 Part 1)"
+            ],
+            [
+              "Combustibility",
+              "Non-combustible (BS 476 Part IV)"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest Artewood manufacturer brochure",
+              "url": "https://www.everestind.com/public/boards-and-panels-assets/pdfs/Everest-ArteSeries-Cement-Wood-Planks-Brochure.pdf"
+            }
+          ],
+          "sources": [
+            "https://www.everestind.com/boards-and-panels/arteseries-cement-wood-planks"
+          ],
+          "technicalNote": "The supplied image appears primered/light and should not be treated as the final Cedar colour. The brochure lists the plank sizes and technical values shown here. Confirm the current finish, colour, plank profile, installation system and availability with Everest before ordering."
+        },
+        {
+          "id": "jaali-fall",
+          "name": "Fall",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "Everest Designer Jaalis — Botanic",
+          "category": "Designer Jaalis",
+          "designFamily": "Botanic",
+          "tagline": "Repeated leaf-shaped openings arranged in a flowing, overlapping botanical rhythm.",
+          "description": "Fall is an Everest Designer Jaalis pattern in the Botanic design family. Repeated leaf-shaped openings arranged in a flowing, overlapping botanical rhythm.",
+          "designNote": "Repeated leaf-shaped openings arranged in a flowing, overlapping botanical rhythm.",
+          "images": [
+            "assets/products/everest-jaalis/fall.webp",
+            "assets/products/everest-jaalis/fall-detail.webp"
+          ],
+          "applications": [
+            "Partitions",
+            "Feature walls",
+            "Designer wall linings",
+            "Shaft coverings",
+            "Ceilings",
+            "Fences"
+          ],
+          "features": [
+            "Weather resistant",
+            "Moisture resistant",
+            "Termite resistant",
+            "Customisable perforated pattern"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest Designer Jaalis"
+            ],
+            [
+              "Design family",
+              "Botanic"
+            ],
+            [
+              "Everest Board thickness",
+              "18 mm (supplied brochure)"
+            ],
+            [
+              "Everest HD Board thickness",
+              "15 mm (supplied brochure)"
+            ],
+            [
+              "Panel dimensions",
+              "Not specified in the supplied brochure; confirm with manufacturer"
+            ],
+            [
+              "Pattern reference",
+              "Supplied Designer Jaalis brochure, page 4"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest Designer Jaalis brochure",
+              "url": "brochures/everest-designer-jaalis.pdf"
+            }
+          ],
+          "sources": [
+            "Everest Designer Jaalis manufacturer brochure supplied by customer",
+            "https://www.everestind.com/boards-and-panels/cladding-or-facade"
+          ],
+          "technicalNote": "The supplied Designer Jaalis brochure lists Everest Board at 18 mm and Everest HD Board at 15 mm. It does not specify a standard panel width or height for each pattern. Confirm substrate, dimensions, framing, finish and fixing details with Everest before specification.",
+          "brochurePage": 4
+        },
+        {
+          "id": "jaali-fallow",
+          "name": "Fallow",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "Everest Designer Jaalis — Botanic",
+          "category": "Designer Jaalis",
+          "designFamily": "Botanic",
+          "tagline": "Branching foliage and scattered leaf motifs create an organic, garden-inspired screen.",
+          "description": "Fallow is an Everest Designer Jaalis pattern in the Botanic design family. Branching foliage and scattered leaf motifs create an organic, garden-inspired screen.",
+          "designNote": "Branching foliage and scattered leaf motifs create an organic, garden-inspired screen.",
+          "images": [
+            "assets/products/everest-jaalis/fallow.webp",
+            "assets/products/everest-jaalis/fallow-detail.webp"
+          ],
+          "applications": [
+            "Partitions",
+            "Feature walls",
+            "Designer wall linings",
+            "Shaft coverings",
+            "Ceilings",
+            "Fences"
+          ],
+          "features": [
+            "Weather resistant",
+            "Moisture resistant",
+            "Termite resistant",
+            "Customisable perforated pattern"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest Designer Jaalis"
+            ],
+            [
+              "Design family",
+              "Botanic"
+            ],
+            [
+              "Everest Board thickness",
+              "18 mm (supplied brochure)"
+            ],
+            [
+              "Everest HD Board thickness",
+              "15 mm (supplied brochure)"
+            ],
+            [
+              "Panel dimensions",
+              "Not specified in the supplied brochure; confirm with manufacturer"
+            ],
+            [
+              "Pattern reference",
+              "Supplied Designer Jaalis brochure, page 4"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest Designer Jaalis brochure",
+              "url": "brochures/everest-designer-jaalis.pdf"
+            }
+          ],
+          "sources": [
+            "Everest Designer Jaalis manufacturer brochure supplied by customer",
+            "https://www.everestind.com/boards-and-panels/cladding-or-facade"
+          ],
+          "technicalNote": "The supplied Designer Jaalis brochure lists Everest Board at 18 mm and Everest HD Board at 15 mm. It does not specify a standard panel width or height for each pattern. Confirm substrate, dimensions, framing, finish and fixing details with Everest before specification.",
+          "brochurePage": 4
+        },
+        {
+          "id": "jaali-cruz",
+          "name": "Cruz",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "Everest Designer Jaalis — Botanic",
+          "category": "Designer Jaalis",
+          "designFamily": "Botanic",
+          "tagline": "Curved, wave-like botanical forms create a flowing pattern across the panel.",
+          "description": "Cruz is an Everest Designer Jaalis pattern in the Botanic design family. Curved, wave-like botanical forms create a flowing pattern across the panel.",
+          "designNote": "Curved, wave-like botanical forms create a flowing pattern across the panel.",
+          "images": [
+            "assets/products/everest-jaalis/cruz.webp",
+            "assets/products/everest-jaalis/cruz-detail.webp"
+          ],
+          "applications": [
+            "Partitions",
+            "Feature walls",
+            "Designer wall linings",
+            "Shaft coverings",
+            "Ceilings",
+            "Fences"
+          ],
+          "features": [
+            "Weather resistant",
+            "Moisture resistant",
+            "Termite resistant",
+            "Customisable perforated pattern"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest Designer Jaalis"
+            ],
+            [
+              "Design family",
+              "Botanic"
+            ],
+            [
+              "Everest Board thickness",
+              "18 mm (supplied brochure)"
+            ],
+            [
+              "Everest HD Board thickness",
+              "15 mm (supplied brochure)"
+            ],
+            [
+              "Panel dimensions",
+              "Not specified in the supplied brochure; confirm with manufacturer"
+            ],
+            [
+              "Pattern reference",
+              "Supplied Designer Jaalis brochure, page 4"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest Designer Jaalis brochure",
+              "url": "brochures/everest-designer-jaalis.pdf"
+            }
+          ],
+          "sources": [
+            "Everest Designer Jaalis manufacturer brochure supplied by customer",
+            "https://www.everestind.com/boards-and-panels/cladding-or-facade"
+          ],
+          "technicalNote": "The supplied Designer Jaalis brochure lists Everest Board at 18 mm and Everest HD Board at 15 mm. It does not specify a standard panel width or height for each pattern. Confirm substrate, dimensions, framing, finish and fixing details with Everest before specification.",
+          "brochurePage": 4
+        },
+        {
+          "id": "jaali-edge",
+          "name": "Edge",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "Everest Designer Jaalis — Geometric",
+          "category": "Designer Jaalis",
+          "designFamily": "Geometric",
+          "tagline": "Repeated angular vertical cut-outs form a directional, architectural rhythm.",
+          "description": "Edge is an Everest Designer Jaalis pattern in the Geometric design family. Repeated angular vertical cut-outs form a directional, architectural rhythm.",
+          "designNote": "Repeated angular vertical cut-outs form a directional, architectural rhythm.",
+          "images": [
+            "assets/products/everest-jaalis/edge.webp",
+            "assets/products/everest-jaalis/edge-detail.webp"
+          ],
+          "applications": [
+            "Partitions",
+            "Feature walls",
+            "Designer wall linings",
+            "Shaft coverings",
+            "Ceilings",
+            "Fences"
+          ],
+          "features": [
+            "Weather resistant",
+            "Moisture resistant",
+            "Termite resistant",
+            "Customisable perforated pattern"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest Designer Jaalis"
+            ],
+            [
+              "Design family",
+              "Geometric"
+            ],
+            [
+              "Everest Board thickness",
+              "18 mm (supplied brochure)"
+            ],
+            [
+              "Everest HD Board thickness",
+              "15 mm (supplied brochure)"
+            ],
+            [
+              "Panel dimensions",
+              "Not specified in the supplied brochure; confirm with manufacturer"
+            ],
+            [
+              "Pattern reference",
+              "Supplied Designer Jaalis brochure, page 4"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest Designer Jaalis brochure",
+              "url": "brochures/everest-designer-jaalis.pdf"
+            }
+          ],
+          "sources": [
+            "Everest Designer Jaalis manufacturer brochure supplied by customer",
+            "https://www.everestind.com/boards-and-panels/cladding-or-facade"
+          ],
+          "technicalNote": "The supplied Designer Jaalis brochure lists Everest Board at 18 mm and Everest HD Board at 15 mm. It does not specify a standard panel width or height for each pattern. Confirm substrate, dimensions, framing, finish and fixing details with Everest before specification.",
+          "brochurePage": 4
+        },
+        {
+          "id": "jaali-tribeca",
+          "name": "Tribeca",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "Everest Designer Jaalis — Geometric",
+          "category": "Designer Jaalis",
+          "designFamily": "Geometric",
+          "tagline": "Intersecting diagonal lines create an irregular geometric lattice.",
+          "description": "Tribeca is an Everest Designer Jaalis pattern in the Geometric design family. Intersecting diagonal lines create an irregular geometric lattice.",
+          "designNote": "Intersecting diagonal lines create an irregular geometric lattice.",
+          "images": [
+            "assets/products/everest-jaalis/tribeca.webp",
+            "assets/products/everest-jaalis/tribeca-detail.webp"
+          ],
+          "applications": [
+            "Partitions",
+            "Feature walls",
+            "Designer wall linings",
+            "Shaft coverings",
+            "Ceilings",
+            "Fences"
+          ],
+          "features": [
+            "Weather resistant",
+            "Moisture resistant",
+            "Termite resistant",
+            "Customisable perforated pattern"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest Designer Jaalis"
+            ],
+            [
+              "Design family",
+              "Geometric"
+            ],
+            [
+              "Everest Board thickness",
+              "18 mm (supplied brochure)"
+            ],
+            [
+              "Everest HD Board thickness",
+              "15 mm (supplied brochure)"
+            ],
+            [
+              "Panel dimensions",
+              "Not specified in the supplied brochure; confirm with manufacturer"
+            ],
+            [
+              "Pattern reference",
+              "Supplied Designer Jaalis brochure, page 4"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest Designer Jaalis brochure",
+              "url": "brochures/everest-designer-jaalis.pdf"
+            }
+          ],
+          "sources": [
+            "Everest Designer Jaalis manufacturer brochure supplied by customer",
+            "https://www.everestind.com/boards-and-panels/cladding-or-facade"
+          ],
+          "technicalNote": "The supplied Designer Jaalis brochure lists Everest Board at 18 mm and Everest HD Board at 15 mm. It does not specify a standard panel width or height for each pattern. Confirm substrate, dimensions, framing, finish and fixing details with Everest before specification.",
+          "brochurePage": 4
+        },
+        {
+          "id": "jaali-okinawa",
+          "name": "Okinawa",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "Everest Designer Jaalis — Geometric",
+          "category": "Designer Jaalis",
+          "designFamily": "Geometric",
+          "tagline": "A repeating geometric motif combines cube-like forms with smaller perforations.",
+          "description": "Okinawa is an Everest Designer Jaalis pattern in the Geometric design family. A repeating geometric motif combines cube-like forms with smaller perforations.",
+          "designNote": "A repeating geometric motif combines cube-like forms with smaller perforations.",
+          "images": [
+            "assets/products/everest-jaalis/okinawa.webp",
+            "assets/products/everest-jaalis/okinawa-detail.webp"
+          ],
+          "applications": [
+            "Partitions",
+            "Feature walls",
+            "Designer wall linings",
+            "Shaft coverings",
+            "Ceilings",
+            "Fences"
+          ],
+          "features": [
+            "Weather resistant",
+            "Moisture resistant",
+            "Termite resistant",
+            "Customisable perforated pattern"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest Designer Jaalis"
+            ],
+            [
+              "Design family",
+              "Geometric"
+            ],
+            [
+              "Everest Board thickness",
+              "18 mm (supplied brochure)"
+            ],
+            [
+              "Everest HD Board thickness",
+              "15 mm (supplied brochure)"
+            ],
+            [
+              "Panel dimensions",
+              "Not specified in the supplied brochure; confirm with manufacturer"
+            ],
+            [
+              "Pattern reference",
+              "Supplied Designer Jaalis brochure, page 4"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest Designer Jaalis brochure",
+              "url": "brochures/everest-designer-jaalis.pdf"
+            }
+          ],
+          "sources": [
+            "Everest Designer Jaalis manufacturer brochure supplied by customer",
+            "https://www.everestind.com/boards-and-panels/cladding-or-facade"
+          ],
+          "technicalNote": "The supplied Designer Jaalis brochure lists Everest Board at 18 mm and Everest HD Board at 15 mm. It does not specify a standard panel width or height for each pattern. Confirm substrate, dimensions, framing, finish and fixing details with Everest before specification.",
+          "brochurePage": 4
+        },
+        {
+          "id": "jaali-centri",
+          "name": "Centri",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "Everest Designer Jaalis — Royal Classic",
+          "category": "Designer Jaalis",
+          "designFamily": "Royal Classic",
+          "tagline": "Interlocking circular forms create a continuous ornamental pattern.",
+          "description": "Centri is an Everest Designer Jaalis pattern in the Royal Classic design family. Interlocking circular forms create a continuous ornamental pattern.",
+          "designNote": "Interlocking circular forms create a continuous ornamental pattern.",
+          "images": [
+            "assets/products/everest-jaalis/centri.webp",
+            "assets/products/everest-jaalis/centri-detail.webp"
+          ],
+          "applications": [
+            "Partitions",
+            "Feature walls",
+            "Designer wall linings",
+            "Shaft coverings",
+            "Ceilings",
+            "Fences"
+          ],
+          "features": [
+            "Weather resistant",
+            "Moisture resistant",
+            "Termite resistant",
+            "Customisable perforated pattern"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest Designer Jaalis"
+            ],
+            [
+              "Design family",
+              "Royal Classic"
+            ],
+            [
+              "Everest Board thickness",
+              "18 mm (supplied brochure)"
+            ],
+            [
+              "Everest HD Board thickness",
+              "15 mm (supplied brochure)"
+            ],
+            [
+              "Panel dimensions",
+              "Not specified in the supplied brochure; confirm with manufacturer"
+            ],
+            [
+              "Pattern reference",
+              "Supplied Designer Jaalis brochure, page 5"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest Designer Jaalis brochure",
+              "url": "brochures/everest-designer-jaalis.pdf"
+            }
+          ],
+          "sources": [
+            "Everest Designer Jaalis manufacturer brochure supplied by customer",
+            "https://www.everestind.com/boards-and-panels/cladding-or-facade"
+          ],
+          "technicalNote": "The supplied Designer Jaalis brochure lists Everest Board at 18 mm and Everest HD Board at 15 mm. It does not specify a standard panel width or height for each pattern. Confirm substrate, dimensions, framing, finish and fixing details with Everest before specification.",
+          "brochurePage": 5
+        },
+        {
+          "id": "jaali-medina",
+          "name": "Medina",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "Everest Designer Jaalis — Royal Classic",
+          "category": "Designer Jaalis",
+          "designFamily": "Royal Classic",
+          "tagline": "A symmetrical ornamental pattern built from interlocking geometric and star-like motifs.",
+          "description": "Medina is an Everest Designer Jaalis pattern in the Royal Classic design family. A symmetrical ornamental pattern built from interlocking geometric and star-like motifs.",
+          "designNote": "A symmetrical ornamental pattern built from interlocking geometric and star-like motifs.",
+          "images": [
+            "assets/products/everest-jaalis/medina.webp",
+            "assets/products/everest-jaalis/medina-detail.webp"
+          ],
+          "applications": [
+            "Partitions",
+            "Feature walls",
+            "Designer wall linings",
+            "Shaft coverings",
+            "Ceilings",
+            "Fences"
+          ],
+          "features": [
+            "Weather resistant",
+            "Moisture resistant",
+            "Termite resistant",
+            "Customisable perforated pattern"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest Designer Jaalis"
+            ],
+            [
+              "Design family",
+              "Royal Classic"
+            ],
+            [
+              "Everest Board thickness",
+              "18 mm (supplied brochure)"
+            ],
+            [
+              "Everest HD Board thickness",
+              "15 mm (supplied brochure)"
+            ],
+            [
+              "Panel dimensions",
+              "Not specified in the supplied brochure; confirm with manufacturer"
+            ],
+            [
+              "Pattern reference",
+              "Supplied Designer Jaalis brochure, page 5"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest Designer Jaalis brochure",
+              "url": "brochures/everest-designer-jaalis.pdf"
+            }
+          ],
+          "sources": [
+            "Everest Designer Jaalis manufacturer brochure supplied by customer",
+            "https://www.everestind.com/boards-and-panels/cladding-or-facade"
+          ],
+          "technicalNote": "The supplied Designer Jaalis brochure lists Everest Board at 18 mm and Everest HD Board at 15 mm. It does not specify a standard panel width or height for each pattern. Confirm substrate, dimensions, framing, finish and fixing details with Everest before specification.",
+          "brochurePage": 5
+        },
+        {
+          "id": "jaali-tamrin",
+          "name": "Tamrin",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "Everest Designer Jaalis — Royal Classic",
+          "category": "Designer Jaalis",
+          "designFamily": "Royal Classic",
+          "tagline": "A repeating floral or quatrefoil-style motif creates a classic decorative screen.",
+          "description": "Tamrin is an Everest Designer Jaalis pattern in the Royal Classic design family. A repeating floral or quatrefoil-style motif creates a classic decorative screen.",
+          "designNote": "A repeating floral or quatrefoil-style motif creates a classic decorative screen.",
+          "images": [
+            "assets/products/everest-jaalis/tamrin.webp",
+            "assets/products/everest-jaalis/tamrin-detail.webp"
+          ],
+          "applications": [
+            "Partitions",
+            "Feature walls",
+            "Designer wall linings",
+            "Shaft coverings",
+            "Ceilings",
+            "Fences"
+          ],
+          "features": [
+            "Weather resistant",
+            "Moisture resistant",
+            "Termite resistant",
+            "Customisable perforated pattern"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest Designer Jaalis"
+            ],
+            [
+              "Design family",
+              "Royal Classic"
+            ],
+            [
+              "Everest Board thickness",
+              "18 mm (supplied brochure)"
+            ],
+            [
+              "Everest HD Board thickness",
+              "15 mm (supplied brochure)"
+            ],
+            [
+              "Panel dimensions",
+              "Not specified in the supplied brochure; confirm with manufacturer"
+            ],
+            [
+              "Pattern reference",
+              "Supplied Designer Jaalis brochure, page 5"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest Designer Jaalis brochure",
+              "url": "brochures/everest-designer-jaalis.pdf"
+            }
+          ],
+          "sources": [
+            "Everest Designer Jaalis manufacturer brochure supplied by customer",
+            "https://www.everestind.com/boards-and-panels/cladding-or-facade"
+          ],
+          "technicalNote": "The supplied Designer Jaalis brochure lists Everest Board at 18 mm and Everest HD Board at 15 mm. It does not specify a standard panel width or height for each pattern. Confirm substrate, dimensions, framing, finish and fixing details with Everest before specification.",
+          "brochurePage": 5
+        },
+        {
+          "id": "jaali-linea",
+          "name": "Linea",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "Everest Designer Jaalis — High Rise",
+          "category": "Designer Jaalis",
+          "designFamily": "High Rise",
+          "tagline": "Bold diagonal and intersecting linear openings create a layered architectural pattern.",
+          "description": "Linea is an Everest Designer Jaalis pattern in the High Rise design family. Bold diagonal and intersecting linear openings create a layered architectural pattern.",
+          "designNote": "Bold diagonal and intersecting linear openings create a layered architectural pattern.",
+          "images": [
+            "assets/products/everest-jaalis/linea.webp",
+            "assets/products/everest-jaalis/linea-detail.webp"
+          ],
+          "applications": [
+            "Partitions",
+            "Feature walls",
+            "Designer wall linings",
+            "Shaft coverings",
+            "Ceilings",
+            "Fences"
+          ],
+          "features": [
+            "Weather resistant",
+            "Moisture resistant",
+            "Termite resistant",
+            "Customisable perforated pattern"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest Designer Jaalis"
+            ],
+            [
+              "Design family",
+              "High Rise"
+            ],
+            [
+              "Everest Board thickness",
+              "18 mm (supplied brochure)"
+            ],
+            [
+              "Everest HD Board thickness",
+              "15 mm (supplied brochure)"
+            ],
+            [
+              "Panel dimensions",
+              "Not specified in the supplied brochure; confirm with manufacturer"
+            ],
+            [
+              "Pattern reference",
+              "Supplied Designer Jaalis brochure, page 5"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest Designer Jaalis brochure",
+              "url": "brochures/everest-designer-jaalis.pdf"
+            }
+          ],
+          "sources": [
+            "Everest Designer Jaalis manufacturer brochure supplied by customer",
+            "https://www.everestind.com/boards-and-panels/cladding-or-facade"
+          ],
+          "technicalNote": "The supplied Designer Jaalis brochure lists Everest Board at 18 mm and Everest HD Board at 15 mm. It does not specify a standard panel width or height for each pattern. Confirm substrate, dimensions, framing, finish and fixing details with Everest before specification.",
+          "brochurePage": 5
+        },
+        {
+          "id": "jaali-blok",
+          "name": "Blok",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "Everest Designer Jaalis — High Rise",
+          "category": "Designer Jaalis",
+          "designFamily": "High Rise",
+          "tagline": "Repeated diagonal square and diamond motifs form a structured lattice.",
+          "description": "Blok is an Everest Designer Jaalis pattern in the High Rise design family. Repeated diagonal square and diamond motifs form a structured lattice.",
+          "designNote": "Repeated diagonal square and diamond motifs form a structured lattice.",
+          "images": [
+            "assets/products/everest-jaalis/blok.webp",
+            "assets/products/everest-jaalis/blok-detail.webp"
+          ],
+          "applications": [
+            "Partitions",
+            "Feature walls",
+            "Designer wall linings",
+            "Shaft coverings",
+            "Ceilings",
+            "Fences"
+          ],
+          "features": [
+            "Weather resistant",
+            "Moisture resistant",
+            "Termite resistant",
+            "Customisable perforated pattern"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest Designer Jaalis"
+            ],
+            [
+              "Design family",
+              "High Rise"
+            ],
+            [
+              "Everest Board thickness",
+              "18 mm (supplied brochure)"
+            ],
+            [
+              "Everest HD Board thickness",
+              "15 mm (supplied brochure)"
+            ],
+            [
+              "Panel dimensions",
+              "Not specified in the supplied brochure; confirm with manufacturer"
+            ],
+            [
+              "Pattern reference",
+              "Supplied Designer Jaalis brochure, page 5"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest Designer Jaalis brochure",
+              "url": "brochures/everest-designer-jaalis.pdf"
+            }
+          ],
+          "sources": [
+            "Everest Designer Jaalis manufacturer brochure supplied by customer",
+            "https://www.everestind.com/boards-and-panels/cladding-or-facade"
+          ],
+          "technicalNote": "The supplied Designer Jaalis brochure lists Everest Board at 18 mm and Everest HD Board at 15 mm. It does not specify a standard panel width or height for each pattern. Confirm substrate, dimensions, framing, finish and fixing details with Everest before specification.",
+          "brochurePage": 5
+        },
+        {
+          "id": "jaali-plus",
+          "name": "Plus",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "Everest Designer Jaalis — High Rise",
+          "category": "Designer Jaalis",
+          "designFamily": "High Rise",
+          "tagline": "A regular field of small plus-shaped openings gives the panel a minimal geometric character.",
+          "description": "Plus is an Everest Designer Jaalis pattern in the High Rise design family. A regular field of small plus-shaped openings gives the panel a minimal geometric character.",
+          "designNote": "A regular field of small plus-shaped openings gives the panel a minimal geometric character.",
+          "images": [
+            "assets/products/everest-jaalis/plus.webp",
+            "assets/products/everest-jaalis/plus-detail.webp"
+          ],
+          "applications": [
+            "Partitions",
+            "Feature walls",
+            "Designer wall linings",
+            "Shaft coverings",
+            "Ceilings",
+            "Fences"
+          ],
+          "features": [
+            "Weather resistant",
+            "Moisture resistant",
+            "Termite resistant",
+            "Customisable perforated pattern"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest Designer Jaalis"
+            ],
+            [
+              "Design family",
+              "High Rise"
+            ],
+            [
+              "Everest Board thickness",
+              "18 mm (supplied brochure)"
+            ],
+            [
+              "Everest HD Board thickness",
+              "15 mm (supplied brochure)"
+            ],
+            [
+              "Panel dimensions",
+              "Not specified in the supplied brochure; confirm with manufacturer"
+            ],
+            [
+              "Pattern reference",
+              "Supplied Designer Jaalis brochure, page 5"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest Designer Jaalis brochure",
+              "url": "brochures/everest-designer-jaalis.pdf"
+            }
+          ],
+          "sources": [
+            "Everest Designer Jaalis manufacturer brochure supplied by customer",
+            "https://www.everestind.com/boards-and-panels/cladding-or-facade"
+          ],
+          "technicalNote": "The supplied Designer Jaalis brochure lists Everest Board at 18 mm and Everest HD Board at 15 mm. It does not specify a standard panel width or height for each pattern. Confirm substrate, dimensions, framing, finish and fixing details with Everest before specification.",
+          "brochurePage": 5
+        },
+        {
+          "id": "jaali-tropi",
+          "name": "Tropi",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "Everest Designer Jaalis — Sparkle",
+          "category": "Designer Jaalis",
+          "designFamily": "Sparkle",
+          "tagline": "Perforations in varied circular sizes create a scattered, organic composition.",
+          "description": "Tropi is an Everest Designer Jaalis pattern in the Sparkle design family. Perforations in varied circular sizes create a scattered, organic composition.",
+          "designNote": "Perforations in varied circular sizes create a scattered, organic composition.",
+          "images": [
+            "assets/products/everest-jaalis/tropi.webp",
+            "assets/products/everest-jaalis/tropi-detail.webp"
+          ],
+          "applications": [
+            "Partitions",
+            "Feature walls",
+            "Designer wall linings",
+            "Shaft coverings",
+            "Ceilings",
+            "Fences"
+          ],
+          "features": [
+            "Weather resistant",
+            "Moisture resistant",
+            "Termite resistant",
+            "Customisable perforated pattern"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest Designer Jaalis"
+            ],
+            [
+              "Design family",
+              "Sparkle"
+            ],
+            [
+              "Everest Board thickness",
+              "18 mm (supplied brochure)"
+            ],
+            [
+              "Everest HD Board thickness",
+              "15 mm (supplied brochure)"
+            ],
+            [
+              "Panel dimensions",
+              "Not specified in the supplied brochure; confirm with manufacturer"
+            ],
+            [
+              "Pattern reference",
+              "Supplied Designer Jaalis brochure, page 6"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest Designer Jaalis brochure",
+              "url": "brochures/everest-designer-jaalis.pdf"
+            }
+          ],
+          "sources": [
+            "Everest Designer Jaalis manufacturer brochure supplied by customer",
+            "https://www.everestind.com/boards-and-panels/cladding-or-facade"
+          ],
+          "technicalNote": "The supplied Designer Jaalis brochure lists Everest Board at 18 mm and Everest HD Board at 15 mm. It does not specify a standard panel width or height for each pattern. Confirm substrate, dimensions, framing, finish and fixing details with Everest before specification.",
+          "brochurePage": 6
+        },
+        {
+          "id": "jaali-orb",
+          "name": "Orb",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "Everest Designer Jaalis — Sparkle",
+          "category": "Designer Jaalis",
+          "designFamily": "Sparkle",
+          "tagline": "Branching curved lines connect circular openings in a nature-inspired pattern.",
+          "description": "Orb is an Everest Designer Jaalis pattern in the Sparkle design family. Branching curved lines connect circular openings in a nature-inspired pattern.",
+          "designNote": "Branching curved lines connect circular openings in a nature-inspired pattern.",
+          "images": [
+            "assets/products/everest-jaalis/orb.webp",
+            "assets/products/everest-jaalis/orb-detail.webp"
+          ],
+          "applications": [
+            "Partitions",
+            "Feature walls",
+            "Designer wall linings",
+            "Shaft coverings",
+            "Ceilings",
+            "Fences"
+          ],
+          "features": [
+            "Weather resistant",
+            "Moisture resistant",
+            "Termite resistant",
+            "Customisable perforated pattern"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest Designer Jaalis"
+            ],
+            [
+              "Design family",
+              "Sparkle"
+            ],
+            [
+              "Everest Board thickness",
+              "18 mm (supplied brochure)"
+            ],
+            [
+              "Everest HD Board thickness",
+              "15 mm (supplied brochure)"
+            ],
+            [
+              "Panel dimensions",
+              "Not specified in the supplied brochure; confirm with manufacturer"
+            ],
+            [
+              "Pattern reference",
+              "Supplied Designer Jaalis brochure, page 6"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest Designer Jaalis brochure",
+              "url": "brochures/everest-designer-jaalis.pdf"
+            }
+          ],
+          "sources": [
+            "Everest Designer Jaalis manufacturer brochure supplied by customer",
+            "https://www.everestind.com/boards-and-panels/cladding-or-facade"
+          ],
+          "technicalNote": "The supplied Designer Jaalis brochure lists Everest Board at 18 mm and Everest HD Board at 15 mm. It does not specify a standard panel width or height for each pattern. Confirm substrate, dimensions, framing, finish and fixing details with Everest before specification.",
+          "brochurePage": 6
+        },
+        {
+          "id": "jaali-salla",
+          "name": "Salla",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "Everest Designer Jaalis — Sparkle",
+          "category": "Designer Jaalis",
+          "designFamily": "Sparkle",
+          "tagline": "Small repeated triangular openings create a light, rhythmic geometric surface.",
+          "description": "Salla is an Everest Designer Jaalis pattern in the Sparkle design family. Small repeated triangular openings create a light, rhythmic geometric surface.",
+          "designNote": "Small repeated triangular openings create a light, rhythmic geometric surface.",
+          "images": [
+            "assets/products/everest-jaalis/salla.webp",
+            "assets/products/everest-jaalis/salla-detail.webp"
+          ],
+          "applications": [
+            "Partitions",
+            "Feature walls",
+            "Designer wall linings",
+            "Shaft coverings",
+            "Ceilings",
+            "Fences"
+          ],
+          "features": [
+            "Weather resistant",
+            "Moisture resistant",
+            "Termite resistant",
+            "Customisable perforated pattern"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest Designer Jaalis"
+            ],
+            [
+              "Design family",
+              "Sparkle"
+            ],
+            [
+              "Everest Board thickness",
+              "18 mm (supplied brochure)"
+            ],
+            [
+              "Everest HD Board thickness",
+              "15 mm (supplied brochure)"
+            ],
+            [
+              "Panel dimensions",
+              "Not specified in the supplied brochure; confirm with manufacturer"
+            ],
+            [
+              "Pattern reference",
+              "Supplied Designer Jaalis brochure, page 6"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest Designer Jaalis brochure",
+              "url": "brochures/everest-designer-jaalis.pdf"
+            }
+          ],
+          "sources": [
+            "Everest Designer Jaalis manufacturer brochure supplied by customer",
+            "https://www.everestind.com/boards-and-panels/cladding-or-facade"
+          ],
+          "technicalNote": "The supplied Designer Jaalis brochure lists Everest Board at 18 mm and Everest HD Board at 15 mm. It does not specify a standard panel width or height for each pattern. Confirm substrate, dimensions, framing, finish and fixing details with Everest before specification.",
+          "brochurePage": 6
+        },
+        {
+          "id": "jaali-splint",
+          "name": "Splint",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "Everest Designer Jaalis — Linear",
+          "category": "Designer Jaalis",
+          "designFamily": "Linear",
+          "tagline": "Narrow vertical slots are arranged in an irregular linear rhythm.",
+          "description": "Splint is an Everest Designer Jaalis pattern in the Linear design family. Narrow vertical slots are arranged in an irregular linear rhythm.",
+          "designNote": "Narrow vertical slots are arranged in an irregular linear rhythm.",
+          "images": [
+            "assets/products/everest-jaalis/splint.webp",
+            "assets/products/everest-jaalis/splint-detail.webp"
+          ],
+          "applications": [
+            "Partitions",
+            "Feature walls",
+            "Designer wall linings",
+            "Shaft coverings",
+            "Ceilings",
+            "Fences"
+          ],
+          "features": [
+            "Weather resistant",
+            "Moisture resistant",
+            "Termite resistant",
+            "Customisable perforated pattern"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest Designer Jaalis"
+            ],
+            [
+              "Design family",
+              "Linear"
+            ],
+            [
+              "Everest Board thickness",
+              "18 mm (supplied brochure)"
+            ],
+            [
+              "Everest HD Board thickness",
+              "15 mm (supplied brochure)"
+            ],
+            [
+              "Panel dimensions",
+              "Not specified in the supplied brochure; confirm with manufacturer"
+            ],
+            [
+              "Pattern reference",
+              "Supplied Designer Jaalis brochure, page 6"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest Designer Jaalis brochure",
+              "url": "brochures/everest-designer-jaalis.pdf"
+            }
+          ],
+          "sources": [
+            "Everest Designer Jaalis manufacturer brochure supplied by customer",
+            "https://www.everestind.com/boards-and-panels/cladding-or-facade"
+          ],
+          "technicalNote": "The supplied Designer Jaalis brochure lists Everest Board at 18 mm and Everest HD Board at 15 mm. It does not specify a standard panel width or height for each pattern. Confirm substrate, dimensions, framing, finish and fixing details with Everest before specification.",
+          "brochurePage": 6
+        },
+        {
+          "id": "jaali-sioux",
+          "name": "Sioux",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "Everest Designer Jaalis — Linear",
+          "category": "Designer Jaalis",
+          "designFamily": "Linear",
+          "tagline": "Directional paired slots create a repeated chevron-like pattern.",
+          "description": "Sioux is an Everest Designer Jaalis pattern in the Linear design family. Directional paired slots create a repeated chevron-like pattern.",
+          "designNote": "Directional paired slots create a repeated chevron-like pattern.",
+          "images": [
+            "assets/products/everest-jaalis/sioux.webp",
+            "assets/products/everest-jaalis/sioux-detail.webp"
+          ],
+          "applications": [
+            "Partitions",
+            "Feature walls",
+            "Designer wall linings",
+            "Shaft coverings",
+            "Ceilings",
+            "Fences"
+          ],
+          "features": [
+            "Weather resistant",
+            "Moisture resistant",
+            "Termite resistant",
+            "Customisable perforated pattern"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest Designer Jaalis"
+            ],
+            [
+              "Design family",
+              "Linear"
+            ],
+            [
+              "Everest Board thickness",
+              "18 mm (supplied brochure)"
+            ],
+            [
+              "Everest HD Board thickness",
+              "15 mm (supplied brochure)"
+            ],
+            [
+              "Panel dimensions",
+              "Not specified in the supplied brochure; confirm with manufacturer"
+            ],
+            [
+              "Pattern reference",
+              "Supplied Designer Jaalis brochure, page 6"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest Designer Jaalis brochure",
+              "url": "brochures/everest-designer-jaalis.pdf"
+            }
+          ],
+          "sources": [
+            "Everest Designer Jaalis manufacturer brochure supplied by customer",
+            "https://www.everestind.com/boards-and-panels/cladding-or-facade"
+          ],
+          "technicalNote": "The supplied Designer Jaalis brochure lists Everest Board at 18 mm and Everest HD Board at 15 mm. It does not specify a standard panel width or height for each pattern. Confirm substrate, dimensions, framing, finish and fixing details with Everest before specification.",
+          "brochurePage": 6
+        },
+        {
+          "id": "jaali-nova",
+          "name": "Nova",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "Everest Designer Jaalis — Linear",
+          "category": "Designer Jaalis",
+          "designFamily": "Linear",
+          "tagline": "Dotted lines connect into a network of intersecting triangles and angular forms.",
+          "description": "Nova is an Everest Designer Jaalis pattern in the Linear design family. Dotted lines connect into a network of intersecting triangles and angular forms.",
+          "designNote": "Dotted lines connect into a network of intersecting triangles and angular forms.",
+          "images": [
+            "assets/products/everest-jaalis/nova.webp",
+            "assets/products/everest-jaalis/nova-detail.webp"
+          ],
+          "applications": [
+            "Partitions",
+            "Feature walls",
+            "Designer wall linings",
+            "Shaft coverings",
+            "Ceilings",
+            "Fences"
+          ],
+          "features": [
+            "Weather resistant",
+            "Moisture resistant",
+            "Termite resistant",
+            "Customisable perforated pattern"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest Designer Jaalis"
+            ],
+            [
+              "Design family",
+              "Linear"
+            ],
+            [
+              "Everest Board thickness",
+              "18 mm (supplied brochure)"
+            ],
+            [
+              "Everest HD Board thickness",
+              "15 mm (supplied brochure)"
+            ],
+            [
+              "Panel dimensions",
+              "Not specified in the supplied brochure; confirm with manufacturer"
+            ],
+            [
+              "Pattern reference",
+              "Supplied Designer Jaalis brochure, page 6"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest Designer Jaalis brochure",
+              "url": "brochures/everest-designer-jaalis.pdf"
+            }
+          ],
+          "sources": [
+            "Everest Designer Jaalis manufacturer brochure supplied by customer",
+            "https://www.everestind.com/boards-and-panels/cladding-or-facade"
+          ],
+          "technicalNote": "The supplied Designer Jaalis brochure lists Everest Board at 18 mm and Everest HD Board at 15 mm. It does not specify a standard panel width or height for each pattern. Confirm substrate, dimensions, framing, finish and fixing details with Everest before specification.",
+          "brochurePage": 6
+        },
+        {
+          "id": "jaali-blossom",
+          "name": "Blossom",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "Everest Designer Jaalis — Celebration",
+          "category": "Designer Jaalis",
+          "designFamily": "Celebration",
+          "tagline": "Large and small floral motifs are distributed across the panel in a botanical composition.",
+          "description": "Blossom is an Everest Designer Jaalis pattern in the Celebration design family. Large and small floral motifs are distributed across the panel in a botanical composition.",
+          "designNote": "Large and small floral motifs are distributed across the panel in a botanical composition.",
+          "images": [
+            "assets/products/everest-jaalis/blossom.webp",
+            "assets/products/everest-jaalis/blossom-detail.webp"
+          ],
+          "applications": [
+            "Partitions",
+            "Feature walls",
+            "Designer wall linings",
+            "Shaft coverings",
+            "Ceilings",
+            "Fences"
+          ],
+          "features": [
+            "Weather resistant",
+            "Moisture resistant",
+            "Termite resistant",
+            "Customisable perforated pattern"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest Designer Jaalis"
+            ],
+            [
+              "Design family",
+              "Celebration"
+            ],
+            [
+              "Everest Board thickness",
+              "18 mm (supplied brochure)"
+            ],
+            [
+              "Everest HD Board thickness",
+              "15 mm (supplied brochure)"
+            ],
+            [
+              "Panel dimensions",
+              "Not specified in the supplied brochure; confirm with manufacturer"
+            ],
+            [
+              "Pattern reference",
+              "Supplied Designer Jaalis brochure, page 7"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest Designer Jaalis brochure",
+              "url": "brochures/everest-designer-jaalis.pdf"
+            }
+          ],
+          "sources": [
+            "Everest Designer Jaalis manufacturer brochure supplied by customer",
+            "https://www.everestind.com/boards-and-panels/cladding-or-facade"
+          ],
+          "technicalNote": "The supplied Designer Jaalis brochure lists Everest Board at 18 mm and Everest HD Board at 15 mm. It does not specify a standard panel width or height for each pattern. Confirm substrate, dimensions, framing, finish and fixing details with Everest before specification.",
+          "brochurePage": 7
+        },
+        {
+          "id": "jaali-bloom",
+          "name": "Bloom",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "Everest Designer Jaalis — Celebration",
+          "category": "Designer Jaalis",
+          "designFamily": "Celebration",
+          "tagline": "Suspended pendant-like forms combine stars, circles and leaf-shaped perforations.",
+          "description": "Bloom is an Everest Designer Jaalis pattern in the Celebration design family. Suspended pendant-like forms combine stars, circles and leaf-shaped perforations.",
+          "designNote": "Suspended pendant-like forms combine stars, circles and leaf-shaped perforations.",
+          "images": [
+            "assets/products/everest-jaalis/bloom.webp",
+            "assets/products/everest-jaalis/bloom-detail.webp"
+          ],
+          "applications": [
+            "Partitions",
+            "Feature walls",
+            "Designer wall linings",
+            "Shaft coverings",
+            "Ceilings",
+            "Fences"
+          ],
+          "features": [
+            "Weather resistant",
+            "Moisture resistant",
+            "Termite resistant",
+            "Customisable perforated pattern"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest Designer Jaalis"
+            ],
+            [
+              "Design family",
+              "Celebration"
+            ],
+            [
+              "Everest Board thickness",
+              "18 mm (supplied brochure)"
+            ],
+            [
+              "Everest HD Board thickness",
+              "15 mm (supplied brochure)"
+            ],
+            [
+              "Panel dimensions",
+              "Not specified in the supplied brochure; confirm with manufacturer"
+            ],
+            [
+              "Pattern reference",
+              "Supplied Designer Jaalis brochure, page 7"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest Designer Jaalis brochure",
+              "url": "brochures/everest-designer-jaalis.pdf"
+            }
+          ],
+          "sources": [
+            "Everest Designer Jaalis manufacturer brochure supplied by customer",
+            "https://www.everestind.com/boards-and-panels/cladding-or-facade"
+          ],
+          "technicalNote": "The supplied Designer Jaalis brochure lists Everest Board at 18 mm and Everest HD Board at 15 mm. It does not specify a standard panel width or height for each pattern. Confirm substrate, dimensions, framing, finish and fixing details with Everest before specification.",
+          "brochurePage": 7
+        }
+      ],
+      "manufacturerUrl": "https://www.everestind.com/boards-and-panels/arteseries-designer-ceilings-and-walls"
+    },
+    "norisys": {
+      "name": "Norisys",
+      "slug": "norisys",
+      "products": [],
+      "manufacturerUrl": "https://www.norisys.com/"
+    },
+    "magicrete": {
+      "name": "Magicrete",
+      "slug": "magicrete",
+      "products": [],
+      "manufacturerUrl": "https://www.magicrete.in/"
+    }
+  }
+}

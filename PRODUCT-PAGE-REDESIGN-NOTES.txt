@@ -1,0 +1,26 @@
+PREMIUM EVEREST PRODUCT PAGE REDESIGN
+
+What changed
+- Rebuilt all eight Everest ArteSeries product detail pages with a premium editorial / architectural presentation.
+- Added a dark collection hero, oversized product typography, large finish photography, secondary finish view, and direct enquiry actions.
+- Added a feature strip, design-story section, finish gallery, manufacturer project/application imagery, technical profile, application list, related products, and enquiry band.
+- Kept the exact supplied product finish photographs as the primary product imagery.
+- Added additional contextual images from Everest Industries' official portfolio. These are explicitly labelled as application references and are not represented as the exact selected finish.
+- Retained manufacturer technical information, technical notes, source links, and WhatsApp enquiry links.
+- Existing homepage, brand pages, solutions pages, and scroll animation files were not redesigned by this update.
+
+Image sources (Everest Industries official website)
+- https://www.everestind.com/boards-and-panels/portfolio
+- https://www.everestind.com/public/boards-and-panels-assets/images/portfolio/extras/Extra_01.webp
+- https://www.everestind.com/public/boards-and-panels-assets/images/portfolio/aakash-institute/aakash_institute_02.webp
+- https://www.everestind.com/public/boards-and-panels-assets/images/portfolio/extras/Extra_09.webp
+
+The application images are loaded from Everest's official image URLs. They require an internet connection and may be subject to changes on the manufacturer's website.
+
+Files changed
+- products/everest/*.html
+- catalogue.css
+- catalogue.js
+
+Installation
+Replace the website folder with the contents of this updated package. Keep the assets, data, scripts and folder structure intact. Run via a web server / hosting environment, not by opening HTML files using file://.

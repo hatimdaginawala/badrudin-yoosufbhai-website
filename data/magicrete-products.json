@@ -1,0 +1,599 @@
+[
+  {
+    "slug": "aac-blocks",
+    "name": "AAC Blocks",
+    "category": "AAC Walling",
+    "eyebrow": "AUTOCLAVED AERATED CONCRETE",
+    "short": "Lightweight, precision-made walling blocks for residential, commercial and industrial construction.",
+    "description": "Magicrete AAC (Autoclaved Aerated Concrete) blocks are lightweight walling materials manufactured using cement, gypsum, lime, fly ash, water and an aerating agent. The blocks are autoclaved to develop strength and durability. Their uniform shape, larger format and ease of installation support faster wall construction and reduced structural dead load.",
+    "image": "assets/magicrete/aac-blocks-cutout.png",
+    "gallery": [
+      "assets/magicrete/aac-blocks-cutout.png",
+      "assets/magicrete/magicrete-construction-hero.png"
+    ],
+    "applications": [
+      "Residential buildings",
+      "High-rise constructions",
+      "Commercial complexes",
+      "Partition and exterior walls",
+      "Industrial structures",
+      "Boundary walls",
+      "Institutional buildings",
+      "Soundproof enclosures"
+    ],
+    "features": [
+      "Lightweight walling material",
+      "Thermal insulation",
+      "Fire resistance",
+      "Sound absorption",
+      "Uniform dimensions for thin-bed joints",
+      "Fly-ash based green walling material",
+      "Conforms to IS 2185 (Part 3):2015 as stated in the supplied data sheet",
+      "GRIHA recognition stated in the supplied data sheet"
+    ],
+    "specs": [
+      [
+        "Standard block length × height",
+        "600 × 200 mm"
+      ],
+      [
+        "Thickness options",
+        "75, 100, 150, 200 and 225 mm"
+      ],
+      [
+        "Additional sizes shown in coverage table",
+        "600 × 230 × 230 mm; 600 × 200 × 300 mm; 625 mm length formats"
+      ],
+      [
+        "Dimensional tolerance",
+        "Length ±5 mm; height and width ±3 mm"
+      ],
+      [
+        "Typical block weight",
+        "6–20 kg, depending on size"
+      ],
+      [
+        "Compressive strength",
+        "≥4.0 N/mm² (Grade 1)"
+      ],
+      [
+        "Oven dry density",
+        "560–650 kg/m³ (results); requirement 551–650 kg/m³"
+      ],
+      [
+        "Fire resistance",
+        "4 hours for 150 mm thick wall (reported result)"
+      ],
+      [
+        "Thermal conductivity",
+        "0.16 W/m·K"
+      ],
+      [
+        "Sound reduction",
+        "43 dB for 100 mm thick wall"
+      ],
+      [
+        "Modulus of elasticity",
+        "2040 MPa"
+      ],
+      [
+        "Thermal resistance",
+        "0.95 m²K/W (200 mm width) @ 0.21 W/mK"
+      ],
+      [
+        "Drying shrinkage",
+        "0.04% (reported result); maximum 0.05% for Grade 1"
+      ],
+      [
+        "Capillary water absorption",
+        "180 max (as tabled in supplied data sheet)"
+      ],
+      [
+        "Standard",
+        "IS 2185 (Part 3):2015; Grade 1"
+      ]
+    ],
+    "variants": [
+      "600 × 200 × 75 mm",
+      "600 × 200 × 100 mm",
+      "600 × 200 × 150 mm",
+      "600 × 200 × 200 mm",
+      "600 × 200 × 225 mm",
+      "600 × 200 × 230 mm",
+      "600 × 200 × 300 mm",
+      "625 × 200 × 100 mm",
+      "625 × 200 × 150 mm",
+      "625 × 200 × 200 mm",
+      "625 × 240 × 100 mm",
+      "625 × 240 × 150 mm",
+      "625 × 240 × 200 mm",
+      "625 × 250 × 100 mm",
+      "625 × 250 × 150 mm",
+      "625 × 250 × 200 mm",
+      "625 × 250 × 225 mm"
+    ],
+    "notes": "The technical data sheet notes that test values are obtained under laboratory conditions at 27 ± 2°C and may vary with site conditions and testing/application methods. The coverage table includes additional size formats; confirm currently available sizes and plant-specific formats before ordering.",
+    "source": "AAC Blocks Technical Data Sheet, revision MBS-AAC-V05-01/26, pages 2–4; Walling Solutions brochure, pages 5–6."
+  },
+  {
+    "slug": "power-mesh",
+    "name": "Power Mesh",
+    "category": "Wall Reinforcement",
+    "eyebrow": "AAC MASONRY REINFORCEMENT",
+    "short": "Reinforcement mesh for horizontal AAC masonry joints, intended to improve wall stability and crack control.",
+    "description": "Magicrete Power Mesh is presented in the supplied Walling Solutions brochure as a bed-joint reinforcement solution for horizontal AAC masonry. The brochure describes reinforcement as a way to amplify the lateral stability of walls and diminish crack occurrence. It is shown as an alternative reinforcement approach to conventional bond beam/coping in the brochure campaign.",
+    "image": "assets/magicrete/power-mesh-brochure.png",
+    "gallery": [
+      "assets/magicrete/power-mesh-brochure.png"
+    ],
+    "applications": [
+      "AAC block masonry",
+      "Horizontal bed-joint reinforcement",
+      "Wall crack-control detailing"
+    ],
+    "features": [
+      "Used as horizontal bed-joint reinforcement",
+      "Intended to improve lateral wall stability",
+      "Helps diminish crack occurrence",
+      "Brochure recommends use with Magicrete Block Joining Mortar"
+    ],
+    "specs": [
+      [
+        "Product type",
+        "AAC masonry bed-joint reinforcement mesh"
+      ],
+      [
+        "Installation position",
+        "Horizontal bed joints"
+      ],
+      [
+        "Brochure guidance",
+        "Use in AAC block masonry as reinforcement"
+      ],
+      [
+        "Reference standard cited",
+        "IS 6041:1985"
+      ]
+    ],
+    "notes": "The brochure does not provide mesh width, roll length, tensile strength, or a detailed installation specification. Confirm the exact mesh specification and installation design with the manufacturer/technical team.",
+    "source": "Walling Solutions brochure, page 7."
+  },
+  {
+    "slug": "block-joining-mortar",
+    "name": "Block Joining Mortar",
+    "category": "Mortars & Plasters",
+    "eyebrow": "THIN-BED MASONRY MORTAR",
+    "short": "Premixed mortar for AAC block joints, specified for thin-bed application.",
+    "description": "Magicrete Block Joining Mortar is a premixed blend intended for AAC block masonry. The supplied technical data sheet recommends purpose-made thin-bed mortar for dimensional AAC blocks and identifies 3–5 mm joint thickness in its application guidance. The Walling Solutions brochure lists product features and packaging information.",
+    "image": "assets/magicrete/block-joining-mortar.png",
+    "gallery": [
+      "assets/magicrete/block-joining-mortar.png"
+    ],
+    "applications": [
+      "AAC block bed joints",
+      "AAC block head joints",
+      "Thin-bed block masonry"
+    ],
+    "features": [
+      "High bond strength",
+      "No shrinkage cracks (brochure feature claim)",
+      "High thermal insulation (brochure feature claim)",
+      "Shock and impact resistant",
+      "Superior adhesion",
+      "High compressive and tensile strength"
+    ],
+    "specs": [
+      [
+        "Appearance",
+        "Grey powder"
+      ],
+      [
+        "Water required",
+        "35%"
+      ],
+      [
+        "Pot life",
+        "Approximately 1.5–2 hours"
+      ],
+      [
+        "Curing",
+        "Not required"
+      ],
+      [
+        "Tensile adhesive strength",
+        ">0.41 N/mm² (as per ASTM C1660)"
+      ],
+      [
+        "Coverage",
+        "170–180 sq.ft. for 4-inch blocks (brochure figure)"
+      ],
+      [
+        "Packaging",
+        "30 kg and 40 kg bags"
+      ],
+      [
+        "Recommended joint thickness",
+        "3–5 mm (AAC technical data sheet guidance)"
+      ]
+    ],
+    "notes": "Coverage depends on block size, joint thickness, substrate and site practice. The brochure does not state a batch-specific shelf life; verify current packaging and technical documentation before use.",
+    "source": "Walling Solutions brochure, page 8; AAC Blocks Technical Data Sheet, page 6."
+  },
+  {
+    "slug": "readymix-plaster",
+    "name": "Readymix Plaster",
+    "category": "Mortars & Plasters",
+    "eyebrow": "PREMIXED WALL PLASTER",
+    "short": "Premixed plaster for wall finishing, with published strength and coverage specifications.",
+    "description": "Magicrete Readymix Plaster is presented as a premixed plaster product for wall finishing. The supplied brochure provides technical specifications for aggregate size, density, compressive and flexural strength, water retentivity, coverage and application thickness.",
+    "image": "assets/magicrete/readymix-plaster.png",
+    "gallery": [
+      "assets/magicrete/readymix-plaster.png"
+    ],
+    "applications": [
+      "Interior wall plastering",
+      "Exterior wall plastering where the specified system is suitable",
+      "AAC wall finishing"
+    ],
+    "features": [
+      "High strength",
+      "Crack-free wall (brochure feature claim)",
+      "Faster application",
+      "Excellent coverage"
+    ],
+    "specs": [
+      [
+        "Appearance",
+        "Greyish granular powder"
+      ],
+      [
+        "Maximum aggregate size",
+        "<3 mm"
+      ],
+      [
+        "Bulk density",
+        "1.5–1.6 kg/l"
+      ],
+      [
+        "Compressive strength (28 days)",
+        ">9 N/mm²"
+      ],
+      [
+        "Flexural strength (28 days)",
+        "Minimum 1.8 N/mm²"
+      ],
+      [
+        "Water retentivity",
+        "Minimum 95% (EN 1015-8)"
+      ],
+      [
+        "Coverage",
+        "18–20 sq.ft. per 40 kg bag for 10–12 mm thickness"
+      ],
+      [
+        "Layer thickness",
+        "Maximum 12 mm per coat"
+      ],
+      [
+        "Pot life",
+        "1.5–2 hours"
+      ],
+      [
+        "Water proportion",
+        "17–19% by weight"
+      ],
+      [
+        "Packaging",
+        "40 kg bag"
+      ]
+    ],
+    "notes": "The supplied brochure gives these product figures. Confirm the current product technical data sheet, substrate preparation and suitability for the intended interior/exterior application.",
+    "source": "Walling Solutions brochure, page 8."
+  },
+  {
+    "slug": "wall-putty",
+    "name": "Wall Putty (Putty Plus)",
+    "category": "Wall Finishes & Coatings",
+    "eyebrow": "WALL FINISHING PUTTY",
+    "short": "White powder wall putty with published adhesion, strength and coverage data.",
+    "description": "The supplied Walling Solutions brochure labels this product Wall Putty and shows Putty Plus on the product pack. Its technical table lists setting time, tensile adhesion, compressive and flexural strength, water retentivity, pot life and coverage.",
+    "image": "assets/magicrete/wall-putty.png",
+    "gallery": [
+      "assets/magicrete/wall-putty.png"
+    ],
+    "applications": [
+      "Wall surface preparation",
+      "Interior wall finishing",
+      "Surface preparation before paint"
+    ],
+    "features": [
+      "No shrinkage cracks (brochure feature claim)",
+      "Helps protect paint from flaking, dampening and peeling (brochure claim)",
+      "Reduces paint consumption (brochure claim)",
+      "Superior paint finish",
+      "Strong bonding"
+    ],
+    "specs": [
+      [
+        "Appearance",
+        "White powder"
+      ],
+      [
+        "Initial / final setting time",
+        "270 / 300 minutes"
+      ],
+      [
+        "Tensile adhesion strength",
+        ">1.0 N/mm²"
+      ],
+      [
+        "Compressive strength",
+        "8.5 N/mm²"
+      ],
+      [
+        "Flexural strength",
+        "2.1 N/mm²"
+      ],
+      [
+        "Water retentivity",
+        "99.60%"
+      ],
+      [
+        "Pot life",
+        "90–100 minutes"
+      ],
+      [
+        "pH",
+        "9.2–10.1"
+      ],
+      [
+        "Coverage",
+        "12–15 sq.ft./kg, depending on wall finish"
+      ],
+      [
+        "Packaging",
+        "20 kg and 40 kg bags"
+      ]
+    ],
+    "notes": "The brochure presents this product as Wall Putty and the pack image as Putty Plus. Confirm current product naming and packaging before specification.",
+    "source": "Walling Solutions brochure, page 8."
+  },
+  {
+    "slug": "wallpro",
+    "name": "WallPRO",
+    "category": "Waterproofing & Coatings",
+    "eyebrow": "WALL WATERPROOFING COATING",
+    "short": "Single-component emulsion with published crack-bridging and weathering properties.",
+    "description": "Magicrete WallPRO is presented in the supplied brochure as a single-component emulsion. Its technical table lists UV exposure performance, drying time, algae and fungus resistance, crack-bridging ability, tensile and adhesion strength, elongation and water permeability.",
+    "image": "assets/magicrete/wallpro.png",
+    "gallery": [
+      "assets/magicrete/wallpro.png"
+    ],
+    "applications": [
+      "Wall waterproofing",
+      "Wall surfaces requiring crack-bridging capability",
+      "Exterior wall coating systems subject to project-specific approval"
+    ],
+    "features": [
+      "Excellent waterproofing (brochure feature claim)",
+      "Resistant to UV degradation",
+      "Bridges cracks up to 2 mm width",
+      "Improves tensile adhesion strength",
+      "Anti-carbonation",
+      "Highly flexible",
+      "No shrinkage cracks (brochure feature claim)"
+    ],
+    "specs": [
+      [
+        "Appearance",
+        "Single component emulsion"
+      ],
+      [
+        "UV resistance (1000 hrs)",
+        "No defects"
+      ],
+      [
+        "Exposure drying time",
+        "30 minutes"
+      ],
+      [
+        "Gravity (as printed)",
+        "1.31–1.35"
+      ],
+      [
+        "Algae and fungus resistant",
+        "No growth"
+      ],
+      [
+        "Crack bridging ability",
+        "Up to 2 mm wide"
+      ],
+      [
+        "Tensile strength",
+        "1.5 N/mm²"
+      ],
+      [
+        "Adhesion strength",
+        "1.0 N/mm²"
+      ],
+      [
+        "Elongation",
+        ">100%"
+      ],
+      [
+        "Water permeability",
+        "6 (unit not stated in brochure)"
+      ],
+      [
+        "Packaging",
+        "4 L and 20 L pails"
+      ]
+    ],
+    "notes": "The brochure does not state a unit for the water-permeability value and uses the term 'Gravity'. These source labels are retained; request the current technical data sheet for clarification before specification.",
+    "source": "Walling Solutions brochure, page 9."
+  },
+  {
+    "slug": "primekote",
+    "name": "PrimeKote",
+    "category": "Waterproofing & Coatings",
+    "eyebrow": "LIQUID PRIMER",
+    "short": "Liquid white-tinted primer with published adhesion, water-resistance and weathering results.",
+    "description": "Magicrete PrimeKote is described in the supplied brochure as a liquid white-tinted primer. The table provides specific gravity, solid content, tensile strength, efflorescence resistance, water resistance and accelerated weathering results.",
+    "image": "assets/magicrete/primekote.png",
+    "gallery": [
+      "assets/magicrete/primekote.png"
+    ],
+    "applications": [
+      "Primer layer in compatible coating systems",
+      "Surface preparation as specified by the manufacturer"
+    ],
+    "features": [
+      "Efflorescence barrier mechanism",
+      "Penetrating primer",
+      "Excellent adhesion",
+      "Anti-fungal",
+      "Alkali resistance"
+    ],
+    "specs": [
+      [
+        "Appearance",
+        "Liquid white-tinted primer"
+      ],
+      [
+        "Specific gravity (@27°C)",
+        "1.28 ± 0.01"
+      ],
+      [
+        "Solid content",
+        ">50%"
+      ],
+      [
+        "Tensile strength (ASTM D412",
+        "≥2.0 N/mm²"
+      ],
+      [
+        "Efflorescence resistance",
+        "No efflorescence observed on paint film"
+      ],
+      [
+        "Resistance to water",
+        "Passes"
+      ],
+      [
+        "Accelerated weathering (500 hrs UV exposure)",
+        "Passes"
+      ],
+      [
+        "Packaging",
+        "4 L and 20 L pails"
+      ]
+    ],
+    "notes": "The brochure provides no coverage rate or drying time for PrimeKote. Confirm substrate compatibility, application rate and current instructions with the manufacturer.",
+    "source": "Walling Solutions brochure, page 9."
+  },
+  {
+    "slug": "crackpro",
+    "name": "CrackPRO",
+    "category": "Waterproofing & Coatings",
+    "eyebrow": "FLEXIBLE CRACK-FILLING / SEALING PRODUCT",
+    "short": "Flexible, water-resistant product with published movement and recovery properties.",
+    "description": "Magicrete CrackPRO is presented in the supplied brochure as a flexible product. The technical table lists specific gravity, service temperature range, non-volatile content, vertical slump, movement accommodation, extension recovery, water resistance, freeze/thaw stability, volume shrinkage and tack-free time.",
+    "image": "assets/magicrete/crackpro.png",
+    "gallery": [
+      "assets/magicrete/crackpro.png"
+    ],
+    "applications": [
+      "Crack treatment and sealing applications as directed by the manufacturer",
+      "Locations requiring flexible movement accommodation"
+    ],
+    "features": [
+      "Non-shrink (brochure feature claim)",
+      "Superior mechanical strength",
+      "Water resistant",
+      "Highly flexible",
+      "Strong adhesion"
+    ],
+    "specs": [
+      [
+        "Specific gravity (@27°C)",
+        "1.40 ± 0.02"
+      ],
+      [
+        "Service temperature range (@30°C)",
+        "−15 to +80"
+      ],
+      [
+        "Non-volatile content",
+        ">70%"
+      ],
+      [
+        "Vertical slump",
+        "Nil"
+      ],
+      [
+        "Movement accommodation factor",
+        "+10%"
+      ],
+      [
+        "Extension recovery",
+        "Minimum 75%"
+      ],
+      [
+        "Water resistance",
+        "Excellent"
+      ],
+      [
+        "Freeze / thaw stability, cycles",
+        "Passes 5"
+      ],
+      [
+        "Volume shrinkage",
+        "20%"
+      ],
+      [
+        "Tack-free time",
+        "30–40 minutes"
+      ],
+      [
+        "Packaging",
+        "1 kg pail"
+      ]
+    ],
+    "notes": "The brochure does not state the unit for the service temperature range. Confirm the current product technical data sheet and approved use before specifying.",
+    "source": "Walling Solutions brochure, page 9."
+  },
+  {
+    "slug": "aac-wall-panels",
+    "name": "AAC Wall Panels",
+    "category": "AAC Walling",
+    "eyebrow": "PANELISED WALLING SYSTEM",
+    "short": "Magicrete's Walling Solutions brochure references AAC wall panels, but the supplied literature does not include a product specification table.",
+    "description": "The supplied Walling Solutions brochure mentions the launch of Magicrete AAC Wall Panels as a wall-construction technology. The brochure does not provide panel dimensions, reinforcement details, strength values or installation specifications. Contact us for current product availability and manufacturer documentation.",
+    "image": "assets/magicrete/magicrete-construction-hero.png",
+    "gallery": [
+      "assets/magicrete/magicrete-construction-hero.png"
+    ],
+    "applications": [
+      "Wall construction systems, subject to manufacturer design and specifications"
+    ],
+    "features": [
+      "Referenced as part of Magicrete's walling range in the supplied brochure"
+    ],
+    "specs": [
+      [
+        "Published technical specifications",
+        "Not provided in the supplied brochure"
+      ],
+      [
+        "Dimensions and reinforcement",
+        "Confirm with manufacturer"
+      ],
+      [
+        "Availability",
+        "Enquire"
+      ]
+    ],
+    "notes": "No technical performance or dimension claims are made because the supplied brochure does not provide them.",
+    "source": "Walling Solutions brochure, page 2."
+  }
+]
