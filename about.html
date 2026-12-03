@@ -5,105 +5,697 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="theme-color" content="#920020">
-    <meta name="description" content="Discover the story, people and values behind Badrudin Yoosufbhai & Company, a building materials supplier in Surat with roots dating to 1932.">
+    <meta name="description"
+        content="Discover the story, people and values behind Badrudin Yoosufbhai & Company, a building materials supplier in Surat with roots dating to 1932.">
     <title>About Us | Badrudin Yoosufbhai & Company</title>
     <link rel="icon" href="assets/favicon.png">
     <link rel="stylesheet" href="styles.css">
 
     <style>
-    .about-page{--ab-red:#920020;--ab-ink:#211e1d;--ab-muted:#706a66;--ab-line:rgba(35,29,27,.13);color:var(--ab-ink)}
-    .about-hero{display:grid;grid-template-columns:minmax(0,1fr) 310px;background:#f4f0eb;min-height:440px}
-    .about-hero-text{padding:46px 0 62px}
-    .about-hero-text .wrap{max-width:900px}
-    .about-page .crumb{font-size:12px;color:#817973;margin-bottom:54px}
-    .about-page .crumb a{color:inherit;text-decoration:none}
-    .about-eyebrow{display:inline-block;color:var(--ab-red);font-size:10px;font-weight:800;letter-spacing:.17em;text-transform:uppercase;margin-bottom:17px}
-    .about-hero h1{font-size:clamp(42px,5.7vw,76px);line-height:.99;letter-spacing:-.055em;margin:0 0 22px;max-width:850px}
-    .about-hero h1 em,.about-page h2 em,.about-cta h2 em{font-family:Georgia,serif;font-weight:400}
-    .about-hero-text p{max-width:650px;color:#625b56;font-size:15px;line-height:1.85;margin:0}
-    .about-hero-actions{display:flex;align-items:center;gap:24px;margin-top:30px}
-    .about-quiet-link,.about-inline-link{color:var(--ab-ink);font-size:12px;font-weight:750;text-decoration:none;border-bottom:1px solid rgba(146,0,32,.4);padding-bottom:6px}
-    .about-hero-side{background:#292323;color:#fff;padding:76px 38px 40px;display:flex;flex-direction:column;justify-content:center}
-    .about-year{font-family:Georgia,serif;font-size:68px;letter-spacing:-.06em;color:#fff}
-    .about-hero-side>span{font-size:11px;line-height:1.6;color:#d6c9c4;max-width:170px}
-    .about-hero-rule{height:1px;background:rgba(255,255,255,.25);margin:28px 0}
-    .about-hero-side p{font-size:13px;line-height:1.8;color:#d6c9c4;margin:0}
-    .about-intro{padding-top:100px;padding-bottom:100px}
-    .about-intro-grid{display:grid;grid-template-columns:220px 1fr;gap:65px}
-    .about-index{display:block;color:#a49b94;font-size:10px;letter-spacing:.12em;margin-top:35px}
-    .about-intro-copy{max-width:800px}
-    .about-page h2{font-size:clamp(34px,4vw,53px);line-height:1.06;letter-spacing:-.045em;margin:0 0 24px}
-    .about-intro-copy p{font-size:14px;line-height:1.9;color:var(--ab-muted);max-width:760px}
-    .about-intro-copy .about-lead{font-size:18px;line-height:1.65;color:#383230}
-    .about-inline-link{display:inline-block;margin-top:13px}
-    .about-inline-link span{color:var(--ab-red);margin-left:9px}
-    .about-facts{background:#920020;color:#fff;padding:32px 0}
-    .about-facts-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-    .about-facts-grid>div{padding:6px 25px;border-left:1px solid rgba(255,255,255,.28)}
-    .about-facts-grid strong{display:block;font-size:27px;letter-spacing:-.03em}
-    .about-facts-grid span{display:block;color:#e9cbd2;font-size:11px;margin-top:4px}
-    .about-owners{padding-top:100px;padding-bottom:105px}
-    .about-section-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;margin-bottom:42px}
-    .about-section-heading>div{max-width:650px}
-    .about-section-heading>p{max-width:390px;color:var(--ab-muted);font-size:13px;line-height:1.85;margin:0 0 5px}
-    .owner-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
-    .owner-card{display:grid;grid-template-columns:minmax(190px,.82fr) 1.18fr;border:5px solid var(--ab-line);background:#fff;min-width:0}
-    .owner-photo{position:relative;min-height:365px;background:#e9e3dc;overflow:hidden}
-    .owner-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 25%}
-    .owner-photo-number{position:absolute;bottom:13px;left:16px;color:#fff;font-size:11px;font-weight:700;letter-spacing:.1em;text-shadow:0 1px 6px #222}
-    .owner-info{padding:30px 25px;display:flex;flex-direction:column;align-items:flex-start}
-    .owner-role{font-size:9px;font-weight:800;letter-spacing:.17em;color:var(--ab-red)}
-    .owner-info h3{font-size:25px;letter-spacing:-.035em;margin:10px 0 15px}
-    .owner-info p{font-size:12px;line-height:1.85;color:var(--ab-muted);margin:0}
-    .owner-note{font-size:10px;color:#8a817b;border-top:1px solid var(--ab-line);padding-top:15px;margin-top:auto;width:100%}
-    .owner-disclaimer{font-size:10px;line-height:1.7;color:#8a817b;margin:18px 0 0}
-    .about-purpose{padding:100px 0;background:#f5f2ee}
-    .purpose-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-    .purpose-card{background:#fff;padding:28px 27px;min-height:280px;border:1px solid rgba(35,29,27,.07)}
-    .purpose-main{background:#292323;color:#fff}
-    .purpose-no{font-size:9px;font-weight:800;letter-spacing:.14em;color:#a49a94}
-    .purpose-main .purpose-no{color:#e6aebb}
-    .purpose-symbol{font-size:30px;color:var(--ab-red);margin:32px 0 15px}
-    .purpose-main .purpose-symbol{color:#f0a9b8}
-    .purpose-card h3{font-size:20px;line-height:1.2;letter-spacing:-.025em;margin:0 0 12px}
-    .purpose-card p{font-size:12px;line-height:1.85;color:var(--ab-muted);margin:0}
-    .purpose-main p{color:#d2c8c4}
-    .values-wrap{display:grid;grid-template-columns:1fr 1.5fr;gap:60px;margin-top:75px;padding-top:55px;border-top:1px solid var(--ab-line)}
-    .values-wrap h3{font-size:27px;letter-spacing:-.04em;margin:0}
-    .values-list>div{display:grid;grid-template-columns:190px 1fr;gap:20px;padding:15px 0;border-bottom:1px solid var(--ab-line)}
-    .values-list b{font-size:13px}
-    .values-list span{font-size:12px;line-height:1.6;color:var(--ab-muted)}
-    .about-range{padding:100px 0}
-    .about-range-grid{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--ab-line);border-left:1px solid var(--ab-line)}
-    .about-range-grid a{display:grid;grid-template-columns:42px 1fr 20px;align-items:center;gap:15px;padding:23px 22px;border-right:1px solid var(--ab-line);border-bottom:1px solid var(--ab-line);text-decoration:none;color:var(--ab-ink);transition:background .2s}
-    .about-range-grid a:hover{background:#f7f3ef}
-    .about-range-grid span{font-size:10px;color:#a49b94}
-    .about-range-grid b{font-size:14px}
-    .about-range-grid i{font-style:normal;color:var(--ab-red)}
-    .about-brands-strip{display:flex;align-items:center;gap:30px;flex-wrap:wrap;padding-top:28px}
-    .about-brands-strip span{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#8b837d;margin-right:auto}
-    .about-brands-strip a{font-size:13px;font-weight:800;color:var(--ab-ink);text-decoration:none}
-    .about-cta{background:#292323;color:#fff;padding:82px 0}
-    .about-cta-inner{display:flex;align-items:center;justify-content:space-between;gap:40px}
-    .about-cta h2{font-size:clamp(34px,4vw,52px);line-height:1.05;letter-spacing:-.045em;margin:0 0 18px}
-    .about-cta p{max-width:590px;font-size:13px;line-height:1.8;color:#cfc5c1;margin:0}
-    .about-cta .about-eyebrow{color:#e9aab8}
-    .about-cta-actions{display:flex;flex-direction:column;align-items:flex-start;gap:15px;min-width:210px}
-    .about-cta-actions>a:not(.btn){font-size:11px;color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3);padding-bottom:5px}
-    @media(max-width:1000px){.about-hero{grid-template-columns:minmax(0,1fr) 240px}.owner-card{grid-template-columns:1fr}.owner-photo{min-height:390px}.owner-info{min-height:270px}.about-intro-grid{grid-template-columns:150px 1fr;gap:35px}}
-    @media(max-width:700px){.about-hero{grid-template-columns:1fr}.about-hero-text{padding:30px 0 48px}.about-page .crumb{margin-bottom:38px}.about-hero-side{padding:32px 24px}.about-year{font-size:48px}.about-hero-rule{margin:16px 0}.about-intro,.about-owners,.about-purpose,.about-range{padding:65px 0}.about-intro-grid{grid-template-columns:1fr;gap:16px}.about-index{margin-top:0}.about-section-heading{display:block}.about-section-heading>p{margin-top:15px}.about-facts-grid{grid-template-columns:repeat(2,1fr);row-gap:22px}.about-facts-grid>div{padding-left:15px}.owner-grid,.purpose-grid,.about-range-grid{grid-template-columns:1fr}.owner-photo{min-height:420px}.owner-info{min-height:unset}.owner-note{margin-top:24px}.values-wrap{grid-template-columns:1fr;gap:25px;margin-top:48px;padding-top:35px}.values-list>div{grid-template-columns:1fr;gap:4px}.about-cta-inner{display:block}.about-cta-actions{margin-top:28px}.about-brands-strip{gap:18px}.about-brands-strip span{width:100%}}
-    @media(max-width:420px){.owner-photo{min-height:350px}.about-hero h1{font-size:42px}.about-hero-actions{align-items:flex-start;flex-direction:column;gap:17px}}
+        .about-page {
+            --ab-red: #920020;
+            --ab-ink: #211e1d;
+            --ab-muted: #706a66;
+            --ab-line: rgba(35, 29, 27, .13);
+            color: var(--ab-ink)
+        }
+
+        .about-hero {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 310px;
+            background: #f4f0eb;
+            min-height: 440px
+        }
+
+        .about-hero-text {
+            padding: 46px 0 62px
+        }
+
+        .about-hero-text .wrap {
+            max-width: 900px
+        }
+
+        .about-page .crumb {
+            font-size: 12px;
+            color: #817973;
+            margin-bottom: 54px
+        }
+
+        .about-page .crumb a {
+            color: inherit;
+            text-decoration: none
+        }
+
+        .about-eyebrow {
+            display: inline-block;
+            color: var(--ab-red);
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: .17em;
+            text-transform: uppercase;
+            margin-bottom: 17px
+        }
+
+        .about-hero h1 {
+            font-size: clamp(42px, 5.7vw, 76px);
+            line-height: .99;
+            letter-spacing: -.055em;
+            margin: 0 0 22px;
+            max-width: 850px
+        }
+
+        .about-hero h1 em,
+        .about-page h2 em,
+        .about-cta h2 em {
+            font-family: Georgia, serif;
+            font-weight: 400
+        }
+
+        .about-hero-text p {
+            max-width: 650px;
+            color: #625b56;
+            font-size: 15px;
+            line-height: 1.85;
+            margin: 0
+        }
+
+        .about-hero-actions {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            margin-top: 30px
+        }
+
+        .about-quiet-link,
+        .about-inline-link {
+            color: var(--ab-ink);
+            font-size: 12px;
+            font-weight: 750;
+            text-decoration: none;
+            border-bottom: 1px solid rgba(146, 0, 32, .4);
+            padding-bottom: 6px
+        }
+
+        .about-hero-side {
+            background: #292323;
+            color: #fff;
+            padding: 76px 38px 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center
+        }
+
+        .about-year {
+            font-family: Georgia, serif;
+            font-size: 68px;
+            letter-spacing: -.06em;
+            color: #fff
+        }
+
+        .about-hero-side>span {
+            font-size: 11px;
+            line-height: 1.6;
+            color: #d6c9c4;
+            max-width: 170px
+        }
+
+        .about-hero-rule {
+            height: 1px;
+            background: rgba(255, 255, 255, .25);
+            margin: 28px 0
+        }
+
+        .about-hero-side p {
+            font-size: 13px;
+            line-height: 1.8;
+            color: #d6c9c4;
+            margin: 0
+        }
+
+        .about-intro {
+            padding-top: 100px;
+            padding-bottom: 100px
+        }
+
+        .about-intro-grid {
+            display: grid;
+            grid-template-columns: 220px 1fr;
+            gap: 65px
+        }
+
+        .about-index {
+            display: block;
+            color: #a49b94;
+            font-size: 10px;
+            letter-spacing: .12em;
+            margin-top: 35px
+        }
+
+        .about-intro-copy {
+            max-width: 800px
+        }
+
+        .about-page h2 {
+            font-size: clamp(34px, 4vw, 53px);
+            line-height: 1.06;
+            letter-spacing: -.045em;
+            margin: 0 0 24px
+        }
+
+        .about-intro-copy p {
+            font-size: 14px;
+            line-height: 1.9;
+            color: var(--ab-muted);
+            max-width: 760px
+        }
+
+        .about-intro-copy .about-lead {
+            font-size: 18px;
+            line-height: 1.65;
+            color: #383230
+        }
+
+        .about-inline-link {
+            display: inline-block;
+            margin-top: 13px
+        }
+
+        .about-inline-link span {
+            color: var(--ab-red);
+            margin-left: 9px
+        }
+
+        .about-facts {
+            background: #920020;
+            color: #fff;
+            padding: 32px 0
+        }
+
+        .about-facts-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px
+        }
+
+        .about-facts-grid>div {
+            padding: 6px 25px;
+            border-left: 1px solid rgba(255, 255, 255, .28)
+        }
+
+        .about-facts-grid strong {
+            display: block;
+            font-size: 27px;
+            letter-spacing: -.03em
+        }
+
+        .about-facts-grid span {
+            display: block;
+            color: #e9cbd2;
+            font-size: 11px;
+            margin-top: 4px
+        }
+
+        .about-owners {
+            padding-top: 100px;
+            padding-bottom: 105px
+        }
+
+        .about-section-heading {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 40px;
+            margin-bottom: 42px
+        }
+
+        .about-section-heading>div {
+            max-width: 650px
+        }
+
+        .about-section-heading>p {
+            max-width: 390px;
+            color: var(--ab-muted);
+            font-size: 13px;
+            line-height: 1.85;
+            margin: 0 0 5px
+        }
+
+        .owner-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 28px
+        }
+
+        .owner-card {
+            display: grid;
+            grid-template-columns: minmax(190px, .82fr) 1.18fr;
+            border: 5px solid var(--ab-line);
+            background: #fff;
+            min-width: 0
+        }
+
+        .owner-photo {
+            position: relative;
+            min-height: 365px;
+            background: #e9e3dc;
+            overflow: hidden
+        }
+
+        .owner-photo img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 25%
+        }
+
+        .owner-photo-number {
+            position: absolute;
+            bottom: 13px;
+            left: 16px;
+            color: #fff;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: .1em;
+            text-shadow: 0 1px 6px #222
+        }
+
+        .owner-info {
+            padding: 30px 25px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start
+        }
+
+        .owner-role {
+            font-size: 9px;
+            font-weight: 800;
+            letter-spacing: .17em;
+            color: var(--ab-red)
+        }
+
+        .owner-info h3 {
+            font-size: 25px;
+            letter-spacing: -.035em;
+            margin: 10px 0 15px
+        }
+
+        .owner-info p {
+            font-size: 12px;
+            line-height: 1.85;
+            color: var(--ab-muted);
+            margin: 0
+        }
+
+        .owner-note {
+            font-size: 10px;
+            color: #8a817b;
+            border-top: 1px solid var(--ab-line);
+            padding-top: 15px;
+            margin-top: auto;
+            width: 100%
+        }
+
+        .owner-disclaimer {
+            font-size: 10px;
+            line-height: 1.7;
+            color: #8a817b;
+            margin: 18px 0 0
+        }
+
+        .about-purpose {
+            padding: 100px 0;
+            background: #f5f2ee
+        }
+
+        .purpose-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px
+        }
+
+        .purpose-card {
+            background: #fff;
+            padding: 28px 27px;
+            min-height: 280px;
+            border: 1px solid rgba(35, 29, 27, .07)
+        }
+
+        .purpose-main {
+            background: #292323;
+            color: #fff
+        }
+
+        .purpose-no {
+            font-size: 9px;
+            font-weight: 800;
+            letter-spacing: .14em;
+            color: #a49a94
+        }
+
+        .purpose-main .purpose-no {
+            color: #e6aebb
+        }
+
+        .purpose-symbol {
+            font-size: 30px;
+            color: var(--ab-red);
+            margin: 32px 0 15px
+        }
+
+        .purpose-main .purpose-symbol {
+            color: #f0a9b8
+        }
+
+        .purpose-card h3 {
+            font-size: 20px;
+            line-height: 1.2;
+            letter-spacing: -.025em;
+            margin: 0 0 12px
+        }
+
+        .purpose-card p {
+            font-size: 12px;
+            line-height: 1.85;
+            color: var(--ab-muted);
+            margin: 0
+        }
+
+        .purpose-main p {
+            color: #d2c8c4
+        }
+
+        .values-wrap {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 60px;
+            margin-top: 75px;
+            padding-top: 55px;
+            border-top: 1px solid var(--ab-line)
+        }
+
+        .values-wrap h3 {
+            font-size: 27px;
+            letter-spacing: -.04em;
+            margin: 0
+        }
+
+        .values-list>div {
+            display: grid;
+            grid-template-columns: 190px 1fr;
+            gap: 20px;
+            padding: 15px 0;
+            border-bottom: 1px solid var(--ab-line)
+        }
+
+        .values-list b {
+            font-size: 13px
+        }
+
+        .values-list span {
+            font-size: 12px;
+            line-height: 1.6;
+            color: var(--ab-muted)
+        }
+
+        .about-range {
+            padding: 100px 0
+        }
+
+        .about-range-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            border-top: 1px solid var(--ab-line);
+            border-left: 1px solid var(--ab-line)
+        }
+
+        .about-range-grid a {
+            display: grid;
+            grid-template-columns: 42px 1fr 20px;
+            align-items: center;
+            gap: 15px;
+            padding: 23px 22px;
+            border-right: 1px solid var(--ab-line);
+            border-bottom: 1px solid var(--ab-line);
+            text-decoration: none;
+            color: var(--ab-ink);
+            transition: background .2s
+        }
+
+        .about-range-grid a:hover {
+            background: #f7f3ef
+        }
+
+        .about-range-grid span {
+            font-size: 10px;
+            color: #a49b94
+        }
+
+        .about-range-grid b {
+            font-size: 14px
+        }
+
+        .about-range-grid i {
+            font-style: normal;
+            color: var(--ab-red)
+        }
+
+        .about-brands-strip {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            padding-top: 28px
+        }
+
+        .about-brands-strip span {
+            font-size: 10px;
+            letter-spacing: .12em;
+            text-transform: uppercase;
+            color: #8b837d;
+            margin-right: auto
+        }
+
+        .about-brands-strip a {
+            font-size: 13px;
+            font-weight: 800;
+            color: var(--ab-ink);
+            text-decoration: none
+        }
+
+        .about-cta {
+            background: #292323;
+            color: #fff;
+            padding: 82px 0
+        }
+
+        .about-cta-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px
+        }
+
+        .about-cta h2 {
+            font-size: clamp(34px, 4vw, 52px);
+            line-height: 1.05;
+            letter-spacing: -.045em;
+            margin: 0 0 18px
+        }
+
+        .about-cta p {
+            max-width: 590px;
+            font-size: 13px;
+            line-height: 1.8;
+            color: #cfc5c1;
+            margin: 0
+        }
+
+        .about-cta .about-eyebrow {
+            color: #e9aab8
+        }
+
+        .about-cta-actions {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 15px;
+            min-width: 210px
+        }
+
+        .about-cta-actions>a:not(.btn) {
+            font-size: 11px;
+            color: #fff;
+            text-decoration: none;
+            border-bottom: 1px solid rgba(255, 255, 255, .3);
+            padding-bottom: 5px
+        }
+
+        @media(max-width:1000px) {
+            .about-hero {
+                grid-template-columns: minmax(0, 1fr) 240px
+            }
+
+            .owner-card {
+                grid-template-columns: 1fr
+            }
+
+            .owner-photo {
+                min-height: 390px
+            }
+
+            .owner-info {
+                min-height: 270px
+            }
+
+            .about-intro-grid {
+                grid-template-columns: 150px 1fr;
+                gap: 35px
+            }
+        }
+
+        @media(max-width:700px) {
+            .about-hero {
+                grid-template-columns: 1fr
+            }
+
+            .about-hero-text {
+                padding: 30px 0 48px
+            }
+
+            .about-page .crumb {
+                margin-bottom: 38px
+            }
+
+            .about-hero-side {
+                padding: 32px 24px
+            }
+
+            .about-year {
+                font-size: 48px
+            }
+
+            .about-hero-rule {
+                margin: 16px 0
+            }
+
+            .about-intro,
+            .about-owners,
+            .about-purpose,
+            .about-range {
+                padding: 65px 0
+            }
+
+            .about-intro-grid {
+                grid-template-columns: 1fr;
+                gap: 16px
+            }
+
+            .about-index {
+                margin-top: 0
+            }
+
+            .about-section-heading {
+                display: block
+            }
+
+            .about-section-heading>p {
+                margin-top: 15px
+            }
+
+            .about-facts-grid {
+                grid-template-columns: repeat(2, 1fr);
+                row-gap: 22px
+            }
+
+            .about-facts-grid>div {
+                padding-left: 15px
+            }
+
+            .owner-grid,
+            .purpose-grid,
+            .about-range-grid {
+                grid-template-columns: 1fr
+            }
+
+            .owner-photo {
+                min-height: 420px
+            }
+
+            .owner-info {
+                min-height: unset
+            }
+
+            .owner-note {
+                margin-top: 24px
+            }
+
+            .values-wrap {
+                grid-template-columns: 1fr;
+                gap: 25px;
+                margin-top: 48px;
+                padding-top: 35px
+            }
+
+            .values-list>div {
+                grid-template-columns: 1fr;
+                gap: 4px
+            }
+
+            .about-cta-inner {
+                display: block
+            }
+
+            .about-cta-actions {
+                margin-top: 28px
+            }
+
+            .about-brands-strip {
+                gap: 18px
+            }
+
+            .about-brands-strip span {
+                width: 100%
+            }
+        }
+
+        @media(max-width:420px) {
+            .owner-photo {
+                min-height: 350px
+            }
+
+            .about-hero h1 {
+                font-size: 42px
+            }
+
+            .about-hero-actions {
+                align-items: flex-start;
+                flex-direction: column;
+                gap: 17px
+            }
+        }
     </style>
 </head>
+
 <body>
     <div class="topbar">
-        <div class="wrap"><span>7/4538 Station Road, Opp. Torrent Power, Nr. Delhi Gate, Surat – 395003</span><span>GSTIN: <b>24AABFT6310R1ZY</b> &nbsp; | &nbsp; Since 1932</span></div>
+        <div class="wrap"><span>7/4538 Station Road, Opp. Torrent Power, Nr. Delhi Gate, Surat –
+                395003</span><span>GSTIN: <b>24AABFT6310R1ZY</b> &nbsp; | &nbsp; Since 1932</span></div>
     </div>
     <header class="header">
-        <div class="wrap header-main"><a class="brand" href="index.html"><img src="assets/logo.png" alt="Badrudin Yoosufbhai & Company"><span class="brandtext"><b>badrudin yoosufbhai</b><strong>& company</strong><small>BUILDING MATERIALS SUPPLIERS & TRADERS</small></span></a><button class="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-            <nav class="nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html" aria-current="page">About Us</a>
-                <div class="nav-group"><a href="brands.html">Brands <span>⌄</span></a><div class="nav-dropdown"><a href="everest.html">Everest</a><a href="norisys.html">Norisys</a><a href="magicrete.html">Magicrete</a></div></div>
-                <a href="solutions.html">Solutions</a><a href="brochures.html">Brochures</a><a href="contact.html" class="quote">Contact Us ↗</a>
+        <div class="wrap header-main"><a class="brand" href="index.html"><img src="assets/logo.png"
+                    alt="Badrudin Yoosufbhai & Company"><span class="brandtext"><b>badrudin yoosufbhai</b><strong>&
+                        company</strong><small>SERVICE - QUALITY - SATISFACTION</small></span></a><button
+                class="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+            <nav class="nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html"
+                    aria-current="page">About Us</a>
+                <div class="nav-group"><a href="brands.html">Brands <span>⌄</span></a>
+                    <div class="nav-dropdown"><a href="everest.html">Everest</a><a href="norisys.html">Norisys</a><a
+                            href="magicrete.html">Magicrete</a></div>
+                </div>
+                <a href="solutions.html">Solutions</a><a href="brochures.html">Brochures</a><a href="contact.html"
+                    class="quote">Contact Us ↗</a>
             </nav>
         </div>
     </header>
@@ -115,26 +707,36 @@
                     <div class="crumb"><a href="index.html">Home</a> / About Us</div>
                     <span class="about-eyebrow">Our story · Surat · Since 1932</span>
                     <h1>A legacy of materials.<br><em>A future built on trust.</em></h1>
-                    <p>For generations, Badrudin Yoosufbhai & Company has been part of Surat’s building materials trade. Today, we bring together established product categories, recognised brand partners and practical support for projects of different scales.</p>
-                    <div class="about-hero-actions"><a class="btn red" href="brands.html">Explore our brands ↗</a><a class="about-quiet-link" href="contact.html">Speak with our team</a></div>
+                    <p>For generations, Badrudin Yoosufbhai & Company has been part of Surat’s building materials trade.
+                        Today, we bring together established product categories, recognised brand partners and practical
+                        support for projects of different scales.</p>
+                    <div class="about-hero-actions"><a class="btn red" href="brands.html">Explore our brands ↗</a><a
+                            class="about-quiet-link" href="contact.html">Speak with our team</a></div>
                 </div>
             </div>
             <div class="about-hero-side">
                 <div class="about-year">1932</div>
                 <span>Roots in Surat’s building materials trade</span>
                 <div class="about-hero-rule"></div>
-                <p>Building material knowledge, product choice and customer relationships, carried forward over time.</p>
+                <p>Building material knowledge, product choice and customer relationships, carried forward over time.
+                </p>
             </div>
         </section>
 
         <section class="about-intro section">
             <div class="wrap about-intro-grid">
-                <div class="about-intro-label"><span class="about-eyebrow">Who we are</span><span class="about-index">01 / THE company</span></div>
+                <div class="about-intro-label"><span class="about-eyebrow">Who we are</span><span class="about-index">01
+                        / THE company</span></div>
                 <div class="about-intro-copy">
                     <h2>Materials for the spaces<br><em>people build their lives in.</em></h2>
-                    <p class="about-lead">Badrudin Yoosufbhai & Company is a Surat-based building materials supplier and trading business with roots dating back to 1932.</p>
-                    <p>Our range spans construction and interior applications, including fibre cement boards, roofing sheets, AAC blocks, cladding boards, cement planks and related building products. We also work with customers on product selection and, where applicable, ceiling-related requirements.</p>
-                    <p>We aim to make it easier for builders, contractors, architects, designers, businesses and homeowners to identify suitable materials, understand their options and connect with the right product information.</p>
+                    <p class="about-lead">Badrudin Yoosufbhai & Company is a Surat-based building materials supplier and
+                        trading business with roots dating back to 1932.</p>
+                    <p>Our range spans construction and interior applications, including fibre cement boards, roofing
+                        sheets, AAC blocks, cladding boards, cement planks and related building products. We also work
+                        with customers on product selection and, where applicable, ceiling-related requirements.</p>
+                    <p>We aim to make it easier for builders, contractors, architects, designers, businesses and
+                        homeowners to identify suitable materials, understand their options and connect with the right
+                        product information.</p>
                     <a class="about-inline-link" href="solutions.html">Explore our building solutions <span>↗</span></a>
                 </div>
             </div>
@@ -152,17 +754,36 @@
         <section class="about-owners section">
             <div class="wrap">
                 <div class="about-section-heading">
-                    <div><span class="about-eyebrow">The people behind the business</span><h2>Leadership with a<br><em>personal approach.</em></h2></div>
-                    <p>A business is shaped by the people who take responsibility for its relationships, decisions and day-to-day work. Meet the co-owners of Badrudin Yoosufbhai & Company.</p>
+                    <div><span class="about-eyebrow">The people behind the business</span>
+                        <h2>Leadership with a<br><em>personal approach.</em></h2>
+                    </div>
+                    <p>A business is shaped by the people who take responsibility for its relationships, decisions and
+                        day-to-day work. Meet the co-owners of Badrudin Yoosufbhai & Company.</p>
                 </div>
                 <div class="owner-grid">
                     <article class="owner-card">
-                        <div class="owner-photo"><img src="assets/kumail-tapia.jpeg" alt="Kumel Tapia, co-owner of Badrudin Yoosufbhai & Company" loading="lazy"><span class="owner-photo-number">01</span></div>
-                        <div class="owner-info"><span class="owner-role">CO-OWNER</span><h3>Kumel Tapia</h3><p>As a co-owner, Kumel is part of the team guiding the business and its continued work in the building materials trade. His role is connected to the shared responsibility of serving customers, maintaining supplier relationships and supporting the company’s direction.</p><span class="owner-note">Badrudin Yoosufbhai & Company</span></div>
+                        <div class="owner-photo"><img src="assets/kumail-tapia.jpeg"
+                                alt="Kumel Tapia, co-owner of Badrudin Yoosufbhai & Company" loading="lazy"><span
+                                class="owner-photo-number">01</span></div>
+                        <div class="owner-info"><span class="owner-role">CO-OWNER</span>
+                            <h3>Kumel Tapia</h3>
+                            <p>As a co-owner, Kumel is part of the team guiding the business and its continued work in
+                                the building materials trade. His role is connected to the shared responsibility of
+                                serving customers, maintaining supplier relationships and supporting the company’s
+                                direction.</p><span class="owner-note">Badrudin Yoosufbhai & Company</span>
+                        </div>
                     </article>
                     <article class="owner-card">
-                        <div class="owner-photo"><img src="assets/kausar-tapia.jpeg" alt="Kausar Tapia, co-owner of Badrudin Yoosufbhai & Company" loading="lazy"><span class="owner-photo-number">02</span></div>
-                        <div class="owner-info"><span class="owner-role">CO-OWNER</span><h3>Kausar Tapia</h3><p>As a co-owner, Kausar represents the business in its customer and professional relationships. His involvement reflects the company’s focus on understanding project requirements, helping customers consider product options and coordinating dependable supply.</p><span class="owner-note">Badrudin Yoosufbhai & Company</span></div>
+                        <div class="owner-photo"><img src="assets/kausar-tapia.jpeg"
+                                alt="Kausar Tapia, co-owner of Badrudin Yoosufbhai & Company" loading="lazy"><span
+                                class="owner-photo-number">02</span></div>
+                        <div class="owner-info"><span class="owner-role">CO-OWNER</span>
+                            <h3>Kausar Tapia</h3>
+                            <p>As a co-owner, Kausar represents the business in its customer and professional
+                                relationships. His involvement reflects the company’s focus on understanding project
+                                requirements, helping customers consider product options and coordinating dependable
+                                supply.</p><span class="owner-note">Badrudin Yoosufbhai & Company</span>
+                        </div>
                     </article>
                 </div>
         </section>
@@ -170,22 +791,46 @@
         <section class="about-purpose section soft">
             <div class="wrap">
                 <div class="about-section-heading">
-                    <div><span class="about-eyebrow">What guides us</span><h2>Our purpose.<br><em>Our principles.</em></h2></div>
-                    <p>These statements express the direction and standards we aim to bring to our work with customers, suppliers and the wider construction community.</p>
+                    <div><span class="about-eyebrow">What guides us</span>
+                        <h2>Our purpose.<br><em>Our principles.</em></h2>
+                    </div>
+                    <p>These statements express the direction and standards we aim to bring to our work with customers,
+                        suppliers and the wider construction community.</p>
                 </div>
                 <div class="purpose-grid">
-                    <article class="purpose-card purpose-main"><span class="purpose-no">01 / OUR GOAL</span><div class="purpose-symbol">↗</div><h3>Make material decisions clearer.</h3><p>Our goal is to help customers find suitable building materials with clear product information, practical guidance and responsive coordination from enquiry to supply.</p></article>
-                    <article class="purpose-card"><span class="purpose-no">02 / OUR VISION</span><div class="purpose-symbol">◎</div><h3>Be a trusted building materials partner.</h3><p>We aim to grow as a dependable local source for quality building products, useful choices and long-term professional relationships.</p></article>
-                    <article class="purpose-card"><span class="purpose-no">03 / OUR MISSION</span><div class="purpose-symbol">⌂</div><h3>Connect projects with the right products.</h3><p>We work to bring relevant product ranges and brand information together, while helping customers navigate the requirements of their projects.</p></article>
+                    <article class="purpose-card purpose-main"><span class="purpose-no">01 / OUR GOAL</span>
+                        <div class="purpose-symbol">↗</div>
+                        <h3>Make material decisions clearer.</h3>
+                        <p>Our goal is to help customers find suitable building materials with clear product
+                            information, practical guidance and responsive coordination from enquiry to supply.</p>
+                    </article>
+                    <article class="purpose-card"><span class="purpose-no">02 / OUR VISION</span>
+                        <div class="purpose-symbol">◎</div>
+                        <h3>Be a trusted building materials partner.</h3>
+                        <p>We aim to grow as a dependable local source for quality building products, useful choices and
+                            long-term professional relationships.</p>
+                    </article>
+                    <article class="purpose-card"><span class="purpose-no">03 / OUR MISSION</span>
+                        <div class="purpose-symbol">⌂</div>
+                        <h3>Connect projects with the right products.</h3>
+                        <p>We work to bring relevant product ranges and brand information together, while helping
+                            customers navigate the requirements of their projects.</p>
+                    </article>
                 </div>
                 <div class="values-wrap">
-                    <div><span class="about-eyebrow">Our working values</span><h3>How we want to do business.</h3></div>
+                    <div><span class="about-eyebrow">Our working values</span>
+                        <h3>How we want to do business.</h3>
+                    </div>
                     <div class="values-list">
                         <div><b>Integrity</b><span>Be clear and straightforward in our communication.</span></div>
-                        <div><b>Reliability</b><span>Take commitments, coordination and timelines seriously.</span></div>
-                        <div><b>Product knowledge</b><span>Help customers understand options and applications.</span></div>
-                        <div><b>Respect</b><span>Value customers, suppliers, teams and long-standing relationships.</span></div>
-                        <div><b>Continuous improvement</b><span>Stay open to better products, information and ways of working.</span></div>
+                        <div><b>Reliability</b><span>Take commitments, coordination and timelines seriously.</span>
+                        </div>
+                        <div><b>Product knowledge</b><span>Help customers understand options and applications.</span>
+                        </div>
+                        <div><b>Respect</b><span>Value customers, suppliers, teams and long-standing
+                                relationships.</span></div>
+                        <div><b>Continuous improvement</b><span>Stay open to better products, information and ways of
+                                working.</span></div>
                     </div>
                 </div>
             </div>
@@ -194,25 +839,38 @@
         <section class="about-range section">
             <div class="wrap">
                 <div class="about-section-heading">
-                    <div><span class="about-eyebrow">What we work with</span><h2>One place to explore<br><em>building essentials.</em></h2></div>
-                    <p>Our listed and featured product categories cover several stages of construction, from structural walling to roofing, surfaces and electrical finishing.</p>
+                    <div><span class="about-eyebrow">What we work with</span>
+                        <h2>One place to explore<br><em>building essentials.</em></h2>
+                    </div>
+                    <p>Our listed and featured product categories cover several stages of construction, from structural
+                        walling to roofing, surfaces and electrical finishing.</p>
                 </div>
                 <div class="about-range-grid">
-                    <a href="everest.html"><span>01</span><b>Fibre cement boards</b><i>↗</i></a>
-                    <a href="everest.html"><span>02</span><b>Roofing sheets & systems</b><i>↗</i></a>
-                    <a href="everest.html"><span>03</span><b>Cladding & cement planks</b><i>↗</i></a>
-                    <a href="magicrete.html"><span>04</span><b>AAC blocks & walling</b><i>↗</i></a>
-                    <a href="norisys.html"><span>05</span><b>Modular switches</b><i>↗</i></a>
-                    <a href="solutions.html"><span>06</span><b>Ceiling and related solutions</b><i>↗</i></a>
+                    <a><span>01</span><b>Fibre cement boards</b><i>↗</i></a>
+                    <a><span>02</span><b>Roofing sheets & systems</b><i>↗</i></a>
+                    <a><span>03</span><b>Cladding & cement planks</b><i>↗</i></a>
+                    <a><span>04</span><b>AAC blocks & walling</b><i>↗</i></a>
+                    <a><span>05</span><b>Modular switches</b><i>↗</i></a>
+                    <a><span>06</span><b>Ceiling and related solutions</b><i>↗</i></a>
                 </div>
-                <div class="about-brands-strip"><span>Featured brand partners</span><a href="everest.html">Everest ↗</a><a href="magicrete.html">Magicrete ↗</a><a href="norisys.html">Norisys ↗</a></div>
+                <div class="about-brands-strip"><span>Featured brand partners</span>
+                    <a href="everest.html">Everest ↗</a>
+                    <a href="magicrete.html">Magicrete ↗</a>
+                    <a href="norisys.html">Norisys ↗</a></div>
             </div>
         </section>
 
         <section class="about-cta">
             <div class="wrap about-cta-inner">
-                <div><span class="about-eyebrow">Let’s discuss your project</span><h2>Good projects start<br><em>with the right conversation.</em></h2><p>Tell us what you are planning. Our team can help you explore relevant products, brochures and quotation options.</p></div>
-                <div class="about-cta-actions"><a class="btn red" href="contact.html">Contact our team ↗</a><a href="https://wa.me/919879524860?text=Hello%2C%20I%20would%20like%20to%20discuss%20building%20materials%20for%20my%20project." target="_blank" rel="noopener">WhatsApp +91 98795 24860 ↗</a><a href="tel:+919879511046">Call +91 98795 11046</a></div>
+                <div><span class="about-eyebrow">Let’s discuss your project</span>
+                    <h2>Good projects start<br><em>with the right conversation.</em></h2>
+                    <p>Tell us what you are planning. Our team can help you explore relevant products, brochures and
+                        quotation options.</p>
+                </div>
+                <div class="about-cta-actions"><a class="btn red" href="contact.html">Contact our team ↗</a><a
+                        href="https://wa.me/919879524860?text=Hello%2C%20I%20would%20like%20to%20discuss%20building%20materials%20for%20my%20project."
+                        target="_blank" rel="noopener">WhatsApp +91 98795 24860 ↗</a><a href="tel:+919879511046">Call
+                        +91 98795 11046</a></div>
             </div>
         </section>
     </main>
@@ -220,16 +878,35 @@
     <footer class="footer">
         <div class="wrap">
             <div class="footer-top">
-                <div><a class="brand" href="index.html"><img src="assets/logo.png" alt=""><span class="brandtext"><b style="color:#fff">badrudin yoosufbhai</b><strong>& company</strong><small style="color:#aaa">BUILDING MATERIALS SUPPLIERS & TRADERS</small></span></a>
+                <div><a class="brand" href="index.html"><img src="assets/logo.png" alt=""><span class="brandtext"><b
+                                style="color:#fff">badrudin yoosufbhai</b><strong>& company</strong><small
+                                style="color:#aaa">SERVICE - QUALITY - SATISFACTION</small></span></a>
                     <p>Building materials supplier and trader in Surat, Gujarat. Trusted since 1932.</p>
                 </div>
-                <div><h4>EXPLORE</h4><div class="footer-links"><a href="about.html">About Us</a><a href="brands.html">Our Brands</a><a href="solutions.html">Building Solutions</a><a href="brochures.html">Brochures & Downloads</a></div></div>
-                <div><h4>CONTACT</h4><p>7/4538 Station Road, Opp. Torrent Power, Near Delhi Gate, Surat – 395003, Gujarat</p><a href="tel:+919879524860">+91 98795 24860</a><br><a href="tel:+919879511046">+91 98795 11046</a></div>
+                <div>
+                    <h4>EXPLORE</h4>
+                    <div class="footer-links"><a href="about.html">About Us</a><a href="brands.html">Our Brands</a><a
+                            href="solutions.html">Building Solutions</a><a href="brochures.html">Brochures &
+                            Downloads</a></div>
+                </div>
+                <div>
+                    <h4>CONTACT</h4>
+                    <p>7/4538 Station Road, Opp. Torrent Power, Near Delhi Gate, Surat – 395003, Gujarat</p><a
+                        href="tel:+919879524860">+91 98795 24860</a><br><a href="tel:+919879511046">+91 98795 11046</a>
+                </div>
             </div>
-            <div class="footer-bottom"><span>© <span data-year></span> Badrudin Yoosufbhai & Company</span><span>Surat, Gujarat, India · GSTIN 24AABFT6310R1ZY</span></div>
+            <div class="footer-bottom"><span>© <span data-year></span> Badrudin Yoosufbhai & Company</span><span>Surat,
+                    Gujarat, India · GSTIN 24AABFT6310R1ZY</span></div>
         </div>
     </footer>
-    <a class="float-wa" href="https://wa.me/919879524860?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20your%20products." target="_blank" rel="noopener" aria-label="WhatsApp">◔</a>
+<a class="float-wa"
+   href="https://wa.me/919879524860?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20your%20products."
+   target="_blank"
+   rel="noopener"
+   aria-label="WhatsApp">
+    <img src="../../assets/whatsapp-logo.png" alt="WhatsApp">
+</a>
     <script src="script.js"></script>
 </body>
+
 </html>
