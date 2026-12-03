@@ -1,0 +1,30 @@
+
+/* Individual Everest product references linked from the Solutions pages. */
+.solution-product-detail{background:#fff;color:#222;overflow-x:hidden}
+.sp-main{max-width:1320px;margin:0 auto;padding:0 28px}
+.sp-hero{display:grid;grid-template-columns:1fr .92fr;gap:7%;align-items:center;padding:70px 0 62px}
+.sp-hero-copy{max-width:650px}
+.sp-crumb{font-size:10px;color:#8c8985;margin-bottom:38px}
+.sp-crumb a{color:inherit}
+.sp-kicker{display:inline-block;color:#920020;font-size:9px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+.sp-index{display:block;margin-top:26px;color:#aaa;font-size:9px;font-weight:800;letter-spacing:.16em}
+.sp-hero h1{font-size:clamp(42px,5.5vw,72px);line-height:1;letter-spacing:-.06em;margin:14px 0 18px;font-weight:650}
+.sp-lead{font-size:16px;line-height:1.8;color:#686970;max-width:560px}
+.sp-actions{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:28px}
+.sp-primary{display:inline-flex;align-items:center;justify-content:center;background:#920020;color:#fff;padding:15px 20px;font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.sp-brochure{font-size:10px;font-weight:800;color:#920020;border-bottom:1px solid #c9b5b8;padding-bottom:8px}
+.sp-hero-image{height:460px;position:relative;background:#f1efeb;overflow:hidden}
+.sp-hero-image img{width:100%;height:100%;object-fit:contain;display:block}
+.sp-hero-image span{position:absolute;left:18px;bottom:17px;background:#fff;padding:10px 12px;font-size:8px;letter-spacing:.16em;font-weight:800;color:#920020}
+.sp-overview,.sp-applications{display:grid;grid-template-columns:.8fr 1.2fr;gap:9%;padding:65px 0;border-top:1px solid #ece9e4}
+.sp-overview h2,.sp-applications h2,.sp-footer-cta h2{font-size:clamp(32px,4vw,48px);line-height:1.06;letter-spacing:-.055em;margin:14px 0;font-weight:650}
+.sp-overview h2 em,.sp-applications h2 em,.sp-footer-cta h2 em{font-family:Georgia,serif;font-weight:400;color:#920020}
+.sp-overview p,.sp-footer-cta p{font-size:13px;line-height:1.9;color:#707078;margin:0 0 15px}
+.sp-note{padding:15px 17px;background:#f6f4f1;border-left:2px solid #920020}
+.sp-applications ul{display:grid;grid-template-columns:1fr 1fr;gap:10px;list-style:none;margin:0;padding:0}
+.sp-applications li{padding:17px;background:#f5f3ef;border-left:2px solid #920020;font-size:11px;font-weight:700;color:#45454a}
+.sp-footer-cta{background:#202126;color:#fff;margin:0 -28px;padding:55px 28px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.sp-footer-cta .sp-kicker{color:#d5a2ad}
+.sp-footer-cta p{color:#c0c0c4;max-width:650px}
+@media(max-width:800px){.sp-main{padding:0 20px}.sp-hero{grid-template-columns:1fr;gap:30px;padding:42px 0}.sp-crumb{margin-bottom:24px}.sp-hero-image{height:340px}.sp-overview,.sp-applications{grid-template-columns:1fr;gap:18px;padding:42px 0}.sp-footer-cta{margin:0 -20px;padding:42px 20px;align-items:flex-start;flex-direction:column}}
+@media(max-width:520px){.sp-main{padding:0 16px}.sp-hero-image{height:280px}.sp-applications ul{grid-template-columns:1fr}.sp-footer-cta{margin:0 -16px;padding:36px 16px}}

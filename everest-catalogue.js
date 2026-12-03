@@ -20,10 +20,19 @@
   let sort = 'default';
 
   const familyOf = product => {
-    const text = `${product.id || ''} ${product.series || ''} ${product.category || ''}`.toLowerCase();
+    const id = String(product.id || '').toLowerCase();
+    const text = `${product.series || ''} ${product.category || ''} ${product.designFamily || ''}`.toLowerCase();
+
+    // Dedicated board systems must be resolved before the generic ArteSeries fallback.
+    if (id === 'rapicon' || text.includes('rapicon')) return 'rapicon';
+    if (id === 'superhd' || text.includes('superhd') || text.includes('super hd')) return 'superhd';
+
     if (text.includes('jaali') || text.includes('designer jaalis')) return 'designer-jaalis';
     if (text.includes('artestone')) return 'artestone';
     if (text.includes('artewood')) return 'artewood';
+    if (text.includes('arteseries')) return 'arteseries';
+
+    // Preserve the existing default for legacy ArteSeries products.
     return 'arteseries';
   };
 
@@ -31,7 +40,9 @@
     arteseries: 'ArteSeries',
     artestone: 'Artestone',
     artewood: 'Artewood',
-    'designer-jaalis': 'Designer Jaalis'
+    'designer-jaalis': 'Designer Jaalis',
+    rapicon: 'Rapicon',
+    superhd: 'SuperHD Boards'
   })[family] || 'Everest';
 
   const safe = value => String(value ?? '').replace(/[&<>"']/g, char => ({
@@ -49,12 +60,17 @@
       arteseries: products.filter(p => familyOf(p) === 'arteseries').length,
       artestone: products.filter(p => familyOf(p) === 'artestone').length,
       artewood: products.filter(p => familyOf(p) === 'artewood').length,
-      'designer-jaalis': products.filter(p => familyOf(p) === 'designer-jaalis').length
+      'designer-jaalis': products.filter(p => familyOf(p) === 'designer-jaalis').length,
+      rapicon: products.filter(p => familyOf(p) === 'rapicon').length,
+      superhd: products.filter(p => familyOf(p) === 'superhd').length
     };
     document.querySelectorAll('[data-count]').forEach(node => {
       const key = node.dataset.count;
       const n = counts[key] ?? 0;
-      const suffix = key === 'all' ? 'products' : key === 'arteseries' || key === 'designer-jaalis' ? 'designs' : 'finishes';
+      const suffix = key === 'all' ? 'products'
+        : key === 'arteseries' || key === 'designer-jaalis' ? 'designs'
+        : key === 'rapicon' || key === 'superhd' ? 'products'
+        : 'finishes';
       node.textContent = `${n} ${suffix}`;
     });
   };

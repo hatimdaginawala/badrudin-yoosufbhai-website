@@ -1,0 +1,9 @@
+/* Everest board product page additions */
+.board-variant-section { padding: clamp(3.5rem, 7vw, 7rem) 5vw; }
+.board-variant-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; margin-top:2rem; }
+.board-variant-grid article { min-height:220px; padding:clamp(1.4rem,2.5vw,2.2rem); background:#f0eeeb; border-top:3px solid #92233e; }
+.board-variant-grid article small { display:block; color:#92233e; font-size:.68rem; letter-spacing:.13em; margin-bottom:1.4rem; }
+.board-variant-grid article h3 { font-size:clamp(1.25rem,2vw,1.8rem); line-height:1.15; margin:0 0 .8rem; }
+.board-variant-grid article p { color:#625d59; line-height:1.7; margin:0; }
+.premium-detail-gallery button img { object-fit:contain; background:#f4f2ef; }
+@media(max-width:760px) { .board-variant-grid { grid-template-columns:1fr; } .board-variant-grid article { min-height:0; } }

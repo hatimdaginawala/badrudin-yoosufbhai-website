@@ -4,9 +4,9 @@
     "everest": {
       "name": "Everest",
       "slug": "everest",
-      "eyebrow": "Everest product range",
-      "heading": "Everest product collection",
-      "intro": "Explore ArteSeries, Artestone, Artewood and Designer Jaalis across the Everest product collection.",
+      "eyebrow": "Everest boards, panels & surface collections",
+      "heading": "Everest building solutions collection",
+      "intro": "Explore Everest ArteSeries, Artestone, Artewood, Designer Jaalis, Rapicon wall panels and SuperHD heavy-duty fibre cement boards.",
       "products": [
         {
           "id": "cascade",
@@ -2667,6 +2667,259 @@
           ],
           "technicalNote": "The supplied Designer Jaalis brochure lists Everest Board at 18 mm and Everest HD Board at 15 mm. It does not specify a standard panel width or height for each pattern. Confirm substrate, dimensions, framing, finish and fixing details with Everest before specification.",
           "brochurePage": 7
+        },
+        {
+          "id": "rapicon",
+          "name": "Rapicon",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "Everest Rapicon Wall Panels",
+          "category": "Rapicon",
+          "tagline": "A faster, lighter way to build durable walls.",
+          "description": "Everest Rapicon is a sandwich panel made of fibre-reinforced aerated cement concrete and Everest wall boards. Its tongue-and-groove jointing system is designed to support rapid wall construction with reduced labour and efficient space utilisation. The manufacturer brochure positions Rapicon for fire-separation walls, prefab structures, boundary and fencing applications, and partitions.",
+          "designNote": "The supplied product photographs show Rapicon panel stacks, the layered board profile and a completed wall installation. The brochure illustrates the tongue-and-groove joint and panel fixing details.",
+          "images": [
+            "assets/products/everest/rapicon/rapicon-panel-stack.webp",
+            "assets/products/everest/rapicon/rapicon-board-profile.webp",
+            "assets/products/everest/rapicon/rapicon-installed-wall.webp",
+            "assets/products/everest/rapicon/rapicon-panel-detail.webp"
+          ],
+          "applications": [
+            "Fire-separation walls",
+            "Prefab structures",
+            "Boundary and fencing walls",
+            "Partitions for offices, malls, educational institutions, hotels and restaurants",
+            "Residential, government, defence and industrial projects"
+          ],
+          "features": [
+            "Tongue-and-groove jointing system",
+            "Rapid installation and reduced labour input",
+            "Impact resistant",
+            "Moisture resistant",
+            "Weather resistant",
+            "Termite proof",
+            "Fire resistant",
+            "Heat-proof performance highlighted in the manufacturer brochure",
+            "Brochure highlights up to 2 hours of fire rating",
+            "Brochure highlights acoustic performance up to 40 dB",
+            "Brochure highlights up to 80% lower labour input and up to 5% additional floor area"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest Rapicon wall panels"
+            ],
+            [
+              "Panel length",
+              "2400 mm, 2700 mm or 3000 mm"
+            ],
+            [
+              "Panel width",
+              "600 mm"
+            ],
+            [
+              "Panel thickness",
+              "50 mm or 75 mm"
+            ],
+            [
+              "Edge profile",
+              "Square or bevelled"
+            ],
+            [
+              "Standard weight",
+              "43 kg/m² (50 mm) / 58 kg/m² (75 mm)"
+            ],
+            [
+              "Apparent density",
+              "700–800 kg/m³"
+            ],
+            [
+              "Thermal conductivity",
+              "0.12 kcal/h·m·°C"
+            ],
+            [
+              "Sound transmission class",
+              "38 dB (50 mm) / 40 dB (75 mm)"
+            ],
+            [
+              "Fire rating",
+              "108 minutes (50 mm) / 134 minutes (75 mm)"
+            ],
+            [
+              "Surface spread of flame",
+              "Class 1"
+            ],
+            [
+              "Fire propagation index",
+              "Less than 3"
+            ],
+            [
+              "Ignitability",
+              "Class P (not easily ignitable)"
+            ],
+            [
+              "Uniform distributed load (UDL) at 1.5 m span",
+              "190 kg/m² (50 mm) / 255 kg/m² (75 mm)"
+            ],
+            [
+              "Uniform distributed load (UDL) at 2.9 m span",
+              "70 kg/m² (50 mm) / 95 kg/m² (75 mm)"
+            ],
+            [
+              "Axial compressive strength",
+              "46 (50 mm) / 75 (75 mm), as tabulated in the brochure"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest Rapicon manufacturer brochure",
+              "url": "brochures/everest-rapicon.pdf"
+            }
+          ],
+          "sources": [
+            "Everest Rapicon manufacturer brochure supplied for this website update, pages 2–10"
+          ],
+          "technicalNote": "Specifications are transcribed from the supplied Everest Rapicon brochure, particularly page 7. The brochure also highlights up to 2 hours of fire rating, acoustic performance up to 40 dB, zero water usage, up to 5% additional floor area and up to 80% lower labour input. These are manufacturer brochure claims and depend on the panel configuration and project conditions. Confirm the selected thickness, length, edge profile, test certificate, fixing system and current availability with Everest before procurement.",
+          "page": "products/everest/rapicon.html"
+        },
+        {
+          "id": "superhd",
+          "name": "SuperHD Boards",
+          "brand": "Everest",
+          "brandSlug": "everest",
+          "series": "Everest SuperHD Heavy Duty Boards",
+          "category": "SuperHD Boards",
+          "tagline": "High-performance boards for walls, floors and demanding architectural applications.",
+          "description": "Everest SuperHD is a range of compressed fibre-cement boards developed for durable internal and external construction. The manufacturer brochure describes applications across façade, cladding, exterior ceilings, wet-area lining, flooring and high-impact wall partitions. The boards are designed to withstand prolonged exposure to sun, rain and UV rays, and can be finished with laminates, ceramic or vitreous tiles, paints and renders.",
+          "designNote": "The supplied photographs show stacked board sheets, a close view of board edges and a completed board-lined wall. The manufacturer brochure also illustrates SuperHD use in exterior façades, structural floor substrates and wet-area wall lining.",
+          "images": [
+            "assets/products/everest/superhd/superhd-board-stack.webp",
+            "assets/products/everest/superhd/superhd-board-profile.webp",
+            "assets/products/everest/superhd/superhd-wall-installation.webp",
+            "assets/products/everest/superhd/superhd-board-detail.webp"
+          ],
+          "applications": [
+            "Façades and cladding",
+            "Exterior ceilings",
+            "Wet-area lining",
+            "Flooring and mezzanine floors",
+            "High-impact wall partitions",
+            "Internal and external load-bearing walls"
+          ],
+          "features": [
+            "High impact resistance and dimensional stability",
+            "Weather resistant for prolonged exposure to sun, rain and UV rays",
+            "Moisture resistant",
+            "Non-combustible material with published fire classifications",
+            "Termite proof",
+            "Can be used in raw form or finished with laminates, tiles, paints and renders",
+            "Compressed cement-based construction for strength-to-weight efficiency"
+          ],
+          "specifications": [
+            [
+              "Product family",
+              "Everest SuperHD heavy-duty fibre cement boards"
+            ],
+            [
+              "Wall board thickness",
+              "6 mm, 9 mm and 12 mm"
+            ],
+            [
+              "Wall board size",
+              "2440 × 1220 mm"
+            ],
+            [
+              "Floor board thickness",
+              "15 mm and 18 mm"
+            ],
+            [
+              "Floor board sizes (15 mm)",
+              "2400 × 1200 mm, 2440 × 1220 mm, 3000 × 1200 mm or 3000 × 1220 mm"
+            ],
+            [
+              "Floor board sizes (18 mm)",
+              "2400 × 1200 mm or 2440 × 1220 mm"
+            ],
+            [
+              "SuperHD lining wall thickness",
+              "6 mm and 9 mm"
+            ],
+            [
+              "SuperHD lining wall sizes",
+              "2400 × 1200 mm, 2440 × 1220 mm, 3000 × 1200 mm or 3000 × 1220 mm"
+            ],
+            [
+              "Category",
+              "Category A (EN 12467 / ASTM C 1185)"
+            ],
+            [
+              "Class",
+              "Class III (EN 12467) / Class 4 (ASTM C 1185)"
+            ],
+            [
+              "Apparent density",
+              "> 1450 kg/m³"
+            ],
+            [
+              "Minimum modulus of rupture (wet condition)",
+              "> 14 MPa"
+            ],
+            [
+              "Minimum modulus of rupture (at EMC)",
+              "> 18 MPa"
+            ],
+            [
+              "Thermal conductivity",
+              "0.22 W/m·K"
+            ],
+            [
+              "Direct screw withdrawal strength",
+              "1750 N"
+            ],
+            [
+              "Sound absorption",
+              "34 dB for 8 mm"
+            ],
+            [
+              "Water absorption (raw panel)",
+              "Less than 30%"
+            ],
+            [
+              "Combustibility",
+              "Non-combustible (BS 476 Part IV)"
+            ],
+            [
+              "Reaction to fire",
+              "A2-s1-d0 (EN 13501, Part I)"
+            ],
+            [
+              "Surface spread of flame",
+              "Class A (ASTM E84)"
+            ],
+            [
+              "Early fire hazard indices",
+              "Ignition, ignitability, heat evolved, flame spread and smoke developed indices: 0 (zero is the best result)"
+            ],
+            [
+              "Fire propagation index",
+              "Pass (BS 476 Part VI)"
+            ],
+            [
+              "Surface spread of flame (BS 476)",
+              "Class 1 (BS 476 Part VII)"
+            ]
+          ],
+          "documents": [
+            {
+              "label": "Everest SuperHD Boards manufacturer brochure",
+              "url": "brochures/everest-superhd-boards.pdf"
+            }
+          ],
+          "sources": [
+            "Everest SuperHD Boards manufacturer brochure supplied for this website update, pages 2–11"
+          ],
+          "technicalNote": "The supplied brochure separates SuperHD wall boards, floor boards and lining wall boards into different profiles. Sizes and thicknesses above are grouped by application. Fire classifications and technical values are reproduced from pages 7 and 11. The brochure's page 7 states that zero is the best result for the early fire hazard indices. Check the current technical datasheet and certification for the exact product variant before specification. Confirm board type, dimensions, thickness, fixing method and current availability before ordering.",
+          "page": "products/everest/superhd.html"
         }
       ],
       "manufacturerUrl": "https://www.everestind.com/boards-and-panels/arteseries-designer-ceilings-and-walls"
