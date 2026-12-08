@@ -25,14 +25,14 @@
           "category": "Switches",
           "name": "Palm Bell Switch Single Pole · 2 Module",
           "description": "A representative CUBE switching module.",
-          "image": "assets/norisys/cube-switches.jpeg",
+          "image": "assets/norisys/bell.png",
           "reference": "C5340"
         },
         {
           "category": "Sockets",
           "name": "HDMI Socket · 1 Module",
           "description": "A representative CUBE connectivity module.",
-          "image": "assets/norisys/cube-sockets.jpeg",
+          "image": "assets/norisys/hdmi.jpg",
           "reference": "C5739"
         },
         {
@@ -73,7 +73,7 @@
           "category": "Sockets",
           "name": "Shaver Socket 220V / 110V with Transformer · 2 Module",
           "description": "A representative SQUARE hospitality socket.",
-          "image": "assets/norisys/square-series-switch-detail.jpeg",
+          "image": "assets/norisys/shaver-socket.jpg",
           "reference": "S7723"
         },
         {
