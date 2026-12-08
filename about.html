@@ -714,6 +714,158 @@
     }
 }
 
+/* BNI AFFILIATION SECTION */
+
+.about-bni {
+    background: #f5f2ee;
+    border-top: 1px solid rgba(35, 29, 27, .08);
+    border-bottom: 1px solid rgba(35, 29, 27, .08);
+    padding: 65px 0;
+}
+
+.about-bni-inner {
+    display: grid;
+    grid-template-columns: 180px minmax(0, 1fr) 150px;
+    align-items: center;
+    gap: 45px;
+}
+
+.about-bni-logo {
+    width: 180px;
+    height: 150px;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    box-sizing: border-box;
+}
+
+.about-bni-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.about-bni-content {
+    max-width: 650px;
+}
+
+.about-bni-content h2 {
+    font-size: clamp(30px, 3.5vw, 43px);
+    line-height: 1.08;
+    margin: 13px 0 18px;
+}
+
+.about-bni-content h2 em {
+    color: var(--ab-red);
+}
+
+.about-bni-content p {
+    color: var(--ab-muted);
+    font-size: 13px;
+    line-height: 1.85;
+    margin: 0 0 12px;
+}
+
+.about-bni-content p strong {
+    color: var(--ab-ink);
+}
+
+.about-bni-link {
+    display: inline-block;
+    margin-top: 10px;
+    color: var(--ab-red);
+    font-size: 11px;
+    font-weight: 800;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(146, 0, 32, .35);
+    padding-bottom: 7px;
+}
+
+.about-bni-link span {
+    margin-left: 8px;
+}
+
+.about-bni-number {
+    border-left: 1px solid var(--ab-line);
+    padding-left: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.about-bni-number span {
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--ab-red);
+    letter-spacing: .2em;
+}
+
+.about-bni-number strong {
+    font-size: 23px;
+    letter-spacing: -.04em;
+}
+
+.about-bni-number small {
+    color: #8a817b;
+    font-size: 9px;
+    letter-spacing: .12em;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .about-bni-inner {
+        grid-template-columns: 140px minmax(0, 1fr);
+        gap: 28px;
+    }
+
+    .about-bni-logo {
+        width: 140px;
+        height: 130px;
+    }
+
+    .about-bni-number {
+        grid-column: 2;
+        border-left: 0;
+        border-top: 1px solid var(--ab-line);
+        padding: 15px 0 0;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .about-bni {
+        padding: 45px 0;
+    }
+
+    .about-bni-inner {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 22px;
+    }
+
+    .about-bni-logo {
+        width: 145px;
+        height: 115px;
+    }
+
+    .about-bni-content h2 {
+        font-size: 35px;
+    }
+
+    .about-bni-content p {
+        font-size: 12px;
+    }
+
+    .about-bni-number {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+
     </style>
 </head>
 
@@ -799,7 +951,7 @@
                 <div><strong>1932</strong><span>Business roots in Surat</span></div>
                 <div><strong>Surat</strong><span>Based in Gujarat, India</span></div>
                 <div><strong>Multiple</strong><span>Building material categories</span></div>
-                <div><strong>3</strong><span>Featured brand partners</span></div>
+                <div><strong>5+</strong><span>Featured brand partners</span></div>
             </div>
         </section>
 
@@ -839,6 +991,49 @@
                     </article>
                 </div>
         </section>
+
+<section class="about-bni">
+    <div class="wrap about-bni-inner">
+
+        <div class="about-bni-logo">
+            <img src="assets/bni-logo.jpg" alt="BNI Falcon logo">
+        </div>
+
+        <div class="about-bni-content">
+            <span class="about-eyebrow">BUSINESS NETWORKING & AFFILIATION</span>
+
+            <h2>Connected through<br><em>relationships and referrals.</em></h2>
+
+            <p>
+                Badrudin Yoosufbhai & Company is affiliated with
+                <strong>BNI Falcon</strong>, a business networking and referral
+                chapter in Surat, Gujarat, operating under the BNI Surat South
+                region.
+            </p>
+
+            <p>
+                BNI brings together local entrepreneurs and business owners
+                through structured networking, professional relationships
+                and qualified business referrals. Its chapter structure allows
+                one representative per professional specialty.
+            </p>
+
+            <a href="https://www.instagram.com/bni_falcon/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="about-bni-link">
+                Explore BNI Falcon on Instagram <span>↗</span>
+            </a>
+        </div>
+
+        <div class="about-bni-number">
+            <span>BNI</span>
+            <strong>FALCON</strong>
+            <small>SURAT · GUJARAT</small>
+        </div>
+
+    </div>
+</section>
 
         <section class="about-purpose section soft">
             <div class="wrap">
