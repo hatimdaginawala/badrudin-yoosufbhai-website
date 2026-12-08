@@ -675,6 +675,45 @@
                 gap: 17px
             }
         }
+
+/* ABOUT HERO - BACKGROUND WATERMARK */
+
+.about-hero-text {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+.about-hero-text::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+
+    background-image: url("assets/background.jpeg");
+    background-repeat: no-repeat;
+    background-position: 72% center;
+    background-size: min(100%, 600px) auto;
+
+    opacity: 0.5
+}
+
+/* Keep all text and buttons above the watermark */
+.about-hero-text > .wrap {
+    position: relative;
+    z-index: 1;
+}
+
+/* Mobile adjustment */
+@media (max-width: 700px) {
+    .about-hero-text::before {
+        background-position: center 65%;
+        background-size: min(90%, 390px) auto;
+        opacity: 0.06;
+    }
+}
+
     </style>
 </head>
 
