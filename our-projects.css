@@ -1,0 +1,100 @@
+/* Our Projects page — isolated styles */
+.projects-page { background:#f7f5f1; color:#292326; }
+.opj-hero { min-height:650px; display:grid; grid-template-columns:1fr 1fr; background:#272326; color:#fff; overflow:hidden; }
+.opj-hero-text { padding:36px 5vw 45px max(28px,calc((100vw - 1260px)/2)); align-self:center; position:relative; z-index:1; }
+.opj-crumb { display:flex; gap:10px; align-items:center; color:#aaa2a1; font-size:11px; letter-spacing:.06em; margin-bottom:66px; }
+.opj-crumb a { color:inherit; text-decoration:none; }
+.opj-kicker { display:block; color:#b58a82; font-size:10px; font-weight:800; letter-spacing:.19em; text-transform:uppercase; }
+.opj-hero h1 { font:clamp(58px,7vw,98px)/.94 Georgia,serif; font-weight:400; letter-spacing:-.065em; margin:25px 0; }
+.opj-hero h1 em,.opj-intro h2 em,.opj-project-info h3 em,.opj-contact h2 em { color:#c18a80; font-weight:400; }
+.opj-hero-text>p { max-width:480px; color:#c9c1be; font-size:14px; line-height:1.9; }
+.opj-hero-link { display:inline-flex; gap:28px; align-items:center; margin-top:24px; padding:14px 18px; color:#fff; border:1px solid #75686a; text-decoration:none; font-size:10px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; }
+.opj-hero-link span { font-size:18px; }
+.opj-hero-meta { display:flex; flex-wrap:wrap; gap:28px; margin-top:60px; padding-top:20px; border-top:1px solid #ffffff30; max-width:540px; }
+.opj-hero-meta span { color:#aaa2a1; font-size:8px; letter-spacing:.13em; }
+.opj-hero-meta b { display:block; color:#fff; font-size:17px; margin-bottom:5px; }
+.opj-hero-image { min-height:650px; position:relative; background:#373033; }
+.opj-hero-image:after { content:""; position:absolute; inset:0; background:linear-gradient(90deg,rgba(39,35,38,.28),transparent 35%),linear-gradient(0deg,rgba(0,0,0,.48),transparent 32%); pointer-events:none; }
+.opj-hero-image img { width:100%; height:100%; min-height:650px; object-fit:cover; object-position:center 48%; display:block; }
+.opj-image-note { position:absolute; z-index:1; left:28px; bottom:25px; color:#fff; font-size:9px; letter-spacing:.16em; }
+.opj-intro,.opj-projects { max-width:1320px; margin:auto; padding:95px 28px; }
+.opj-intro { display:grid; grid-template-columns:.9fr 1.1fr; gap:70px; align-items:end; }
+.opj-intro h2 { font:clamp(40px,5vw,62px)/1.03 Georgia,serif; letter-spacing:-.055em; font-weight:400; margin:17px 0 0; }
+.opj-intro h2 em { color:#92233e; }
+.opj-intro>p { max-width:660px; margin:0; color:#777174; font-size:14px; line-height:1.9; }
+.opj-projects { padding-top:30px; }
+.opj-section-head { display:flex; justify-content:space-between; align-items:end; gap:20px; padding-bottom:20px; border-bottom:1px solid #ded9d4; }
+.opj-section-head h2 { font:clamp(34px,4vw,48px)/1 Georgia,serif; font-weight:400; margin:12px 0 0; letter-spacing:-.04em; }
+.opj-total { color:#898184; font-size:9px; letter-spacing:.15em; padding-bottom:5px; }
+.opj-project { display:grid; grid-template-columns:.78fr 1.22fr; gap:55px; padding:65px 0; border-bottom:1px solid #ded9d4; align-items:center; }
+.opj-project-reverse .opj-project-info { order:2; }
+.opj-project-reverse .opj-gallery { order:1; }
+.opj-project-info { min-width:0; }
+.opj-index { color:#9a8e8e; font-size:9px; letter-spacing:.16em; font-weight:800; }
+.opj-project-info h3 { font:clamp(34px,4vw,52px)/1.05 Georgia,serif; font-weight:400; letter-spacing:-.05em; margin:20px 0 17px; }
+.opj-project-info h3 em { color:#92233e; }
+.opj-project-info>p { color:#777174; font-size:13px; line-height:1.9; max-width:420px; margin:0; }
+.opj-location { display:flex; gap:13px; align-items:center; margin-top:28px; padding:15px 0; border-top:1px solid #e2ddd8; border-bottom:1px solid #e2ddd8; max-width:360px; }
+.opj-pin { color:#92233e; font-size:13px; }
+.opj-location small { display:block; color:#9a9090; font-size:8px; letter-spacing:.15em; margin-bottom:5px; }
+.opj-location b { display:block; font-size:12px; font-weight:600; color:#373033; }
+.opj-project-foot { display:flex; align-items:center; justify-content:space-between; gap:15px; max-width:420px; margin-top:19px; }
+.opj-project-foot>span { color:#9a9090; font-size:8px; letter-spacing:.14em; }
+.opj-view-gallery { border:0; padding:0; background:none; color:#92233e; font:800 10px Arial,sans-serif; letter-spacing:.1em; text-transform:uppercase; cursor:pointer; }
+.opj-view-gallery b { font-size:16px; margin-left:10px; }
+.opj-gallery { min-width:0; height:470px; display:grid; grid-template-columns:1.25fr .75fr; grid-template-rows:1fr 1fr; gap:10px; }
+.opj-gallery-three { grid-template-columns:1.25fr .75fr; grid-template-rows:1fr 1fr; }
+.opj-photo { display:block; min-width:0; min-height:0; padding:0; border:0; background:#e7e2dc; overflow:hidden; cursor:zoom-in; position:relative; }
+.opj-photo-main { grid-row:1 / span 2; }
+.opj-photo img { display:block; width:100%; height:100%; object-fit:cover; transition:transform .55s ease; }
+.opj-photo:hover img { transform:scale(1.045); }
+.opj-photo:focus-visible { outline:3px solid #92233e; outline-offset:3px; }
+.opj-contact { background:#92233e; color:#fff; padding:58px max(28px,calc((100vw - 1260px)/2)); display:flex; justify-content:space-between; align-items:center; gap:30px; }
+.opj-contact .opj-kicker { color:#e8c7c4; }
+.opj-contact h2 { font:clamp(38px,4.5vw,58px)/1.03 Georgia,serif; font-weight:400; letter-spacing:-.05em; margin:15px 0; }
+.opj-contact>div>p { color:#eadadd; font-size:12px; line-height:1.7; margin:0; }
+.opj-contact>a { flex:none; color:#fff; text-decoration:none; border:1px solid #ffffff80; padding:16px 20px; font-size:10px; letter-spacing:.12em; text-transform:uppercase; }
+.opj-contact>a span { margin-left:25px; font-size:17px; }
+.opj-lightbox { position:fixed; inset:0; z-index:9999; display:none; align-items:center; justify-content:center; padding:50px 70px 70px; background:rgba(15,13,14,.96); }
+.opj-lightbox.is-open { display:flex; }
+.opj-lightbox figure { margin:0; width:min(1100px,100%); height:100%; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:12px; }
+.opj-lightbox figure img { max-width:100%; max-height:calc(100% - 35px); object-fit:contain; }
+.opj-lightbox figcaption { color:#e7dfdd; font-size:10px; letter-spacing:.1em; text-align:center; }
+.opj-lightbox button { position:absolute; border:0; background:transparent; color:#fff; cursor:pointer; }
+.opj-lightbox-close { top:18px; right:26px; font-size:38px; }
+.opj-lightbox-prev,.opj-lightbox-next { top:50%; transform:translateY(-50%); font-size:52px; padding:15px; }
+.opj-lightbox-prev { left:15px; }.opj-lightbox-next { right:15px; }
+.opj-lightbox-count { position:absolute; bottom:20px; left:0; right:0; color:#aaa; text-align:center; font-size:10px; letter-spacing:.15em; }
+@media(max-width:1000px) {
+ .opj-hero { min-height:560px; }
+ .opj-hero-image,.opj-hero-image img { min-height:560px; }
+ .opj-project { gap:30px; grid-template-columns:.8fr 1.2fr; }
+ .opj-gallery { height:400px; }
+}
+@media(max-width:760px) {
+ .opj-hero { grid-template-columns:1fr; }
+ .opj-hero-text { padding:25px 24px 35px; }
+ .opj-crumb { margin-bottom:42px; }
+ .opj-hero h1 { font-size:clamp(55px,13vw,78px); }
+ .opj-hero-meta { margin-top:38px; gap:18px; }
+ .opj-hero-image,.opj-hero-image img { min-height:390px; height:390px; }
+ .opj-intro { grid-template-columns:1fr; gap:22px; padding:65px 24px; }
+ .opj-projects { padding:20px 24px 65px; }
+ .opj-project { grid-template-columns:1fr; gap:26px; padding:45px 0; }
+ .opj-project-reverse .opj-project-info,.opj-project-reverse .opj-gallery { order:initial; }
+ .opj-project-info h3 { font-size:42px; }
+ .opj-gallery { height:390px; }
+ .opj-contact { padding:45px 24px; flex-direction:column; align-items:flex-start; }
+}
+@media(max-width:480px) {
+ .opj-hero-text { padding-left:20px; padding-right:20px; }
+ .opj-hero-image,.opj-hero-image img { height:310px; min-height:310px; }
+ .opj-intro,.opj-projects { padding-left:20px; padding-right:20px; }
+ .opj-intro h2 { font-size:43px; }
+ .opj-section-head { align-items:flex-start; flex-direction:column; gap:10px; }
+ .opj-project-info h3 { font-size:38px; }
+ .opj-gallery { height:315px; gap:6px; }
+ .opj-project-foot { align-items:center; }
+ .opj-lightbox { padding:50px 38px 60px; }
+ .opj-lightbox-prev { left:0; }.opj-lightbox-next { right:0; }
+}
