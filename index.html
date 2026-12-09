@@ -34,7 +34,7 @@
         .home-solutions,
         .home-testimonials,
         .home-recognition {
-            padding: 104px 0
+            padding: 50px 0
         }
 
         .home-products {
@@ -729,8 +729,8 @@
             <button class="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
 
             <nav class="nav" aria-label="Main navigation">
-                <a href="index.html" aria-current="page">Home</a>
-                <a href="about.html">About Us</a>
+                <a href="index.html">Home</a>
+                <a href="about.html" aria-current="page">About Us</a>
                 <div class="nav-group">
                     <a href="brands.html">Brands <span>⌄</span></a>
                     <div class="nav-dropdown">
@@ -764,7 +764,7 @@
                 <div class="stat"><b data-count="1932">1932</b><span>Established in Surat</span></div>
                 <div class="stat"><b data-count="90" data-suffix="+ Years">90+ Years</b><span>Trading heritage</span>
                 </div>
-                <div class="stat"><b data-count="3" data-suffix=" Brands">Mutliple Brands</b><span>Everest · Norisys ·
+                <div class="stat"><b data-count="3" data-suffix=" Brands">3 Brands</b><span>Everest · Norisys ·
                         Magicrete</span></div>
                 <div class="stat"><b>Project Support</b><span>Product guidance & supply</span></div>
             </div>
@@ -898,6 +898,8 @@
                             aria-pressed="false">Magicrete</button>
                         <button class="product-filter" type="button" data-filter="norisys"
                             aria-pressed="false">Norisys</button>
+                        <button class="product-filter" type="button" data-filter="other" aria-pressed="false">Other
+                            products</button>
                     </div>
                 </div>
 
@@ -927,7 +929,7 @@
                     <article class="home-product-card" data-brand="everest"
                         data-search="everest cladding facade exterior artewood">
                         <a class="home-product-image image-cladding" href="everest.html"
-                            aria-label="Explore Everest cladding products"><img src="assets/solutions/cladding-building-facade.png"
+                            aria-label="Explore Everest cladding products"><img src="assets/artewood.jpg"
                                 alt="Everest cladding surface" loading="lazy"><span>CLADDING</span></a>
                         <div class="home-product-copy"><span class="home-product-brand">EVEREST · CLADDING</span>
                             <h3>Cladding & Façade</h3>
@@ -938,7 +940,7 @@
                     <article class="home-product-card" data-brand="magicrete"
                         data-search="magicrete aac blocks lightweight walling partition">
                         <a class="home-product-image image-aac" href="magicrete.html"
-                            aria-label="Explore Magicrete AAC blocks"><img src="assets/magicrete/aac-blocks-cutout.png"
+                            aria-label="Explore Magicrete AAC blocks"><img src="assets/aac.jpg"
                                 alt="Magicrete AAC blocks" loading="lazy"><span>MAGICRETE</span></a>
                         <div class="home-product-copy"><span class="home-product-brand">MAGICRETE · AAC</span>
                             <h3>AAC Blocks</h3>
@@ -960,11 +962,39 @@
                     <article class="home-product-card" data-brand="everest"
                         data-search="everest ceiling boards ceiling systems interiors">
                         <a class="home-product-image image-ceiling" href="everest.html"
-                            aria-label="Explore Everest ceiling systems"><img src="assets/solutions/ceiling-linear-wood-slats.webp"
+                            aria-label="Explore Everest ceiling systems"><img src="assets/artescape.jpg"
                                 alt="Everest ceiling system" loading="lazy"><span>CEILINGS</span></a>
                         <div class="home-product-copy"><span class="home-product-brand">EVEREST · CEILING SYSTEMS</span>
                             <h3>Ceiling Systems</h3>
                             <p>Ceiling boards and systems for interior and specialist spaces.</p><a href="everest.html"
+                                class="home-text-link">View product range <span>↗</span></a>
+                        </div>
+                    </article>
+                    <article class="home-product-card" data-brand="other"
+                        data-search="puf panel puf insulated roofing sandwich panel roof wall insulation industrial commercial">
+                        <a class="home-product-image image-roof"
+                            href="products/other-products/puf-roofing-sandwich-panels.html"
+                            aria-label="Explore PUF insulated sandwich panels"><img src="https://pulux.co.in/uploads/sec_1771590999_943_1.png"
+                                alt="Insulated roofing application representing PUF sandwich panels"
+                                loading="lazy"><span>PUF PANELS</span></a>
+                        <div class="home-product-copy"><span class="home-product-brand">INSULATED PANEL SYSTEMS</span>
+                            <h3>PUF Panels</h3>
+                            <p>Insulated sandwich panels for suitable roofing and wall applications across commercial
+                                and industrial projects.</p><a
+                                href="products/other-products/puf-roofing-sandwich-panels.html"
+                                class="home-text-link">View product range <span>↗</span></a>
+                        </div>
+                    </article>
+                    <article class="home-product-card" data-brand="other"
+                        data-search="mdf hdf boards medium density fibreboard high density fibreboard interior furniture cabinetry panelling">
+                        <a class="home-product-image image-board" href="products/other-products/mdf-hdf-boards.html"
+                            aria-label="Explore MDF and HDF boards"><img src="https://image.made-in-china.com/2f0j00eSbqfMknGjgJ/High-Density-Custom-Size-Thickness-Plain-MDF-HDF-Board-E1-E0-Grade.jpg"
+                                alt="Decorative woodgrain board surface representing MDF and HDF boards"
+                                loading="lazy"><span>MDF / HDF</span></a>
+                        <div class="home-product-copy"><span class="home-product-brand">ENGINEERED WOOD BOARDS</span>
+                            <h3>MDF &amp; HDF Boards</h3>
+                            <p>Engineered wood board options for suitable furniture, cabinetry, interior panelling and
+                                fit-out applications.</p><a href="products/other-products/mdf-hdf-boards.html"
                                 class="home-text-link">View product range <span>↗</span></a>
                         </div>
                     </article>
@@ -1070,7 +1100,32 @@
                 </div>
             </div>
         </section>
-
+        <section class="home-recognition" id="achievements">
+            <div class="wrap">
+                <div class="home-section-intro">
+                    <div><span class="home-eyebrow">Our achievements</span>
+                        <h2>Recognition earned<br><em>through the work we do.</em></h2>
+                    </div>
+                    <p>A selection of awards and recognitions that reflect our commitment to our customers, partners and
+                        the building materials industry.</p>
+                </div>
+                <div class="home-certificate-grid">
+                    <button class="home-certificate" type="button" data-full-image="assets/awards-1.jpg"
+                        data-person="Our Achievements" data-company="Award and recognition gallery · 01">
+                        <img src="assets/awards-1.jpg"
+                            alt="Award and recognition received by Badrudin Yoosufbhai & Company" loading="lazy">
+                        <span><b>Recognition &amp; Achievement</b><small>View award image in full size</small></span>
+                    </button>
+                    <button class="home-certificate" type="button" data-full-image="assets/awards-2.jpg"
+                        data-person="Our Achievements" data-company="Award and recognition gallery · 02">
+                        <img src="assets/awards-2.jpg"
+                            alt="Additional award and recognition received by Badrudin Yoosufbhai & Company"
+                            loading="lazy">
+                        <span><b>Recognition &amp; Achievement</b><small>View award image in full size</small></span>
+                    </button>
+                </div>
+            </div>
+        </section>
         <section class="home-recognition">
             <div class="wrap">
                 <div class="home-section-intro">
@@ -1101,6 +1156,8 @@
             </div>
         </section>
 
+
+
         <section class="home-cta-banner">
             <div class="home-cta-pattern" aria-hidden="true"></div>
             <div class="wrap home-cta-content">
@@ -1123,7 +1180,7 @@
             <div class="footer-top">
                 <div><a class="brand" href="index.html"><img src="assets/logo.png" alt=""><span class="brandtext"><b
                                 style="color:#fff">badrudin yoosufbhai</b><strong>& company</strong><small
-                                style="color:#aaa">SERVICE - QUALITY - SATISFACTION</small></span></a>
+                                style="color:#aaa">BUILDING MATERIALS SUPPLIERS & TRADERS</small></span></a>
                     <p>Building materials supplier and trader in Surat, Gujarat. Trusted since 1932.</p>
                 </div>
                 <div>
@@ -1143,9 +1200,7 @@
         </div>
     </footer><a class="float-wa"
         href="https://wa.me/919879524860?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20your%20products."
-        target="_blank" rel="noopener" aria-label="WhatsApp">
-        <img src="../../assets/whatsapp-logo.png" alt="WhatsApp">
-    </a>
+        target="_blank" rel="noopener" aria-label="WhatsApp">◔</a>
     <script src="script.js"></script>
     <script type="module" src="home-journey-3d.js"></script>
 
