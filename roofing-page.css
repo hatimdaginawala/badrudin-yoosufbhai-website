@@ -1,0 +1,104 @@
+/* Everest roofing solution page — scoped, responsive layout */
+.roofing-page{overflow-x:hidden}
+.roofing-page .roof-hero{background:#f4f2ee;padding:30px 0 0;position:relative;overflow:hidden}
+.roofing-page .roof-hero:before{content:"";position:absolute;inset:0 0 auto auto;width:55%;height:100%;background:linear-gradient(135deg,rgba(146,0,32,.07),transparent 70%);pointer-events:none}
+.roof-hero-grid{display:grid;grid-template-columns:.94fr 1.06fr;gap:5%;align-items:center;min-height:540px;position:relative}
+.roof-hero-copy{padding:30px 0 62px;max-width:650px;position:relative;z-index:2}
+.roof-hero-copy .solution-crumb{margin-bottom:44px}
+.roof-kicker{display:inline-flex;align-items:center;gap:10px;color:#920020;font-size:10px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+.roof-kicker:before{content:"";width:24px;height:1px;background:currentColor}
+.roof-hero h1{font-size:clamp(44px,5.2vw,72px);line-height:.99;letter-spacing:-.055em;margin:19px 0 22px;color:#202126}
+.roof-hero h1 em,.roof-intro h2 em,.roof-section-head h2 em,.roof-range-copy h3 em,.roof-cta h2 em{font-family:Georgia,serif;font-weight:400}
+.roof-hero-copy>p{font-size:15px;line-height:1.85;color:#66666a;max-width:570px;margin:0}
+.roof-actions{display:flex;align-items:center;gap:23px;flex-wrap:wrap;margin-top:30px}
+.roof-download,.roof-inline-link{font-size:12px;font-weight:800;color:#252327;text-decoration:none;border-bottom:1px solid rgba(146,0,32,.45);padding-bottom:7px}
+.roof-hero-image{height:470px;position:relative;overflow:hidden;background:#dfe8ec;box-shadow:0 22px 55px rgba(35,28,25,.13)}
+.roof-hero-image img{width:100%;height:100%;object-fit:cover;object-position:center 58%;display:block}
+.roof-hero-image:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(15,18,25,.35))}
+.roof-image-tag,.roof-image-index{position:absolute;z-index:2;color:#fff;font-size:9px;font-weight:800;letter-spacing:.15em}
+.roof-image-tag{left:25px;bottom:25px}.roof-image-index{right:25px;top:25px}
+.roof-hero-foot{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(32,33,38,.14);position:relative}
+.roof-hero-foot span{padding:20px 0;font-size:11px;color:#777;border-right:1px solid rgba(32,33,38,.12)}
+.roof-hero-foot span:last-child{border:0}.roof-hero-foot b{font-size:17px;color:#920020;margin-right:8px}
+.roof-intro{padding:94px 0 86px;background:#fff}
+.roof-intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:9%;align-items:end}
+.roof-intro h2,.roof-section-head h2{font-size:clamp(34px,4.1vw,54px);line-height:1.06;letter-spacing:-.045em;margin:16px 0 0;color:#202126}
+.roof-intro-grid>div:last-child p,.roof-section-head>p{font-size:14px;line-height:1.85;color:#6d7077;margin:0 0 18px}
+.roof-inline-link span{color:#920020}
+.roof-benefit-strip{display:grid;grid-template-columns:repeat(4,1fr);margin-top:58px;border:1px solid #e8e5e1}
+.roof-benefit-strip>div{padding:23px 22px;border-right:1px solid #e8e5e1;display:flex;flex-direction:column;gap:7px}
+.roof-benefit-strip>div:last-child{border:0}
+.roof-benefit-strip span{font-size:9px;letter-spacing:.14em;font-weight:800;color:#920020}
+.roof-benefit-strip b{font-size:20px;color:#222}
+.roof-benefit-strip small{font-size:11px;color:#777}
+.roof-range-section{padding:95px 0;background:#f5f3ef}
+.roof-section-head{display:grid;grid-template-columns:1fr .8fr;gap:9%;align-items:end;margin-bottom:46px}
+.roof-section-head>p{max-width:480px;margin:0 0 4px}
+.roof-range-card{display:grid;grid-template-columns:1fr 1fr;min-height:420px;background:#fff;margin:0 0 25px;box-shadow:0 8px 32px rgba(30,25,20,.045)}
+.roof-range-card:last-child{margin-bottom:0}
+.roof-range-reverse .roof-range-visual{order:2}
+.roof-range-reverse .roof-range-copy{order:1}
+.roof-range-visual{position:relative;min-height:420px;overflow:hidden;background:#e7e6e1}
+.roof-range-visual img{display:block;width:100%;height:100%;min-height:420px;object-fit:cover;transition:transform .6s}
+.roof-range-card:hover .roof-range-visual img{transform:scale(1.025)}
+.roof-range-visual>span{position:absolute;left:24px;bottom:22px;color:#fff;font-size:9px;letter-spacing:.16em;font-weight:800;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.roof-range-copy{padding:clamp(30px,4vw,58px);align-self:center}
+.roof-product-label{font-size:9px;letter-spacing:.15em;color:#920020;font-weight:800}
+.roof-range-copy h3{font-size:clamp(28px,3.2vw,42px);line-height:1.06;letter-spacing:-.04em;margin:16px 0;color:#202126}
+.roof-range-copy>p{font-size:13px;line-height:1.8;color:#686a6e;margin:0 0 20px}
+.roof-stat-pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0}
+.roof-stat-pair>div{padding:15px;background:#f5f3ef;display:flex;flex-direction:column;gap:5px}
+.roof-stat-pair b{font-size:24px;color:#920020}
+.roof-stat-pair span{font-size:10px;line-height:1.5;color:#6b6b6b}
+.roof-feature-list{list-style:none;margin:20px 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 18px}
+.roof-feature-list li{position:relative;padding-left:17px;font-size:11px;line-height:1.55;color:#48494c}
+.roof-feature-list li:before{content:"";position:absolute;left:0;top:6px;width:6px;height:6px;background:#920020;border-radius:50%}
+.roof-app-tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:23px}
+.roof-app-tags span{border:1px solid #e6e1dc;padding:8px 10px;font-size:9px;color:#555;background:#fff}
+.roof-small-note{font-size:11px!important;color:#7b7773!important}
+.roof-grey-visual{background:linear-gradient(135deg,#e9e7e2,#c7c4bd);display:flex;align-items:center;justify-content:center}
+.roof-grey-sample{width:76%;height:58%;transform:perspective(700px) rotateX(55deg) rotateZ(-12deg);background:linear-gradient(180deg,#d7d5cf,#a8a69f);box-shadow:0 30px 30px rgba(40,40,40,.22);display:flex;overflow:hidden;border:1px solid rgba(255,255,255,.6)}
+.roof-grey-sample span{flex:1;border-left:1px solid rgba(255,255,255,.5);background:linear-gradient(90deg,rgba(0,0,0,.07),rgba(255,255,255,.16),rgba(0,0,0,.05))}
+.roof-technical{padding:95px 0;background:#fff}
+.roof-tech-layout{display:grid;grid-template-columns:1.35fr .65fr;gap:25px;align-items:start}
+.roof-tech-table-wrap{border:1px solid #e8e5e1;overflow:hidden}
+.roof-tech-table{width:100%;border-collapse:collapse;font-size:12px}
+.roof-tech-table th{background:#292f50;color:#fff;text-align:left;padding:15px 18px;font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.roof-tech-table td{padding:14px 18px;border-bottom:1px solid #ebe8e4;line-height:1.55;vertical-align:top}
+.roof-tech-table tr:last-child td{border-bottom:0}
+.roof-tech-table td:first-child{width:43%;font-weight:700;color:#45464b}
+.roof-tech-table td:last-child{color:#666}
+.roof-tech-aside{background:#f5f3ef;padding:30px}
+.roof-tech-aside-label{font-size:9px;font-weight:800;letter-spacing:.16em;color:#920020}
+.roof-tech-aside h3{font-size:25px;line-height:1.1;margin:14px 0}
+.roof-tech-aside p{font-size:12px;line-height:1.8;color:#686a6e}
+.roof-tech-aside a{display:inline-block;margin-top:12px;color:#920020;font-size:11px;font-weight:800;text-decoration:none}
+.roof-accessories{padding:95px 0;background:#f5f3ef}
+.roof-accessory-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.roof-accessory-card{background:#fff;padding:25px 22px;min-width:0}
+.roof-accessory-icon{height:110px;display:flex;align-items:center;justify-content:center;background:#f4f2ee;margin-bottom:20px}
+.roof-profile{display:block;background:#d1d0ca;border:1px solid #a9a8a2;box-shadow:0 8px 12px rgba(0,0,0,.1)}
+.profile-curve{width:78%;height:35px;border-radius:50% 50% 0 0;clip-path:polygon(0 35%,10% 0,20% 35%,30% 0,40% 35%,50% 0,60% 35%,70% 0,80% 35%,90% 0,100% 35%,100% 100%,0 100%)}
+.profile-ridge{width:78%;height:42px;clip-path:polygon(0 100%,50% 0,100% 100%,88% 100%,50% 25%,12% 100%)}
+.profile-barge{width:78%;height:25px;transform:skewY(-9deg)}
+.roof-accessory-card>span{font-size:9px;font-weight:800;letter-spacing:.12em;color:#920020}
+.roof-accessory-card h3{font-size:17px;line-height:1.2;margin:10px 0}
+.roof-accessory-card p{font-size:11px;line-height:1.7;color:#6d7077;margin:0}
+.roof-epdm-card{grid-column:span 2}
+.roof-washer-visual{height:110px;background:#f4f2ee;display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:20px}
+.roof-washer-visual span{width:54px;height:54px;border:12px solid #262626;border-radius:50%;box-shadow:inset 0 0 0 3px #777,0 6px 8px rgba(0,0,0,.16)}
+.roof-cta{background:#211c1d;color:#fff;padding:78px 0}
+.roof-cta>.wrap{display:flex;align-items:center;justify-content:space-between;gap:45px}
+.roof-cta>div>div{max-width:700px}
+.roof-cta .roof-kicker{color:#e8aab7}
+.roof-cta h2{font-size:clamp(34px,4.2vw,54px);line-height:1.06;letter-spacing:-.045em;margin:15px 0}
+.roof-cta p{font-size:13px;line-height:1.8;color:#c9c1bd;max-width:600px}
+.roof-cta-actions{display:flex;flex-direction:column;gap:15px;min-width:200px}
+.roof-cta-actions>a:not(.btn){color:#fff;font-size:11px;text-decoration:none;border-bottom:1px solid #777;padding-bottom:5px;width:max-content}
+@media(max-width:900px){.roof-hero-grid{grid-template-columns:1fr 1fr;min-height:440px}.roof-hero-image{height:390px}.roof-benefit-strip{grid-template-columns:repeat(2,1fr)}.roof-benefit-strip>div:nth-child(2){border-right:0}.roof-benefit-strip>div:nth-child(-n+2){border-bottom:1px solid #e8e5e1}.roof-range-card{min-height:360px}.roof-range-visual,.roof-range-visual img{min-height:360px}.roof-range-copy{padding:30px}.roof-accessory-grid{grid-template-columns:repeat(2,1fr)}.roof-tech-layout{grid-template-columns:1fr}.roof-section-head{grid-template-columns:1fr;gap:16px}}
+@media(max-width:620px){.roof-hero-grid{grid-template-columns:1fr;gap:0}.roof-hero-copy{padding:22px 0 32px}.roof-hero-copy .solution-crumb{margin-bottom:30px}.roof-hero-image{height:340px;margin-bottom:25px}.roof-hero-foot{grid-template-columns:1fr}.roof-hero-foot span{padding:13px 0;border-right:0;border-bottom:1px solid rgba(32,33,38,.12)}.roof-intro,.roof-range-section,.roof-technical,.roof-accessories{padding:64px 0}.roof-intro-grid{grid-template-columns:1fr;gap:20px}.roof-benefit-strip{margin-top:35px;grid-template-columns:1fr 1fr}.roof-benefit-strip>div{padding:17px 14px}.roof-range-card{grid-template-columns:1fr}.roof-range-reverse .roof-range-visual,.roof-range-reverse .roof-range-copy{order:initial}.roof-range-visual,.roof-range-visual img{min-height:250px;height:250px}.roof-range-copy{padding:27px 23px}.roof-feature-list{grid-template-columns:1fr}.roof-stat-pair{grid-template-columns:1fr 1fr}.roof-tech-table{font-size:11px}.roof-tech-table td{padding:11px 10px}.roof-tech-table td:first-child{width:42%}.roof-tech-aside{padding:23px}.roof-accessory-grid{grid-template-columns:1fr 1fr}.roof-accessory-card{padding:18px 15px}.roof-accessory-card h3{font-size:15px}.roof-epdm-card{grid-column:span 2}.roof-cta>.wrap{align-items:flex-start;flex-direction:column}.roof-cta{padding:60px 0}.roof-actions{align-items:flex-start;flex-direction:column;gap:16px}}
+@media(prefers-reduced-motion:reduce){.roof-range-visual img{transition:none}}
+
+/* Actual accessory photography extracted from the supplied manufacturer catalogue. */
+.roof-accessory-icon img{display:block;width:100%;height:100%;object-fit:contain;padding:8px;background:#fff}
+.roof-washer-visual img{display:block;width:100%;height:100%;object-fit:contain;padding:5px;background:#fff}
