@@ -6,21 +6,29 @@
       ["assets/projects/al-jamea-tus-saifiyah/al-jamea-tus-saifiyah-03.jpg", "Al Jamea-Tus-Saifiyah University · Surat"],
       ["assets/projects/al-jamea-tus-saifiyah/al-jamea-tus-saifiyah-04.jpg", "Al Jamea-Tus-Saifiyah University · Surat"]
     ],
-    "littoria": [
-      ["assets/projects/littoria-lighting/littoria-lighting-01.jpg", "Littoria Lighting · Surat"],
-      ["assets/projects/littoria-lighting/littoria-lighting-02.jpg", "Littoria Lighting · Surat"],
-      ["assets/projects/littoria-lighting/littoria-lighting-03.jpg", "Littoria Lighting · Surat"],
-      ["assets/projects/littoria-lighting/littoria-lighting-04.jpg", "Littoria Lighting · Surat"]
+    "gujarat-heera-bourse": [
+      ["assets/projects/gujarat-heera-bourse/gujarat-heera-bourse-01.webp", "Gujarat Heera Bourse · Ichchhpur, Surat"],
+      ["assets/projects/gujarat-heera-bourse/gujarat-heera-bourse-02.webp", "Gujarat Heera Bourse · Ichchhpur, Surat"],
+      ["assets/projects/gujarat-heera-bourse/gujarat-heera-bourse-03.webp", "Gujarat Heera Bourse · Ichchhpur, Surat"]
+    ],
+    "central-business-hub": [
+      ["assets/projects/central-business-hub/central-business-hub-01.webp", "Central Business Hub · Surat"],
+      ["assets/projects/central-business-hub/central-business-hub-02.webp", "Central Business Hub · Surat"]
+    ],
+    "vama-hospital": [
+      ["assets/projects/vama-hospital/vama-hospital-01.webp", "Vama Hospital · Piplod, Surat"],
+      ["assets/projects/vama-hospital/vama-hospital-02.webp", "Vama Hospital · Piplod, Surat"],
+      ["assets/projects/vama-hospital/vama-hospital-03.webp", "Vama Hospital · Piplod, Surat"]
     ],
     "restaurant-cafe": [
-      ["assets/projects/restaurant-cafe/restaurant-cafe-01.jpg", "Restaurant & Café · Surat, Gujarat, India"],
-      ["assets/projects/restaurant-cafe/restaurant-cafe-02.jpg", "Restaurant & Café · Surat, Gujarat, India"],
-      ["assets/projects/restaurant-cafe/restaurant-cafe-03.jpg", "Restaurant & Café · Surat, Gujarat, India"]
+      ["assets/projects/restaurant-cafe/restaurant-cafe-01.jpg", "Restaurant & Café · Location to be confirmed"],
+      ["assets/projects/restaurant-cafe/restaurant-cafe-02.jpg", "Restaurant & Café · Location to be confirmed"],
+      ["assets/projects/restaurant-cafe/restaurant-cafe-03.jpg", "Restaurant & Café · Location to be confirmed"]
     ],
     "warehouse": [
-      ["assets/projects/warehouse/warehouse-01.jpg", "Warehouse Facility · Surat, Gujarat, India"],
-      ["assets/projects/warehouse/warehouse-02.jpg", "Warehouse Facility · Surat, Gujarat, India"],
-      ["assets/projects/warehouse/warehouse-03.jpg", "Warehouse Facility · Surat, Gujarat, India"]
+      ["assets/projects/warehouse/warehouse-01.jpg", "Warehouse Facility · Location to be confirmed"],
+      ["assets/projects/warehouse/warehouse-02.jpg", "Warehouse Facility · Location to be confirmed"],
+      ["assets/projects/warehouse/warehouse-03.jpg", "Warehouse Facility · Location to be confirmed"]
     ]
   };
 
