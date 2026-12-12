@@ -706,6 +706,138 @@
                 transition: none !important
             }
         }
+    
+        /* Selected clients carousel */
+        .home-clients {
+            padding: 76px 0 68px;
+            background: #f7f4f0;
+            overflow: hidden;
+        }
+        .clients-intro { margin-bottom: 34px; }
+        .clients-rail-wrap { position: relative; }
+        .clients-rail {
+            display: flex;
+            gap: 16px;
+            overflow-x: auto;
+            overscroll-behavior-x: contain;
+            scroll-snap-type: x mandatory;
+            scrollbar-width: thin;
+            scrollbar-color: #a9a19b transparent;
+            padding: 4px 2px 18px;
+        }
+        .clients-rail::-webkit-scrollbar { height: 5px; }
+        .clients-rail::-webkit-scrollbar-thumb { background: #a9a19b; border-radius: 8px; }
+        .client-card {
+            flex: 0 0 clamp(170px, 19vw, 218px);
+            min-width: 0;
+            scroll-snap-align: start;
+            border: 1px solid rgba(32,32,32,.12);
+            background: #fff;
+            display: flex;
+            flex-direction: column;
+            transition: transform .2s, box-shadow .2s;
+        }
+        .client-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 14px 30px rgba(25,20,18,.08);
+        }
+        .client-logo {
+            height: 128px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 18px;
+            background: #fff;
+            border-bottom: 1px solid rgba(32,32,32,.08);
+        }
+        .client-logo img {
+            display: block;
+            max-width: 100%;
+            max-height: 88px;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+        }
+        .client-wordmark {
+            color: #282424;
+            font-size: 21px;
+            line-height: 1.15;
+            letter-spacing: .04em;
+            font-weight: 800;
+            text-align: center;
+            overflow-wrap: anywhere;
+        }
+        .client-card:nth-child(3) .client-wordmark { color: #3498db; letter-spacing: .12em; }
+        .client-card:nth-child(5) .client-wordmark { font-family: Georgia,serif; font-size: 36px; letter-spacing: -.08em; }
+        .client-card:nth-child(7) .client-wordmark { font-size: 15px; color: #7b2737; }
+        .client-card:nth-child(10) .client-wordmark { font-family: Georgia,serif; color: #7b2737; }
+        .client-name {
+            min-height: 54px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 12px;
+            text-align: center;
+            color: #35302e;
+            font-size: 12px;
+            line-height: 1.45;
+            font-weight: 700;
+        }
+        .clients-rail-hint {
+            display: flex;
+            justify-content: space-between;
+            color: #8a817b;
+            font-size: 9px;
+            font-weight: 800;
+            letter-spacing: .16em;
+            padding: 0 3px;
+        }
+        .other-clients {
+            margin-top: 27px;
+            border-top: 1px solid rgba(32,32,32,.14);
+            border-bottom: 1px solid rgba(32,32,32,.14);
+        }
+        .other-clients summary {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            padding: 17px 2px;
+            color: #292423;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+            list-style: none;
+        }
+        .other-clients summary::-webkit-details-marker { display: none; }
+        .other-clients summary span { color: #920020; font-size: 20px; font-weight: 400; }
+        .other-clients[open] summary span { transform: rotate(45deg); }
+        .other-clients ul {
+            display: grid;
+            grid-template-columns: repeat(5, minmax(0,1fr));
+            gap: 0 22px;
+            margin: 0;
+            padding: 0 0 20px;
+            list-style: none;
+        }
+        .other-clients li {
+            padding: 9px 0;
+            border-top: 1px solid rgba(32,32,32,.08);
+            color: #68635f;
+            font-size: 12px;
+            line-height: 1.4;
+        }
+        @media(max-width:900px) {
+            .home-clients { padding: 66px 0 58px; }
+            .other-clients ul { grid-template-columns: repeat(3,minmax(0,1fr)); }
+        }
+        @media(max-width:600px) {
+            .home-clients { padding: 56px 0 48px; }
+            .client-card { flex-basis: 164px; }
+            .client-logo { height: 112px; }
+            .other-clients ul { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 14px; }
+        }
+
     </style>
 
 </head>
@@ -1050,6 +1182,59 @@
                         <p>Building envelope materials</p><span class="solution-arrow">Explore solution ↗</span>
                     </a>
                 </div>
+            </div>
+        </section>
+
+        
+        <section class="home-clients" id="clients" aria-labelledby="clients-title">
+            <div class="wrap">
+                <div class="home-section-intro clients-intro">
+                    <div>
+                        <span class="home-eyebrow">Trusted relationships</span>
+                        <h2 id="clients-title">A few of our<br><em>clients and partners.</em></h2>
+                    </div>
+                    <p>We value the opportunity to contribute to projects and organisations across Surat and beyond.</p>
+                </div>
+                <div class="clients-rail-wrap">
+                    <div class="clients-rail" aria-label="Selected clients" tabindex="0">
+                        <article class="client-card">
+        <div class="client-logo"><img src="https://static.virtubox.io/project/file/20211222-105325-svu2-baps_logo-removebg-preview.png" alt="BAPS Swaminarayan Sanstha logo" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="client-wordmark" hidden>BAPS</span></div>
+        <span class="client-name">BAPS</span>
+    </article><article class="client-card">
+        <div class="client-logo"><img src="https://fibrainn.mx/images/courtyard-by-marriott-logo.png" alt="Courtyard by Marriott logo" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="client-wordmark" hidden>COURTYARD</span></div>
+        <span class="client-name">JHM Marriott - Courtyard</span>
+    </article><article class="client-card">
+        <div class="client-logo"><span class="client-wordmark">AETHER</span></div>
+        <span class="client-name">Aether Industries</span>
+    </article><article class="client-card">
+        <div class="client-logo"><img src="https://setuvidhya.com/storage/uploads/posts/XlrUEJIjSUL0bbOi1Z8N9Kn6f0lUhe2EfwcU7GSP.png" alt="National High Speed Rail Corporation Limited logo" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="client-wordmark" hidden>NHSRCL</span></div>
+        <span class="client-name">Bullet Train</span>
+    </article><article class="client-card">
+        <div class="client-logo"><span class="client-wordmark">VR</span></div>
+        <span class="client-name">VR Mall</span>
+    </article><article class="client-card">
+        <div class="client-logo"><img src="https://edunext-avv-surat-cf.edunexttechnologies.com/1609410999122_1609402552474_avv_surat_logo.png" alt="Agarwal Vidya Vihar, Surat logo" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="client-wordmark" hidden>AGARWAL VIDYA VIHAR</span></div>
+        <span class="client-name">Agrawal Vidhya Bhavan</span>
+    </article><article class="client-card">
+        <div class="client-logo"><span class="client-wordmark">SURAT HIRA BOURSE</span></div>
+        <span class="client-name">Surat Hira Bourse</span>
+    </article><article class="client-card">
+        <div class="client-logo"><img src="https://fkinterior.com/Assets/burhani.jpg" alt="Burhani Hospital logo" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="client-wordmark" hidden>BURHANI</span></div>
+        <span class="client-name">Burhani Hospital</span>
+    </article><article class="client-card">
+        <div class="client-logo"><span class="client-wordmark">VENUS</span></div>
+        <span class="client-name">Venus Hospital</span>
+    </article><article class="client-card">
+        <div class="client-logo"><span class="client-wordmark">SURAT FORT</span></div>
+        <span class="client-name">Surat Fort</span>
+    </article>
+                    </div>
+                    <div class="clients-rail-hint"><span>SCROLL TO EXPLORE</span><span aria-hidden="true">→</span></div>
+                </div>
+                <details class="other-clients">
+                    <summary>Our other top clients <span aria-hidden="true">＋</span></summary>
+                    <ul><li>Indoor Stadium</li><li>Rio Colino</li><li>Dhrvya Farms</li><li>Karrington Club</li><li>Dawat Properties Trust</li><li>SDCA</li><li>Vama Hospital</li><li>Cherish Hospital</li><li>Rebounce</li><li>RRTM</li><li>SNS</li><li>Avadh</li><li>Ascon Realty</li><li>Sangini</li><li>Western Construction</li></ul>
+                </details>
             </div>
         </section>
 
