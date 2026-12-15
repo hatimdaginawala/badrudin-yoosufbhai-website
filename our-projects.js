@@ -26,7 +26,7 @@
       ["assets/projects/restaurant-cafe/restaurant-cafe-03.jpg", "Restaurant & Café · Location to be confirmed"]
     ],
     "warehouse": [
-      ["assets/projects/warehouse/warehouse-01.jpg", "Warehouse Facility · Location to be confirmed"],
+      ["assets/begumwadi.jpg", "Warehouse Facility · Location to be confirmed"],
       ["assets/projects/warehouse/warehouse-02.jpg", "Warehouse Facility · Location to be confirmed"],
       ["assets/projects/warehouse/warehouse-03.jpg", "Warehouse Facility · Location to be confirmed"]
     ]
