@@ -837,6 +837,16 @@
             .client-logo { height: 112px; }
             .other-clients ul { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 14px; }
         }
+        .home-certificate-grid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.home-certificate {
+    width: 100%;
+    max-width: 650px;
+}
 
     </style>
 
@@ -1238,33 +1248,33 @@
             </div>
         </section>
 
-        
         <section class="home-recognition" id="achievements">
-            <div class="wrap">
-                <div class="home-section-intro">
-                    <div><span class="home-eyebrow">Our achievements</span>
-                        <h2>Recognition earned<br><em>through the work we do.</em></h2>
-                    </div>
-                    <p>A selection of awards and recognitions that reflect our commitment to our customers, partners and
-                        the building materials industry.</p>
-                </div>
-                <div class="home-certificate-grid">
-                    <button class="home-certificate" type="button" data-full-image="assets/awards-1.jpg"
-                        data-person="Our Achievements" data-company="Award and recognition gallery · 01">
-                        <img src="assets/awards-1.jpg"
-                            alt="Award and recognition received by Badrudin Yoosufbhai & Company" loading="lazy">
-                        <span><b>Recognition &amp; Achievement</b><small>View award image in full size</small></span>
-                    </button>
-                    <button class="home-certificate" type="button" data-full-image="assets/awards-2.jpg"
-                        data-person="Our Achievements" data-company="Award and recognition gallery · 02">
-                        <img src="assets/awards-2.jpg"
-                            alt="Additional award and recognition received by Badrudin Yoosufbhai & Company"
-                            loading="lazy">
-                        <span><b>Recognition &amp; Achievement</b><small>View award image in full size</small></span>
-                    </button>
-                </div>
+    <div class="wrap">
+        <div class="home-section-intro">
+            <div>
+                <span class="home-eyebrow">Our achievements</span>
+                <h2>Recognition earned<br><em>through the work we do.</em></h2>
             </div>
-        </section>
+            <p>A selection of awards and recognitions that reflect our commitment to our customers, partners and
+                the building materials industry.</p>
+        </div>
+
+        <div class="home-certificate-grid">
+            <button class="home-certificate" type="button"
+                data-full-image="assets/awards-1.jpg"
+                data-person="Our Achievements"
+                data-company="Award and recognition gallery · 01">
+                <img src="assets/awards-1.jpg"
+                    alt="Award and recognition received by Badrudin Yoosufbhai & Company"
+                    loading="lazy">
+                <span>
+                    <b>Recognition &amp; Achievement</b>
+                    <small>View award image in full size</small>
+                </span>
+            </button>
+        </div>
+    </div>
+</section>
         <section class="home-recognition">
             <div class="wrap">
                 <div class="home-section-intro">
